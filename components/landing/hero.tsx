@@ -121,19 +121,19 @@ export function Hero() {
             </Button>
           </div>
           <div className="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3 max-w-2xl mx-auto">
-            <Link href="/paquetes-las-lenas">
+            <Link href="/paquetes-las-lenas" className="block">
               <Button size="lg" className="w-full sm:w-full bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-[#0B0B0B] border border-white/25 font-medium px-5 py-5 text-sm md:text-base transition-colors rounded-lg">
                 <Snowflake className="w-4 h-4 mr-2 text-xuma-accent" />
                 {t("hero.cta.skiPackage")}
               </Button>
             </Link>
-            <Link href="/mendoza">
+            <Link href="/mendoza" className="block">
               <Button size="lg" className="w-full sm:w-full bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-[#0B0B0B] border border-white/25 font-medium px-5 py-5 text-sm md:text-base transition-colors rounded-lg">
                 <Wine className="w-4 h-4 mr-2 text-xuma-accent" />
                 {t("hero.cta.mendoza")}
               </Button>
             </Link>
-            <Link href="/san-rafael-malargue">
+            <Link href="/san-rafael-malargue" className="block">
               <Button size="lg" className="w-full sm:w-full bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-[#0B0B0B] border border-white/25 font-medium px-5 py-5 text-sm md:text-base transition-colors rounded-lg">
                 <Mountain className="w-4 h-4 mr-2 text-xuma-accent" />
                 {t("hero.cta.sur")}

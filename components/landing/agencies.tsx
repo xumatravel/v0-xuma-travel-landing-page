@@ -48,7 +48,7 @@ export function Agencies() {
             <Button
               onClick={handleWhatsApp}
               size="lg"
-              className="bg-xuma-accent hover:bg-xuma-accent-dark text-[#0B0B0B] font-semibold px-8 group"
+              className="bg-xuma-primary hover:bg-xuma-primary-dark text-white font-semibold px-8 group"
             >
               {t("b2b.cta")}
               <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />

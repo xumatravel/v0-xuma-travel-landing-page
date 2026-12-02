@@ -54,7 +54,7 @@ export function PaquetesApartments() {
                   
                   <Button 
                     onClick={scrollToForm}
-                    className="bg-xuma-accent hover:bg-xuma-accent-dark text-[#0B0B0B] font-semibold group"
+                    className="bg-xuma-primary hover:bg-xuma-primary-dark text-white font-semibold group"
                   >
                     {t("paquetesPage.apartments.cta")}
                     <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />

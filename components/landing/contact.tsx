@@ -405,7 +405,7 @@ export function Contact() {
                     type="submit"
                     size="lg"
                     disabled={isSubmitting}
-                    className="w-full bg-xuma-accent hover:bg-xuma-accent-dark text-[#0B0B0B] font-bold py-6 disabled:opacity-50 transition-all"
+                    className="w-full bg-xuma-primary hover:bg-xuma-primary-dark text-white font-bold py-6 disabled:opacity-50 transition-all"
                   >
                     {isSubmitting ? (
                       <span className="flex items-center gap-2">

@@ -30,7 +30,7 @@ export function LasLenasLodging() {
             onClick={handleWhatsApp}
             size="lg"
             variant="outline"
-            className="border-xuma-accent text-xuma-accent hover:bg-xuma-accent hover:text-white px-8 py-6 text-lg transition-colors"
+            className="border-xuma-primary text-xuma-primary hover:bg-xuma-primary hover:text-white px-8 py-6 text-lg transition-colors"
           >
             <MessageCircle className="w-5 h-5 mr-2" />
             Consultar alojamiento
