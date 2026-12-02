@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { SiteHeader } from "@/components/site/site-header"
+import { SiteFooter } from "@/components/site/site-footer"
 import { LasLenasHero } from "@/components/las-lenas/hero"
 import { LasLenasTrust } from "@/components/las-lenas/trust"
 import { LasLenasRouteInfo } from "@/components/las-lenas/route-info"
@@ -6,11 +8,7 @@ import { LasLenasServices } from "@/components/las-lenas/services"
 import { LasLenasQuoteForm } from "@/components/las-lenas/quote-form"
 import { LasLenasWhyUs } from "@/components/las-lenas/why-us"
 import { LasLenasFAQ } from "@/components/las-lenas/faq"
-import { LasLenasContact } from "@/components/las-lenas/contact"
-import { LasLenasFooter } from "@/components/las-lenas/footer"
-import { LasLenasHeader } from "@/components/las-lenas/header"
 import { WhatsAppButton } from "@/components/landing/whatsapp-button"
-import { BackToHomeButton } from "@/components/las-lenas/back-to-home"
 
 export const metadata: Metadata = {
   title: 'Traslados a Las Leñas | XUMA TRAVEL - Transfers desde Mendoza y San Rafael',
@@ -29,7 +27,7 @@ export const metadata: Metadata = {
 export default function LasLenasPage() {
   return (
     <main className="min-h-screen scroll-smooth">
-      <LasLenasHeader />
+      <SiteHeader />
       <LasLenasHero />
       <LasLenasTrust />
       <LasLenasServices />
@@ -37,10 +35,8 @@ export default function LasLenasPage() {
       <LasLenasWhyUs />
       <LasLenasQuoteForm />
       <LasLenasFAQ />
-      <LasLenasContact />
-      <LasLenasFooter />
+      <SiteFooter />
       <WhatsAppButton />
-      <BackToHomeButton />
     </main>
   )
 }

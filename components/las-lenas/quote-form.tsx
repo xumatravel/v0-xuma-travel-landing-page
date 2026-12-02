@@ -201,7 +201,7 @@ WhatsApp: ${formData.whatsapp}`
     (!formData.roundTrip || formData.returnDate !== undefined)
 
   return (
-    <section id="cotizador" className="py-20 md:py-28 bg-[#F8F6F3]">
+    <section id="cotizar" className="py-20 md:py-28 bg-[#F8F6F3]">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mx-auto">
           {/* Header */}

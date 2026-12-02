@@ -3,8 +3,14 @@ const nextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  // Fotos optimizadas por Vercel: WebP y tamaño según la pantalla (en el celular bajan ~4 veces menos).
+  // Pocos tamaños y caché de 31 días para quedar muy lejos del límite gratis (5.000 transformaciones por mes).
   images: {
-    unoptimized: true,
+    formats: ['image/webp'],
+    deviceSizes: [640, 1080, 1920],
+    imageSizes: [256, 384],
+    qualities: [70, 75, 85],
+    minimumCacheTTL: 2678400,
   },
   // La dirección vieja de Vercel manda a la web real, así Google solo indexa www.xuma.com.ar
   async redirects() {

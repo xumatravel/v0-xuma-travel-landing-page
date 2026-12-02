@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
-import { PaquetesHeader } from "@/components/paquetes/header"
+import { SiteHeader } from "@/components/site/site-header"
+import { SiteFooter } from "@/components/site/site-footer"
 import { PaquetesHero } from "@/components/paquetes/hero"
 import { PaquetesPackageTypes } from "@/components/paquetes/package-types"
 import { PaquetesHotels } from "@/components/paquetes/hotels"
@@ -7,11 +8,7 @@ import { PaquetesApartments } from "@/components/paquetes/apartments"
 import { PaquetesCharter } from "@/components/paquetes/charter"
 import { PaquetesQuoteForm } from "@/components/paquetes/quote-form"
 import { PaquetesFAQ } from "@/components/paquetes/faq"
-import { PaquetesCTA } from "@/components/paquetes/cta-section"
-import { PaquetesContact } from "@/components/paquetes/contact"
-import { PaquetesFooter } from "@/components/paquetes/footer"
 import { WhatsAppButton } from "@/components/landing/whatsapp-button"
-import { BackToHomeButton } from "@/components/las-lenas/back-to-home"
 
 export const metadata: Metadata = {
   title: 'Paquetes Ski & Hotelería en Las Leñas | XUMA TRAVEL',
@@ -30,19 +27,16 @@ export const metadata: Metadata = {
 export default function PaquetesLasLenasPage() {
   return (
     <main className="min-h-screen scroll-smooth">
-      <PaquetesHeader />
+      <SiteHeader />
       <PaquetesHero />
       <PaquetesPackageTypes />
-      <PaquetesQuoteForm />
       <PaquetesHotels />
       <PaquetesApartments />
       <PaquetesCharter />
-      <PaquetesCTA />
+      <PaquetesQuoteForm />
       <PaquetesFAQ />
-      <PaquetesContact />
-      <PaquetesFooter />
+      <SiteFooter />
       <WhatsAppButton />
-      <BackToHomeButton />
     </main>
   )
 }

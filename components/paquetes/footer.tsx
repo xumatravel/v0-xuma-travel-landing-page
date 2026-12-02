@@ -61,7 +61,7 @@ export function PaquetesFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="#cotizador" className="text-white/60 hover:text-white transition-colors">
+                <Link href="#cotizar" className="text-white/60 hover:text-white transition-colors">
                   {t("paquetesPage.header.quote")}
                 </Link>
               </li>

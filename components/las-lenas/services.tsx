@@ -15,7 +15,7 @@ export function LasLenasServices() {
   }
 
   const scrollToForm = () => {
-    document.getElementById("cotizador")?.scrollIntoView({ behavior: "smooth" })
+    document.getElementById("cotizar")?.scrollIntoView({ behavior: "smooth" })
   }
 
   const serviceTypes = [

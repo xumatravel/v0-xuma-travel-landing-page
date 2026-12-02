@@ -19,9 +19,9 @@ import {
   Wine,
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { Footer } from "@/components/landing/footer"
+import { SiteHeader } from "@/components/site/site-header"
+import { SiteFooter } from "@/components/site/site-footer"
 import { WhatsAppButton } from "@/components/landing/whatsapp-button"
-import { BackToHomeButton } from "@/components/las-lenas/back-to-home"
 import { WHATSAPP_CONFIG } from "@/lib/config"
 import { useI18n, LanguageSwitcher } from "@/lib/i18n"
 import { Cotizador, type Kind, type Servicio } from "@/components/cotizador"
@@ -163,56 +163,11 @@ function useT() {
   return { tr: T[l], locale: l }
 }
 
-function Header() {
-  const { tr } = useT()
-  const [scrolled, setScrolled] = useState(false)
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 50)
-    window.addEventListener("scroll", onScroll)
-    return () => window.removeEventListener("scroll", onScroll)
-  }, [])
-  return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-[#0B0B0B]/95 backdrop-blur-md shadow-lg py-3" : "bg-transparent py-5"
-      }`}
-    >
-      <div className="container mx-auto px-6 flex items-center justify-between gap-4">
-        <Link href="/" className="font-serif text-xl md:text-2xl font-bold text-white tracking-tight">
-          XUMA<span className="text-xuma-accent">.</span>TRAVEL
-        </Link>
-        <nav className="hidden lg:flex items-center gap-8">
-          {[
-            ["#servicios", tr.nav.services],
-            ["#cotizar", tr.nav.quote],
-            ["#faq", tr.nav.faq],
-          ].map(([href, label]) => (
-            <a key={href} href={href} className="text-white/80 hover:text-white text-sm font-medium transition-colors">
-              {label}
-            </a>
-          ))}
-        </nav>
-        <div className="flex items-center gap-3">
-          <LanguageSwitcher />
-          <Button
-            onClick={() => WHATSAPP_CONFIG.open(tr.wa)}
-            size="sm"
-            className="hidden sm:inline-flex bg-xuma-primary hover:bg-xuma-primary-dark text-white font-medium"
-          >
-            <MessageCircle className="w-4 h-4 mr-2" />
-            WhatsApp
-          </Button>
-        </div>
-      </div>
-    </header>
-  )
-}
-
 function Hero() {
   const { tr } = useT()
   const trustIcons = [Shield, Clock, Car]
   return (
-    <section className="relative min-h-screen flex items-end overflow-hidden">
+    <section className="relative min-h-screen flex items-end overflow-hidden bg-[#0B0B0B]">
       <Image src="/mendoza/hero-volcan.jpg" alt="Volcán en Malargüe, sur de Mendoza" fill priority sizes="100vw" quality={85} className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-b from-[#0B0B0B]/60 via-[#0B0B0B]/10 to-[#0B0B0B]/90" />
       <div className="relative z-10 container mx-auto px-6 pb-24 pt-32">
@@ -404,15 +359,14 @@ export function SurPage() {
   }
   return (
     <main className="min-h-screen scroll-smooth">
-      <Header />
+      <SiteHeader />
       <Hero />
       <Services onPick={pick} />
       <Gallery />
       <QuoteForm service={service} />
       <FAQ />
-      <Footer />
+      <SiteFooter />
       <WhatsAppButton />
-      <BackToHomeButton />
     </main>
   )
 }

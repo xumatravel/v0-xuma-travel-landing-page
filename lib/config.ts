@@ -58,8 +58,9 @@ export const WHATSAPP_CONFIG = {
 // ============================================================================
 export const COMPANY_CONFIG = {
   name: "XUMA TRAVEL",
-  email: "info@xuma.com.ar",
+  email: "info@xuma.com.ar",            // único mail público de la web
   emailReservas: "reservas@xuma.com.ar",
+  phoneDisplay: "+54 9 260 402-3087",
   website: "xuma.com.ar",
   
   // Redes sociales

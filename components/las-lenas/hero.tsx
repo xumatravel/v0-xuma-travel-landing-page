@@ -15,7 +15,7 @@ export function LasLenasHero() {
   }
 
   const scrollToForm = () => {
-    document.getElementById("cotizador")?.scrollIntoView({ behavior: "smooth" })
+    document.getElementById("cotizar")?.scrollIntoView({ behavior: "smooth" })
   }
 
   return (
