@@ -11,8 +11,8 @@ export function XumaLogo({ className = "", size = 18, travel = true }: { classNa
       </svg>
       {travel && (
         <span
-          className="flex justify-between font-semibold opacity-75"
-          style={{ fontSize: Math.max(8, size * 0.42), marginTop: size * 0.38 }}
+          className="flex justify-between font-semibold opacity-90"
+          style={{ fontSize: Math.max(9, size * 0.5), marginTop: size * 0.3 }}
           aria-hidden="true"
         >
           {"TRAVEL".split("").map((l, i) => (

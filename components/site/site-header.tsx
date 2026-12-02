@@ -45,7 +45,7 @@ export function SiteHeader() {
     >
       <div className="container mx-auto px-5 md:px-6 flex items-center justify-between gap-4">
         <Link href="/" className="text-white shrink-0" aria-label="XUMA TRAVEL, inicio" onClick={() => setOpen(false)}>
-          <XumaLogo size={20} />
+          <XumaLogo size={22} />
         </Link>
 
         <nav className="hidden xl:flex items-center gap-7">
