@@ -83,7 +83,7 @@ export function LasLenasServices() {
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
-          <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">
+          <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">
             {t("lasLenasPage.services.badge")}
           </p>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B0B0B] mb-6 text-balance">
@@ -101,13 +101,13 @@ export function LasLenasServices() {
               key={index}
               className={`relative overflow-hidden transition-all duration-300 hover:shadow-xl ${
                 service.popular
-                  ? "border-2 border-[#6B7D5C] shadow-lg"
+                  ? "border-2 border-xuma-primary shadow-lg"
                   : "border border-[#0B0B0B]/10"
               }`}
             >
               {service.popular && (
                 <div className="absolute top-0 right-0">
-                  <Badge className="bg-[#6B7D5C] text-white rounded-none rounded-bl-lg px-4 py-1">
+                  <Badge className="bg-xuma-primary text-white rounded-none rounded-bl-lg px-4 py-1">
                     <Star className="w-3 h-3 mr-1 fill-current" />
                     {t("lasLenasPage.services.mostPopular")}
                   </Badge>
@@ -115,8 +115,8 @@ export function LasLenasServices() {
               )}
               <CardHeader className="pb-4">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-12 h-12 bg-[#6B7D5C]/10 rounded-xl flex items-center justify-center">
-                    <service.icon className="w-6 h-6 text-[#6B7D5C]" />
+                  <div className="w-12 h-12 bg-xuma-primary/10 rounded-xl flex items-center justify-center">
+                    <service.icon className="w-6 h-6 text-xuma-primary" />
                   </div>
                   <div>
                     <CardTitle className="font-serif text-2xl text-[#0B0B0B]">
@@ -127,7 +127,7 @@ export function LasLenasServices() {
                 
                 {/* Availability & Schedule */}
                 <div className="flex flex-wrap gap-2 mb-4">
-                  <Badge variant="secondary" className="bg-[#6B7D5C]/10 text-[#6B7D5C]">
+                  <Badge variant="secondary" className="bg-xuma-primary/10 text-xuma-primary">
                     <Calendar className="w-3 h-3 mr-1" />
                     {service.availability}
                   </Badge>
@@ -141,7 +141,7 @@ export function LasLenasServices() {
                   <p className="text-sm font-medium text-[#0B0B0B]/80">{t("lasLenasPage.services.private.routes")}</p>
                   {service.routes.map((route, idx) => (
                     <div key={idx} className="flex items-center gap-2 text-sm text-[#0B0B0B]/70 bg-[#0B0B0B]/5 rounded-lg px-3 py-2">
-                      <MapPin className="w-3 h-3 text-[#6B7D5C]" />
+                      <MapPin className="w-3 h-3 text-xuma-primary" />
                       <span>{route.from}</span>
                       <ArrowRight className="w-3 h-3" />
                       <span>{route.to}</span>
@@ -154,7 +154,7 @@ export function LasLenasServices() {
                 <ul className="space-y-2 mb-6">
                   {service.features.map((feature, idx) => (
                     <li key={idx} className="flex items-start gap-3">
-                      <Check className="w-4 h-4 text-[#6B7D5C] shrink-0 mt-0.5" />
+                      <Check className="w-4 h-4 text-xuma-primary shrink-0 mt-0.5" />
                       <span className="text-[#0B0B0B]/70 text-sm">{feature}</span>
                     </li>
                   ))}
@@ -164,7 +164,7 @@ export function LasLenasServices() {
                     onClick={scrollToForm}
                     className={`w-full ${
                       service.popular
-                        ? "bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white"
+                        ? "bg-xuma-primary hover:bg-xuma-primary-dark text-white"
                         : "bg-[#0B0B0B] hover:bg-[#0B0B0B]/90 text-white"
                     }`}
                   >
@@ -199,12 +199,12 @@ export function LasLenasServices() {
             {vehicleTypes.map((vehicle, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-5 border border-[#0B0B0B]/10 hover:border-[#6B7D5C]/50 hover:shadow-md transition-all"
+                className="bg-white rounded-xl p-5 border border-[#0B0B0B]/10 hover:border-xuma-primary/50 hover:shadow-md transition-all"
               >
                 <div className="text-3xl mb-3">{vehicle.icon}</div>
                 <h4 className="font-semibold text-[#0B0B0B] mb-1">{vehicle.name}</h4>
                 <div className="space-y-1 mb-3">
-                  <p className="text-xs text-[#6B7D5C] font-medium">{vehicle.capacity}</p>
+                  <p className="text-xs text-xuma-primary font-medium">{vehicle.capacity}</p>
                   <p className="text-xs text-[#0B0B0B]/60">{vehicle.luggage}</p>
                 </div>
               </div>
@@ -220,7 +220,7 @@ export function LasLenasServices() {
           <Button
             onClick={scrollToForm}
             variant="outline"
-            className="border-[#6B7D5C] text-[#6B7D5C] hover:bg-[#6B7D5C] hover:text-white"
+            className="border-xuma-primary text-xuma-primary hover:bg-xuma-primary hover:text-white"
           >
             {t("lasLenasPage.services.customQuote")}
           </Button>

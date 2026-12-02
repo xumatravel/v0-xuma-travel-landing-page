@@ -41,7 +41,7 @@ export function ComoNosConociste({
         id="como-nos-conociste"
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className={`w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#6B7D5C] ${
+        className={`w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-xuma-primary ${
           dark ? "bg-white/5 border-white/20 text-white [&>option]:text-[#0B0B0B]" : "bg-white border-[#0B0B0B]/15 text-[#0B0B0B]"
         }`}
       >

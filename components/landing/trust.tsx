@@ -57,10 +57,10 @@ export function Trust() {
   const { t } = useI18n()
 
   const stats = [
-    { value: 1000, suffix: "+", label: t("trust.passengers") },
     { value: 40, suffix: "+", label: t("trust.years") },
-    { value: 99, suffix: "%", label: t("trust.satisfaction") },
-    { value: 24, suffix: "/7", label: t("trust.support") },
+    { value: 20, suffix: "+", label: t("trust.passengers") },
+    { value: 4, suffix: "", label: t("trust.satisfaction") },
+    { value: 3, suffix: "", label: t("trust.support") },
   ]
 
   return (

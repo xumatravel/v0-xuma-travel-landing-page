@@ -149,7 +149,7 @@ export function Cotizador({
   fromPh,
   toPh,
   commentsPh,
-  accent = "#6B7D5C",
+  accent = "#2F5A7A",
 }: {
   formulario: string
   zona: string

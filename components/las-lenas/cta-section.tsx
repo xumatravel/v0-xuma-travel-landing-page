@@ -17,7 +17,7 @@ export function LasLenasCTA() {
   }
 
   return (
-    <section className="py-16 md:py-20 bg-gradient-to-br from-[#6B7D5C] to-[#5a6b4d]">
+    <section className="py-16 md:py-20 bg-gradient-to-br from-xuma-primary to-xuma-primary-dark">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-serif text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-4 text-balance">
@@ -31,7 +31,7 @@ export function LasLenasCTA() {
             <Button
               onClick={scrollToForm}
               size="lg"
-              className="bg-white text-[#6B7D5C] hover:bg-white/90 px-10 py-7 text-lg font-semibold"
+              className="bg-white text-xuma-primary hover:bg-white/90 px-10 py-7 text-lg font-semibold"
             >
               <ArrowDown className="w-5 h-5 mr-2" />
               {t("lasLenasPage.cta.quote")}

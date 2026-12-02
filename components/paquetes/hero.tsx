@@ -36,7 +36,7 @@ export function PaquetesHero() {
       <div className="relative z-10 container mx-auto px-6 pt-24 pb-16">
         <div className="max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <Badge className="bg-[#C8A96A] text-[#0B0B0B] hover:bg-[#C8A96A] text-sm px-4 py-2 font-bold mb-8 inline-flex items-center gap-2">
+          <Badge className="bg-xuma-accent text-[#0B0B0B] hover:bg-xuma-accent text-sm px-4 py-2 font-bold mb-8 inline-flex items-center gap-2">
             <Snowflake className="w-4 h-4" />
             {t("paquetesPage.badge")}
           </Badge>
@@ -54,15 +54,15 @@ export function PaquetesHero() {
           {/* Trust Indicators */}
           <div className="flex flex-wrap justify-center gap-4 md:gap-6 mb-10">
             <div className="flex items-center gap-2 text-white/90 bg-white/10 px-4 py-2 rounded-full">
-              <Hotel className="w-5 h-5 text-[#6B7D5C]" />
+              <Hotel className="w-5 h-5 text-xuma-primary" />
               <span className="text-sm">{t("paquetesPage.hero.trust1")}</span>
             </div>
             <div className="flex items-center gap-2 text-white/90 bg-white/10 px-4 py-2 rounded-full">
-              <Snowflake className="w-5 h-5 text-[#6B7D5C]" />
+              <Snowflake className="w-5 h-5 text-xuma-primary" />
               <span className="text-sm">{t("paquetesPage.hero.trust2")}</span>
             </div>
             <div className="flex items-center gap-2 text-white/90 bg-white/10 px-4 py-2 rounded-full">
-              <Car className="w-5 h-5 text-[#6B7D5C]" />
+              <Car className="w-5 h-5 text-xuma-primary" />
               <span className="text-sm">{t("paquetesPage.hero.trust3")}</span>
             </div>
           </div>
@@ -72,7 +72,7 @@ export function PaquetesHero() {
             <Button
               onClick={scrollToForm}
               size="lg"
-              className="bg-[#6B7D5C] hover:bg-[#5a6b4d] hover:scale-105 hover:shadow-lg text-white px-10 py-7 text-lg font-semibold transition-all duration-300 rounded-lg group"
+              className="bg-xuma-primary hover:bg-xuma-primary-dark hover:scale-105 hover:shadow-lg text-white px-10 py-7 text-lg font-semibold transition-all duration-300 rounded-lg group"
             >
               {t("paquetesPage.hero.cta1")}
               <ArrowDown className="w-5 h-5 ml-2 group-hover:translate-y-1 transition-transform" />

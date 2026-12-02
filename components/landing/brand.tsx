@@ -7,16 +7,16 @@ export function Brand() {
   const { t } = useI18n()
 
   const pillars = [
-    { icon: Car, label: t("brand.transport"), color: "#C8A96A" },
-    { icon: Settings, label: t("brand.logistics"), color: "#6B7D5C" },
-    { icon: Sparkles, label: t("brand.experiences"), color: "#5A1E2A" },
+    { icon: Car, label: t("brand.transport"), color: "#A9CBE6" },
+    { icon: Settings, label: t("brand.logistics"), color: "#2F5A7A" },
+    { icon: Sparkles, label: t("brand.experiences"), color: "#13263A" },
   ]
 
   return (
     <section className="py-20 md:py-28 bg-[#F8F6F3]">
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">
+          <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">
             XUMA TRAVEL
           </p>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B0B0B] mb-4">
@@ -50,7 +50,7 @@ export function Brand() {
 
           <div className="bg-[#0B0B0B] rounded-2xl p-8 md:p-12">
             <p className="text-2xl md:text-3xl text-white font-serif">
-              = <span className="text-[#C8A96A]">{t("brand.result")}</span>
+              = <span className="text-xuma-accent">{t("brand.result")}</span>
             </p>
           </div>
         </div>

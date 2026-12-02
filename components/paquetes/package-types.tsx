@@ -40,7 +40,7 @@ export function PaquetesPackageTypes() {
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-14">
-          <Badge className="bg-[#C8A96A]/20 text-[#C8A96A] hover:bg-[#C8A96A]/30 border-[#C8A96A]/40 mb-4">
+          <Badge className="bg-xuma-accent/20 text-xuma-accent hover:bg-xuma-accent/30 border-xuma-accent/40 mb-4">
             {t("paquetesPage.types.badge")}
           </Badge>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 text-balance">
@@ -57,12 +57,12 @@ export function PaquetesPackageTypes() {
             <Card 
               key={pkg.id} 
               className={`bg-white/5 border-white/10 overflow-hidden transition-all duration-300 hover:-translate-y-2 ${
-                pkg.featured ? "ring-2 ring-[#C8A96A]" : ""
+                pkg.featured ? "ring-2 ring-xuma-accent" : ""
               }`}
             >
               <CardContent className="p-6">
                 {pkg.featured && (
-                  <Badge className="bg-[#C8A96A] text-[#0B0B0B] mb-4">
+                  <Badge className="bg-xuma-accent text-[#0B0B0B] mb-4">
                     Recomendado
                   </Badge>
                 )}
@@ -73,11 +73,11 @@ export function PaquetesPackageTypes() {
                 
                 <div className="space-y-3 mb-4">
                   <div className="flex items-center gap-3 text-white/80">
-                    <CalendarDays className="w-5 h-5 text-[#6B7D5C]" />
+                    <CalendarDays className="w-5 h-5 text-xuma-primary" />
                     <span className="font-semibold">{pkg.duration}</span>
                   </div>
                   <div className="flex items-center gap-3 text-white/70">
-                    <Clock className="w-5 h-5 text-[#C8A96A]" />
+                    <Clock className="w-5 h-5 text-xuma-accent" />
                     <span>{pkg.schedule}</span>
                   </div>
                 </div>
@@ -92,8 +92,8 @@ export function PaquetesPackageTypes() {
 
         {/* Info Note */}
         <div className="max-w-3xl mx-auto">
-          <div className="flex items-start gap-3 bg-[#C8A96A]/10 border border-[#C8A96A]/30 rounded-xl p-4">
-            <Info className="w-5 h-5 text-[#C8A96A] flex-shrink-0 mt-0.5" />
+          <div className="flex items-start gap-3 bg-xuma-accent/10 border border-xuma-accent/30 rounded-xl p-4">
+            <Info className="w-5 h-5 text-xuma-accent flex-shrink-0 mt-0.5" />
             <p className="text-white/80 text-sm leading-relaxed">
               {t("paquetesPage.types.passNote")}
             </p>

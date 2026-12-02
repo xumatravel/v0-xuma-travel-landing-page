@@ -24,21 +24,21 @@ export function Agencies() {
           fill
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-[#5A1E2A]/90" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#5A1E2A] via-[#5A1E2A]/95 to-[#5A1E2A]/80" />
+        <div className="absolute inset-0 bg-xuma-deep/90" />
+        <div className="absolute inset-0 bg-gradient-to-r from-xuma-deep via-xuma-deep/95 to-xuma-deep/80" />
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Content */}
           <div>
-            <p className="text-[#C8A96A] font-medium tracking-wider uppercase text-sm mb-3">
+            <p className="text-xuma-accent font-medium tracking-wider uppercase text-sm mb-3">
               B2B
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 text-balance">
               {t("b2b.title")}
             </h2>
-            <p className="text-[#C8A96A] text-xl font-medium mb-6">
+            <p className="text-xuma-accent text-xl font-medium mb-6">
               {t("b2b.subtitle")}
             </p>
             <p className="text-white/80 text-lg leading-relaxed mb-10">
@@ -48,7 +48,7 @@ export function Agencies() {
             <Button
               onClick={handleWhatsApp}
               size="lg"
-              className="bg-[#C8A96A] hover:bg-[#b89a5c] text-[#0B0B0B] font-semibold px-8 group"
+              className="bg-xuma-accent hover:bg-xuma-accent-dark text-[#0B0B0B] font-semibold px-8 group"
             >
               {t("b2b.cta")}
               <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -60,7 +60,7 @@ export function Agencies() {
             <ul className="space-y-5">
               {benefits.map((benefit, index) => (
                 <li key={index} className="flex items-start gap-4">
-                  <CheckCircle className="w-6 h-6 text-[#C8A96A] flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-6 h-6 text-xuma-accent flex-shrink-0 mt-0.5" />
                   <span className="text-white text-lg">{benefit}</span>
                 </li>
               ))}

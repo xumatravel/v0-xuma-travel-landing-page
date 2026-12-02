@@ -14,7 +14,7 @@ export function Upsell() {
       icon: Plane,
       title: t("upsell.step1.title"),
       description: t("upsell.step1.description"),
-      color: "#C8A96A",
+      color: "#A9CBE6",
       image: "/mountain-road.jpg",
       href: "/traslados-las-lenas",
     },
@@ -22,7 +22,7 @@ export function Upsell() {
       icon: Wine,
       title: t("upsell.step2.title"),
       description: t("upsell.step2.description"),
-      color: "#5A1E2A",
+      color: "#13263A",
       image: "/vineyard.jpg",
       href: "/mendoza",
     },
@@ -30,7 +30,7 @@ export function Upsell() {
       icon: Package,
       title: t("upsell.step3.title"),
       description: t("upsell.step3.description"),
-      color: "#6B7D5C",
+      color: "#2F5A7A",
       image: "/ski-resort.jpg",
       href: "/paquetes-las-lenas",
     },
@@ -120,7 +120,7 @@ export function Upsell() {
             <Button
               onClick={scrollToContact}
               size="lg"
-              className="bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white font-semibold px-8 group"
+              className="bg-xuma-primary hover:bg-xuma-primary-dark text-white font-semibold px-8 group"
             >
               {t("upsell.cta")}
               <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />

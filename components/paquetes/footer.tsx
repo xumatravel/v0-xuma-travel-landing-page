@@ -16,9 +16,9 @@ export function PaquetesFooter() {
           {/* Brand */}
           <div className="md:col-span-2">
             <Link href="/" className="inline-flex items-center gap-2 mb-4">
-              <Snowflake className="w-6 h-6 text-[#C8A96A]" />
+              <Snowflake className="w-6 h-6 text-xuma-accent" />
               <span className="font-serif text-2xl font-bold text-white">
-                XUMA<span className="text-[#C8A96A]">.</span>TRAVEL
+                XUMA<span className="text-xuma-accent">.</span>TRAVEL
               </span>
             </Link>
             <p className="text-white/60 leading-relaxed mb-6 max-w-md">

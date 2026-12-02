@@ -206,7 +206,7 @@ WhatsApp: ${formData.whatsapp}`
         <div className="max-w-3xl mx-auto">
           {/* Header */}
           <div className="text-center mb-10">
-            <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">
+            <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">
               {t("lasLenasPage.form.badge")}
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B0B0B] mb-4 text-balance">
@@ -224,7 +224,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 1: Service Type */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       1
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("lasLenasPage.form.step1")}</h3>
@@ -239,8 +239,8 @@ WhatsApp: ${formData.whatsapp}`
                       htmlFor="privado"
                       className={`flex items-start gap-4 p-4 rounded-xl border-2 cursor-pointer transition-all ${
                         formData.serviceType === "privado"
-                          ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
-                          : "border-[#0B0B0B]/10 hover:border-[#6B7D5C]/50"
+                          ? "border-xuma-primary bg-xuma-primary/5"
+                          : "border-[#0B0B0B]/10 hover:border-xuma-primary/50"
                       }`}
                     >
                       <RadioGroupItem value="privado" id="privado" className="mt-1" />
@@ -256,8 +256,8 @@ WhatsApp: ${formData.whatsapp}`
                       htmlFor="compartido"
                       className={`flex items-start gap-4 p-4 rounded-xl border-2 cursor-pointer transition-all ${
                         formData.serviceType === "compartido"
-                          ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
-                          : "border-[#0B0B0B]/10 hover:border-[#6B7D5C]/50"
+                          ? "border-xuma-primary bg-xuma-primary/5"
+                          : "border-[#0B0B0B]/10 hover:border-xuma-primary/50"
                       }`}
                     >
                       <RadioGroupItem value="compartido" id="compartido" className="mt-1" />
@@ -274,7 +274,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 2: Vehicle & Passengers */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       2
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("lasLenasPage.form.step2")}</h3>
@@ -331,7 +331,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 3: Route */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       3
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("lasLenasPage.form.step3")}</h3>
@@ -367,7 +367,7 @@ WhatsApp: ${formData.whatsapp}`
                         />
                       )}
                       {formData.serviceType === "compartido" && (
-                        <p className="text-xs text-[#C8A96A]">
+                        <p className="text-xs text-xuma-accent">
                           {t("lasLenasPage.form.sharedNote")}
                         </p>
                       )}
@@ -451,7 +451,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 4: Dates */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       4
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("lasLenasPage.form.step4")}</h3>
@@ -460,7 +460,7 @@ WhatsApp: ${formData.whatsapp}`
                   {/* Round trip toggle */}
                   <div className="flex items-center justify-between mb-6 p-4 rounded-xl bg-[#0B0B0B]/5">
                     <div className="flex items-center gap-3">
-                      <ArrowRight className="w-5 h-5 text-[#6B7D5C]" />
+                      <ArrowRight className="w-5 h-5 text-xuma-primary" />
                       <div>
                         <span className="font-medium text-[#0B0B0B]">{t("lasLenasPage.form.roundTrip")}</span>
                         <p className="text-sm text-[#0B0B0B]/60">{t("lasLenasPage.form.roundTripDesc")}</p>
@@ -545,7 +545,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 5: Contact Info */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       5
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("lasLenasPage.form.step5")}</h3>
@@ -603,7 +603,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 6: Observations */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       6
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("lasLenasPage.form.step6")}</h3>
@@ -617,7 +617,7 @@ WhatsApp: ${formData.whatsapp}`
                         placeholder={XL.horarioPh}
                         value={horario}
                         onChange={(e) => setHorario(e.target.value)}
-                        className="w-full px-4 py-3 rounded-lg border border-input bg-background text-sm focus:outline-none focus:ring-2 focus:ring-[#6B7D5C]"
+                        className="w-full px-4 py-3 rounded-lg border border-input bg-background text-sm focus:outline-none focus:ring-2 focus:ring-xuma-primary"
                       />
                     </div>
                     <div className="space-y-2">
@@ -626,7 +626,7 @@ WhatsApp: ${formData.whatsapp}`
                         id="equipo"
                         value={equipo}
                         onChange={(e) => setEquipo(e.target.value)}
-                        className="w-full px-4 py-3 rounded-lg border border-input bg-background text-sm focus:outline-none focus:ring-2 focus:ring-[#6B7D5C]"
+                        className="w-full px-4 py-3 rounded-lg border border-input bg-background text-sm focus:outline-none focus:ring-2 focus:ring-xuma-primary"
                       >
                         {XL.equipoOpts.map((o, i) => <option key={o} value={i}>{o}</option>)}
                       </select>
@@ -644,18 +644,18 @@ WhatsApp: ${formData.whatsapp}`
                       placeholder={t("lasLenasPage.form.observationsPlaceholder")}
                       value={formData.observations}
                       onChange={(e) => updateForm("observations", e.target.value)}
-                      className="w-full min-h-[100px] px-4 py-3 rounded-lg border border-input bg-background text-sm resize-y focus:outline-none focus:ring-2 focus:ring-[#6B7D5C] focus:ring-offset-2"
+                      className="w-full min-h-[100px] px-4 py-3 rounded-lg border border-input bg-background text-sm resize-y focus:outline-none focus:ring-2 focus:ring-xuma-primary focus:ring-offset-2"
                       rows={3}
                     />
                   </div>
                 </div>
 
                 {/* Submit Section */}
-                <div className="p-6 md:p-8 bg-gradient-to-br from-[#6B7D5C]/10 to-[#6B7D5C]/5">
+                <div className="p-6 md:p-8 bg-gradient-to-br from-xuma-primary/10 to-xuma-primary/5">
                   <Button
                     type="submit"
                     disabled={!isFormValid || isSubmitting}
-                    className="w-full h-14 bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white text-lg font-semibold transition-all hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-full h-14 bg-xuma-primary hover:bg-xuma-primary-dark text-white text-lg font-semibold transition-all hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {isSubmitting ? (
                       <>{t("lasLenasPage.form.submitting")}</>
@@ -670,11 +670,11 @@ WhatsApp: ${formData.whatsapp}`
                   {/* Micro-copy */}
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-6 text-sm text-[#0B0B0B]/60">
                     <div className="flex items-center gap-2">
-                      <Clock className="w-4 h-4 text-[#6B7D5C]" />
+                      <Clock className="w-4 h-4 text-xuma-primary" />
                       <span>{t("lasLenasPage.form.responseTime")}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Shield className="w-4 h-4 text-[#6B7D5C]" />
+                      <Shield className="w-4 h-4 text-xuma-primary" />
                       <span>{t("lasLenasPage.form.quickCoordination")}</span>
                     </div>
                   </div>
@@ -686,15 +686,15 @@ WhatsApp: ${formData.whatsapp}`
           {/* Trust badges below form */}
           <div className="flex flex-wrap justify-center gap-6 mt-8">
             <div className="flex items-center gap-2 text-[#0B0B0B]/60">
-              <Check className="w-4 h-4 text-[#6B7D5C]" />
+              <Check className="w-4 h-4 text-xuma-primary" />
               <span className="text-sm">{t("lasLenasPage.form.noCommitment")}</span>
             </div>
             <div className="flex items-center gap-2 text-[#0B0B0B]/60">
-              <Check className="w-4 h-4 text-[#6B7D5C]" />
+              <Check className="w-4 h-4 text-xuma-primary" />
               <span className="text-sm">{t("lasLenasPage.form.immediateResponse")}</span>
             </div>
             <div className="flex items-center gap-2 text-[#0B0B0B]/60">
-              <Check className="w-4 h-4 text-[#6B7D5C]" />
+              <Check className="w-4 h-4 text-xuma-primary" />
               <span className="text-sm">{t("lasLenasPage.form.freeQuote")}</span>
             </div>
           </div>

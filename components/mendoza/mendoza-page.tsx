@@ -39,7 +39,7 @@ const T = {
       sub: "Mendoza se vive mejor cuando alguien más maneja. Te llevamos y te traemos: vos disfrutá.",
       cta1: "Pedí tu traslado",
       cta2: "Escribinos por WhatsApp",
-      trust: ["Más de 30 años de experiencia", "Puntualidad garantizada", "Autos, pick-ups, combis y minibuses"],
+      trust: ["Más de 40 años de experiencia", "Puntualidad garantizada", "Autos, pick-ups, combis y minibuses"],
     },
     services: { kicker: "¿A dónde vas?", title: "Todo Mendoza, con chofer", sub: "Traslados privados y experiencias para turistas, grupos y empresas.", cta: "Consultar" },
     items: [
@@ -50,7 +50,7 @@ const T = {
       { kicker: "Mendoza de verdad", title: "Excursiones", text: "Potrerillos, alta montaña, Cacheuta, cabalgatas y San Rafael con el Cañón del Atuel. Te llevamos a los lugares que conocemos de toda la vida.", points: ["Potrerillos y alta montaña", "Cabalgatas en Mendoza y San Rafael", "Cañón del Atuel y Valle Grande"] },
       { kicker: "Todos juntos", title: "Grupos", text: "Combis y minibuses para grupos de amigos, familias, egresados y contingentes. Un solo vehículo, un solo plan, nadie maneja.", points: ["Autos, pick-ups, combis y minibuses", "De 1 a 45 pasajeros", "Recorridos a medida"] },
     ],
-    gallery: { kicker: "Más de 30 años", title: "Vos disfrutá. Nosotros manejamos.", p1: "Somos una empresa familiar de San Rafael. Hace más de 30 años que movemos gente por Mendoza: a la nieve, a las bodegas, a las fiestas y al aeropuerto.", p2: "Brindá en Valle de Uco sin mirar el reloj. Bailá hasta que salga el sol y volvé seguro. Bajá del avión y encontrá tu nombre en un cartel." },
+    gallery: { kicker: "Más de 40 años", title: "Vos disfrutá. Nosotros manejamos.", p1: "Somos una empresa familiar de San Rafael. Hace más de 40 años que movemos gente por Mendoza: a la nieve, a las bodegas, a las fiestas y al aeropuerto.", p2: "Brindá en Valle de Uco sin mirar el reloj. Bailá hasta que salga el sol y volvé seguro. Bajá del avión y encontrá tu nombre en un cartel." },
     form: {
       kicker: "Cotizá en 1 minuto", title: "Pedí tu traslado", sub: "Completá los datos y te respondemos por WhatsApp con la propuesta.",
       service: "¿Qué necesitás?", date: "Fecha *", time: "Horario", from: "Desde *", fromPh: "Hotel, aeropuerto, dirección", to: "Hacia", toPh: "Bodega, evento, hotel",
@@ -80,7 +80,7 @@ const T = {
       sub: "Mendoza se vive melhor quando outra pessoa dirige. Levamos e trazemos você: é só aproveitar.",
       cta1: "Peça seu transfer",
       cta2: "Fale pelo WhatsApp",
-      trust: ["Mais de 30 anos de experiência", "Pontualidade garantida", "Carros, picapes, vans e micro-ônibus"],
+      trust: ["Mais de 40 anos de experiência", "Pontualidade garantida", "Carros, picapes, vans e micro-ônibus"],
     },
     services: { kicker: "Para onde você vai?", title: "Toda Mendoza, com motorista", sub: "Transfers privados e experiências para turistas, grupos e empresas.", cta: "Consultar" },
     items: [
@@ -91,7 +91,7 @@ const T = {
       { kicker: "Mendoza de verdade", title: "Passeios", text: "Potrerillos, alta montanha, Cacheuta, cavalgadas e San Rafael com o Cânion do Atuel. Levamos você aos lugares que conhecemos a vida toda.", points: ["Potrerillos e alta montanha", "Cavalgadas em Mendoza e San Rafael", "Cânion do Atuel e Valle Grande"] },
       { kicker: "Todos juntos", title: "Grupos", text: "Vans e micro-ônibus para grupos de amigos, famílias, formandos e excursões. Um só veículo, um só plano, ninguém dirige.", points: ["Carros, picapes, vans e micro-ônibus", "De 1 a 45 passageiros", "Roteiros sob medida"] },
     ],
-    gallery: { kicker: "Mais de 30 anos", title: "Você aproveita. Nós dirigimos.", p1: "Somos uma empresa familiar de San Rafael. Há mais de 30 anos levamos pessoas por Mendoza: para a neve, as vinícolas, as festas e o aeroporto.", p2: "Brinde no Valle de Uco sem olhar o relógio. Dance até o sol nascer e volte com segurança. Desça do avião e encontre seu nome em uma placa." },
+    gallery: { kicker: "Mais de 40 anos", title: "Você aproveita. Nós dirigimos.", p1: "Somos uma empresa familiar de San Rafael. Há mais de 40 anos levamos pessoas por Mendoza: para a neve, as vinícolas, as festas e o aeroporto.", p2: "Brinde no Valle de Uco sem olhar o relógio. Dance até o sol nascer e volte com segurança. Desça do avião e encontre seu nome em uma placa." },
     form: {
       kicker: "Cote em 1 minuto", title: "Peça seu transfer", sub: "Preencha os dados e respondemos pelo WhatsApp com a proposta.",
       service: "Do que você precisa?", date: "Data *", time: "Horário", from: "De *", fromPh: "Hotel, aeroporto, endereço", to: "Para", toPh: "Vinícola, evento, hotel",
@@ -121,7 +121,7 @@ const T = {
       sub: "Mendoza is better when someone else drives. We take you there and bring you back: you just enjoy.",
       cta1: "Book your transfer",
       cta2: "Message us on WhatsApp",
-      trust: ["30+ years of experience", "Guaranteed punctuality", "Cars, pick-ups, vans and minibuses"],
+      trust: ["40+ years of experience", "Guaranteed punctuality", "Cars, pick-ups, vans and minibuses"],
     },
     services: { kicker: "Where are you going?", title: "All of Mendoza, with a driver", sub: "Private transfers and experiences for travelers, groups and companies.", cta: "Ask now" },
     items: [
@@ -132,7 +132,7 @@ const T = {
       { kicker: "The real Mendoza", title: "Excursions", text: "Potrerillos, high mountains, Cacheuta, horseback riding and San Rafael with the Atuel Canyon. We take you to the places we've known all our lives.", points: ["Potrerillos and high mountains", "Horseback riding in Mendoza and San Rafael", "Atuel Canyon and Valle Grande"] },
       { kicker: "All together", title: "Groups", text: "Vans and minibuses for friends, families, students and tour groups. One vehicle, one plan, nobody drives.", points: ["Cars, pick-ups, vans and minibuses", "From 1 to 45 passengers", "Tailor-made routes"] },
     ],
-    gallery: { kicker: "30+ years", title: "You enjoy. We drive.", p1: "We are a family business from San Rafael. For more than 30 years we've been moving people around Mendoza: to the snow, the wineries, the parties and the airport.", p2: "Toast in the Uco Valley without watching the clock. Dance until sunrise and get home safe. Step off the plane and find your name on a sign." },
+    gallery: { kicker: "40+ years", title: "You enjoy. We drive.", p1: "We are a family business from San Rafael. For more than 40 years we've been moving people around Mendoza: to the snow, the wineries, the parties and the airport.", p2: "Toast in the Uco Valley without watching the clock. Dance until sunrise and get home safe. Step off the plane and find your name on a sign." },
     form: {
       kicker: "Quote in 1 minute", title: "Book your transfer", sub: "Fill in the details and we'll reply on WhatsApp with a proposal.",
       service: "What do you need?", date: "Date *", time: "Time", from: "From *", fromPh: "Hotel, airport, address", to: "To", toPh: "Winery, event, hotel",
@@ -179,7 +179,7 @@ function Header() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between gap-4">
         <Link href="/" className="font-serif text-xl md:text-2xl font-bold text-white tracking-tight">
-          XUMA<span className="text-[#C8A96A]">.</span>TRAVEL
+          XUMA<span className="text-xuma-accent">.</span>TRAVEL
         </Link>
         <nav className="hidden lg:flex items-center gap-8">
           {[
@@ -197,7 +197,7 @@ function Header() {
           <Button
             onClick={() => WHATSAPP_CONFIG.open(tr.wa)}
             size="sm"
-            className="hidden sm:inline-flex bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white font-medium"
+            className="hidden sm:inline-flex bg-xuma-primary hover:bg-xuma-primary-dark text-white font-medium"
           >
             <MessageCircle className="w-4 h-4 mr-2" />
             WhatsApp
@@ -213,10 +213,10 @@ function Hero() {
   const trustIcons = [Shield, Clock, Car]
   return (
     <section className="relative min-h-screen flex items-end overflow-hidden">
-      <Image src="/mendoza/hero-volcan.jpg" alt="Atardecer en la cordillera, Mendoza" fill priority sizes="100vw" quality={85} className="object-cover" />
+      <Image src="/mendoza/pico-atardecer.jpg" alt="Atardecer en la cordillera, Mendoza" fill priority sizes="100vw" quality={85} className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-b from-[#0B0B0B]/60 via-[#0B0B0B]/10 to-[#0B0B0B]/90" />
       <div className="relative z-10 container mx-auto px-6 pb-24 pt-32">
-        <p className="text-[#C8A96A] font-semibold tracking-[0.3em] uppercase text-sm mb-4">{tr.hero.kicker}</p>
+        <p className="text-xuma-accent font-semibold tracking-[0.3em] uppercase text-sm mb-4">{tr.hero.kicker}</p>
         <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-[0.95] mb-6 max-w-4xl">
           {tr.hero.title1}
           <br />
@@ -227,7 +227,7 @@ function Hero() {
           <Button
             onClick={() => document.getElementById("cotizar")?.scrollIntoView({ behavior: "smooth" })}
             size="lg"
-            className="bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white px-10 py-7 text-lg font-semibold rounded-lg group"
+            className="bg-xuma-primary hover:bg-xuma-primary-dark text-white px-10 py-7 text-lg font-semibold rounded-lg group"
           >
             {tr.hero.cta1}
             <ArrowDown className="w-5 h-5 ml-2 group-hover:translate-y-1 transition-transform" />
@@ -246,7 +246,7 @@ function Hero() {
             const I = trustIcons[i]
             return (
               <div key={label} className="flex items-center gap-2 text-white/90 bg-white/10 px-4 py-2 rounded-full">
-                <I className="w-5 h-5 text-[#C8A96A]" />
+                <I className="w-5 h-5 text-xuma-accent" />
                 <span className="text-sm">{label}</span>
               </div>
             )
@@ -263,7 +263,7 @@ function Services({ onPick }: { onPick: (i: number) => void }) {
     <section id="servicios" className="py-20 md:py-28 bg-[#F8F6F3]">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">{tr.services.kicker}</p>
+          <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">{tr.services.kicker}</p>
           <h2 className="font-serif text-3xl md:text-5xl font-bold text-[#0B0B0B] mb-4">{tr.services.title}</h2>
           <p className="text-[#0B0B0B]/70 text-lg max-w-2xl mx-auto">{tr.services.sub}</p>
         </div>
@@ -276,7 +276,7 @@ function Services({ onPick }: { onPick: (i: number) => void }) {
                   <Image src={IMAGES[i]} alt={s.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover group-hover:scale-105 transition-transform duration-500" />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B]/70 to-transparent" />
                   <div className="absolute bottom-4 left-5 flex items-center gap-2 text-white">
-                    <Icon className="w-5 h-5 text-[#C8A96A]" />
+                    <Icon className="w-5 h-5 text-xuma-accent" />
                     <span className="text-xs tracking-[0.2em] uppercase font-semibold">{s.kicker}</span>
                   </div>
                 </div>
@@ -286,7 +286,7 @@ function Services({ onPick }: { onPick: (i: number) => void }) {
                   <ul className="space-y-2 mb-6">
                     {s.points.map((p) => (
                       <li key={p} className="flex items-start gap-2 text-sm text-[#0B0B0B]/80">
-                        <Check className="w-4 h-4 text-[#6B7D5C] mt-0.5 shrink-0" />
+                        <Check className="w-4 h-4 text-xuma-primary mt-0.5 shrink-0" />
                         {p}
                       </li>
                     ))}
@@ -294,7 +294,7 @@ function Services({ onPick }: { onPick: (i: number) => void }) {
                   <Button
                     onClick={() => onPick(i)}
                     variant="outline"
-                    className="mt-auto border-[#6B7D5C] text-[#6B7D5C] hover:bg-[#6B7D5C] hover:text-white"
+                    className="mt-auto border-xuma-primary text-xuma-primary hover:bg-xuma-primary hover:text-white"
                   >
                     {tr.services.cta}
                   </Button>
@@ -316,7 +316,7 @@ function Gallery() {
       <div className="container mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-[#C8A96A] tracking-[0.3em] uppercase text-sm mb-4">{tr.gallery.kicker}</p>
+            <p className="text-xuma-accent tracking-[0.3em] uppercase text-sm mb-4">{tr.gallery.kicker}</p>
             <h2 className="font-serif text-4xl md:text-5xl font-bold text-white mb-6">{tr.gallery.title}</h2>
             <p className="text-white/70 text-lg leading-relaxed mb-4">{tr.gallery.p1}</p>
             <p className="text-white/70 text-lg leading-relaxed">{tr.gallery.p2}</p>
@@ -373,7 +373,7 @@ function FAQ() {
             <details key={x.q} className="group border border-[#0B0B0B]/10 rounded-xl p-5 open:shadow-md">
               <summary className="cursor-pointer font-semibold text-[#0B0B0B] list-none flex justify-between items-center">
                 {x.q}
-                <span className="text-[#6B7D5C] group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+                <span className="text-xuma-primary group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
               </summary>
               <p className="text-[#0B0B0B]/70 mt-3 leading-relaxed">{x.a}</p>
             </details>
@@ -383,11 +383,11 @@ function FAQ() {
           <p className="text-[#0B0B0B]/70 mb-4 flex items-center justify-center gap-2">
             <MapPin className="w-4 h-4" /> Mendoza · San Rafael · Las Leñas
           </p>
-          <Link href="/traslados-las-lenas" className="text-[#6B7D5C] font-medium hover:underline">
+          <Link href="/traslados-las-lenas" className="text-xuma-primary font-medium hover:underline">
             {tr.lasLenas}
           </Link>
           <br />
-          <Link href="/san-rafael-malargue" className="inline-block mt-3 text-[#5A1E2A] font-medium hover:underline">
+          <Link href="/san-rafael-malargue" className="inline-block mt-3 text-xuma-deep font-medium hover:underline">
             {tr.cross}
           </Link>
         </div>

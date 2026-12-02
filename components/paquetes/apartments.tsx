@@ -24,14 +24,14 @@ export function PaquetesApartments() {
               <div className="flex flex-col md:flex-row md:items-center gap-8">
                 {/* Icon */}
                 <div className="flex-shrink-0">
-                  <div className="w-16 h-16 rounded-2xl bg-[#C8A96A]/20 flex items-center justify-center">
-                    <Building2 className="w-8 h-8 text-[#C8A96A]" />
+                  <div className="w-16 h-16 rounded-2xl bg-xuma-accent/20 flex items-center justify-center">
+                    <Building2 className="w-8 h-8 text-xuma-accent" />
                   </div>
                 </div>
                 
                 {/* Content */}
                 <div className="flex-grow">
-                  <Badge className="bg-[#C8A96A]/20 text-[#C8A96A] hover:bg-[#C8A96A]/30 border-[#C8A96A]/40 mb-4">
+                  <Badge className="bg-xuma-accent/20 text-xuma-accent hover:bg-xuma-accent/30 border-xuma-accent/40 mb-4">
                     {t("paquetesPage.apartments.badge")}
                   </Badge>
                   
@@ -46,7 +46,7 @@ export function PaquetesApartments() {
                   <ul className="grid grid-cols-2 gap-3 mb-6">
                     {features.map((feature, idx) => (
                       <li key={idx} className="flex items-center gap-2 text-white/80">
-                        <CheckCircle className="w-4 h-4 text-[#6B7D5C] flex-shrink-0" />
+                        <CheckCircle className="w-4 h-4 text-xuma-primary flex-shrink-0" />
                         <span className="text-sm">{feature}</span>
                       </li>
                     ))}
@@ -54,7 +54,7 @@ export function PaquetesApartments() {
                   
                   <Button 
                     onClick={scrollToForm}
-                    className="bg-[#C8A96A] hover:bg-[#b89a5f] text-[#0B0B0B] font-semibold group"
+                    className="bg-xuma-accent hover:bg-xuma-accent-dark text-[#0B0B0B] font-semibold group"
                   >
                     {t("paquetesPage.apartments.cta")}
                     <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />

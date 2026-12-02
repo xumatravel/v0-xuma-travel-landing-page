@@ -23,7 +23,7 @@ export function LasLenasContact() {
         <div className="max-w-4xl mx-auto">
           {/* Header */}
           <div className="text-center mb-12">
-            <p className="text-[#C8A96A] font-medium tracking-wider uppercase text-sm mb-3">
+            <p className="text-xuma-accent font-medium tracking-wider uppercase text-sm mb-3">
               {t("lasLenasPage.contact.badge")}
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 text-balance">
@@ -39,7 +39,7 @@ export function LasLenasContact() {
             <Button
               onClick={scrollToForm}
               size="lg"
-              className="bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white px-10 py-7 text-lg font-semibold"
+              className="bg-xuma-primary hover:bg-xuma-primary-dark text-white px-10 py-7 text-lg font-semibold"
             >
               <ArrowDown className="w-5 h-5 mr-2" />
               {t("lasLenasPage.contact.quote")}
@@ -59,8 +59,8 @@ export function LasLenasContact() {
             <CardContent className="p-8 md:p-12">
               <div className="grid md:grid-cols-3 gap-8">
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full bg-[#6B7D5C]/20 flex items-center justify-center">
-                    <Phone className="w-5 h-5 text-[#6B7D5C]" />
+                  <div className="w-12 h-12 rounded-full bg-xuma-primary/20 flex items-center justify-center">
+                    <Phone className="w-5 h-5 text-xuma-primary" />
                   </div>
                   <div>
                     <p className="text-white/60 text-sm">{t("lasLenasPage.contact.phone")}</p>
@@ -69,8 +69,8 @@ export function LasLenasContact() {
                 </div>
 
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full bg-[#6B7D5C]/20 flex items-center justify-center">
-                    <Mail className="w-5 h-5 text-[#6B7D5C]" />
+                  <div className="w-12 h-12 rounded-full bg-xuma-primary/20 flex items-center justify-center">
+                    <Mail className="w-5 h-5 text-xuma-primary" />
                   </div>
                   <div>
                     <p className="text-white/60 text-sm">{t("lasLenasPage.contact.email")}</p>
@@ -79,8 +79,8 @@ export function LasLenasContact() {
                 </div>
 
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full bg-[#6B7D5C]/20 flex items-center justify-center">
-                    <Clock className="w-5 h-5 text-[#6B7D5C]" />
+                  <div className="w-12 h-12 rounded-full bg-xuma-primary/20 flex items-center justify-center">
+                    <Clock className="w-5 h-5 text-xuma-primary" />
                   </div>
                   <div>
                     <p className="text-white/60 text-sm">{t("lasLenasPage.contact.hours")}</p>

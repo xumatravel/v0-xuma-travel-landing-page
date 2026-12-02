@@ -61,7 +61,7 @@ export function PaquetesHotels() {
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-14">
-          <Badge className="bg-[#6B7D5C]/20 text-[#6B7D5C] hover:bg-[#6B7D5C]/30 border-[#6B7D5C]/40 mb-4">
+          <Badge className="bg-xuma-primary/20 text-xuma-primary hover:bg-xuma-primary/30 border-xuma-primary/40 mb-4">
             {t("paquetesPage.hotels.badge")}
           </Badge>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B0B0B] mb-4 text-balance">
@@ -91,7 +91,7 @@ export function PaquetesHotels() {
                   </div>
                   <div className="flex gap-0.5">
                     {Array.from({ length: hotel.stars }).map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-[#C8A96A] text-[#C8A96A]" />
+                      <Star key={i} className="w-4 h-4 fill-xuma-accent text-xuma-accent" />
                     ))}
                   </div>
                 </div>
@@ -102,12 +102,12 @@ export function PaquetesHotels() {
                 
                 <div className="flex items-center gap-2 mb-4">
                   {hotel.hasHalfBoard ? (
-                    <div className="flex items-center gap-2 text-[#6B7D5C] text-sm">
+                    <div className="flex items-center gap-2 text-xuma-primary text-sm">
                       <Utensils className="w-4 h-4" />
                       <span>{t("paquetesPage.hotels.halfBoard")}</span>
                     </div>
                   ) : (
-                    <div className="flex items-center gap-2 text-[#C8A96A] text-sm">
+                    <div className="flex items-center gap-2 text-xuma-accent text-sm">
                       <Coffee className="w-4 h-4" />
                       <span>{t("paquetesPage.hotels.breakfastOnly")}</span>
                     </div>

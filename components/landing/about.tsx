@@ -12,7 +12,7 @@ export function About() {
       <div className="container mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div>
-            <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">
+            <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">
               {t("nav.about")}
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B0B0B] mb-6 text-balance">
@@ -30,7 +30,7 @@ export function About() {
             <ul className="space-y-4">
               {values.map((value, index) => (
                 <li key={index} className="flex items-center gap-4">
-                  <CheckCircle className="w-6 h-6 text-[#6B7D5C] flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-xuma-primary flex-shrink-0" />
                   <span className="text-[#0B0B0B]/80 font-medium">{value}</span>
                 </li>
               ))}

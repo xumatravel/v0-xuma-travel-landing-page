@@ -205,7 +205,7 @@ WhatsApp: ${formData.whatsapp}`
         <div className="max-w-3xl mx-auto">
           {/* Header */}
           <div className="text-center mb-10">
-            <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">
+            <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">
               {t("paquetesPage.form.badge")}
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B0B0B] mb-4 text-balance">
@@ -223,7 +223,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 1: Trip Type */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       1
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("paquetesPage.form.step1")}</h3>
@@ -240,8 +240,8 @@ WhatsApp: ${formData.whatsapp}`
                         htmlFor={type}
                         className={`flex flex-col items-center gap-1 p-4 rounded-xl border-2 cursor-pointer transition-all text-center ${
                           formData.tripType === type
-                            ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
-                            : "border-[#0B0B0B]/10 hover:border-[#6B7D5C]/50"
+                            ? "border-xuma-primary bg-xuma-primary/5"
+                            : "border-[#0B0B0B]/10 hover:border-xuma-primary/50"
                         }`}
                       >
                         <RadioGroupItem value={type} id={type} className="sr-only" />
@@ -255,7 +255,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 2: Lodging */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       2
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("paquetesPage.form.step2")}</h3>
@@ -315,7 +315,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 3: Dates */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       3
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("paquetesPage.form.step3")}</h3>
@@ -392,7 +392,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 4: Passengers */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       4
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("paquetesPage.form.step4")}</h3>
@@ -455,7 +455,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 5: Additional Services */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       5
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("paquetesPage.form.step5Title")}</h3>
@@ -477,7 +477,7 @@ WhatsApp: ${formData.whatsapp}`
                           htmlFor="skipass-yes"
                           className={`flex items-center gap-2 px-4 py-3 rounded-lg border-2 cursor-pointer transition-all ${
                             formData.wantSkiPass
-                              ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
+                              ? "border-xuma-primary bg-xuma-primary/5"
                               : "border-[#0B0B0B]/10"
                           }`}
                         >
@@ -488,7 +488,7 @@ WhatsApp: ${formData.whatsapp}`
                           htmlFor="skipass-no"
                           className={`flex items-center gap-2 px-4 py-3 rounded-lg border-2 cursor-pointer transition-all ${
                             !formData.wantSkiPass
-                              ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
+                              ? "border-xuma-primary bg-xuma-primary/5"
                               : "border-[#0B0B0B]/10"
                           }`}
                         >
@@ -513,7 +513,7 @@ WhatsApp: ${formData.whatsapp}`
                           htmlFor="equipment-yes"
                           className={`flex items-center gap-2 px-4 py-3 rounded-lg border-2 cursor-pointer transition-all ${
                             formData.wantSkiEquipment
-                              ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
+                              ? "border-xuma-primary bg-xuma-primary/5"
                               : "border-[#0B0B0B]/10"
                           }`}
                         >
@@ -524,7 +524,7 @@ WhatsApp: ${formData.whatsapp}`
                           htmlFor="equipment-no"
                           className={`flex items-center gap-2 px-4 py-3 rounded-lg border-2 cursor-pointer transition-all ${
                             !formData.wantSkiEquipment
-                              ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
+                              ? "border-xuma-primary bg-xuma-primary/5"
                               : "border-[#0B0B0B]/10"
                           }`}
                         >
@@ -549,7 +549,7 @@ WhatsApp: ${formData.whatsapp}`
                           htmlFor="transfer-yes"
                           className={`flex items-center gap-2 px-4 py-3 rounded-lg border-2 cursor-pointer transition-all ${
                             formData.needTransfer
-                              ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
+                              ? "border-xuma-primary bg-xuma-primary/5"
                               : "border-[#0B0B0B]/10"
                           }`}
                         >
@@ -560,7 +560,7 @@ WhatsApp: ${formData.whatsapp}`
                           htmlFor="transfer-no"
                           className={`flex items-center gap-2 px-4 py-3 rounded-lg border-2 cursor-pointer transition-all ${
                             !formData.needTransfer
-                              ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
+                              ? "border-xuma-primary bg-xuma-primary/5"
                               : "border-[#0B0B0B]/10"
                           }`}
                         >
@@ -585,7 +585,7 @@ WhatsApp: ${formData.whatsapp}`
                           htmlFor="charter-yes"
                           className={`flex items-center gap-2 px-4 py-3 rounded-lg border-2 cursor-pointer transition-all ${
                             formData.needCharter
-                              ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
+                              ? "border-xuma-primary bg-xuma-primary/5"
                               : "border-[#0B0B0B]/10"
                           }`}
                         >
@@ -596,7 +596,7 @@ WhatsApp: ${formData.whatsapp}`
                           htmlFor="charter-no"
                           className={`flex items-center gap-2 px-4 py-3 rounded-lg border-2 cursor-pointer transition-all ${
                             !formData.needCharter
-                              ? "border-[#6B7D5C] bg-[#6B7D5C]/5"
+                              ? "border-xuma-primary bg-xuma-primary/5"
                               : "border-[#0B0B0B]/10"
                           }`}
                         >
@@ -611,7 +611,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 6: Contact */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       6
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("paquetesPage.form.step6")}</h3>
@@ -662,7 +662,7 @@ WhatsApp: ${formData.whatsapp}`
                 {/* Section 7: Observations */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">
-                    <div className="w-8 h-8 rounded-full bg-[#6B7D5C] text-white flex items-center justify-center text-sm font-bold">
+                    <div className="w-8 h-8 rounded-full bg-xuma-primary text-white flex items-center justify-center text-sm font-bold">
                       7
                     </div>
                     <h3 className="font-semibold text-[#0B0B0B] text-lg">{t("paquetesPage.form.step7")}</h3>
@@ -680,7 +680,7 @@ WhatsApp: ${formData.whatsapp}`
                       placeholder={t("paquetesPage.form.observationsPlaceholder")}
                       value={formData.observations}
                       onChange={(e) => updateForm("observations", e.target.value)}
-                      className="w-full min-h-[120px] px-4 py-3 rounded-lg border border-input bg-background text-sm resize-y focus:outline-none focus:ring-2 focus:ring-[#6B7D5C] focus:ring-offset-2"
+                      className="w-full min-h-[120px] px-4 py-3 rounded-lg border border-input bg-background text-sm resize-y focus:outline-none focus:ring-2 focus:ring-xuma-primary focus:ring-offset-2"
                       rows={4}
                     />
                   </div>
@@ -691,7 +691,7 @@ WhatsApp: ${formData.whatsapp}`
                   <Button
                     type="submit"
                     disabled={!isFormValid || isSubmitting}
-                    className="w-full bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white py-7 text-lg font-semibold transition-all duration-300 rounded-lg disabled:opacity-50"
+                    className="w-full bg-xuma-primary hover:bg-xuma-primary-dark text-white py-7 text-lg font-semibold transition-all duration-300 rounded-lg disabled:opacity-50"
                   >
                     {isSubmitting ? (
                       <>
@@ -709,15 +709,15 @@ WhatsApp: ${formData.whatsapp}`
                   {/* Trust signals */}
                   <div className="flex flex-wrap items-center justify-center gap-6 mt-6 text-[#0B0B0B]/60 text-sm">
                     <div className="flex items-center gap-2">
-                      <Clock className="w-4 h-4 text-[#6B7D5C]" />
+                      <Clock className="w-4 h-4 text-xuma-primary" />
                       <span>{t("lasLenasPage.form.immediateResponse")}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Shield className="w-4 h-4 text-[#6B7D5C]" />
+                      <Shield className="w-4 h-4 text-xuma-primary" />
                       <span>{t("lasLenasPage.form.noCommitment")}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Check className="w-4 h-4 text-[#6B7D5C]" />
+                      <Check className="w-4 h-4 text-xuma-primary" />
                       <span>{t("lasLenasPage.form.freeQuote")}</span>
                     </div>
                   </div>

@@ -113,7 +113,7 @@ export function LasLenasTestimonials() {
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
-          <p className="text-[#C8A96A] font-medium tracking-wider uppercase text-sm mb-3">
+          <p className="text-xuma-accent font-medium tracking-wider uppercase text-sm mb-3">
             {t("lasLenasPage.testimonials.badge")}
           </p>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 text-balance">
@@ -129,18 +129,18 @@ export function LasLenasTestimonials() {
           {currentTestimonials.slice(0, 3).map((testimonial, index) => (
             <Card
               key={index}
-              className="bg-white/5 border-white/10 hover:border-[#6B7D5C]/50 transition-colors"
+              className="bg-white/5 border-white/10 hover:border-xuma-primary/50 transition-colors"
             >
               <CardContent className="p-6">
                 {/* Quote Icon */}
-                <Quote className="w-10 h-10 text-[#6B7D5C]/30 mb-4" />
+                <Quote className="w-10 h-10 text-xuma-primary/30 mb-4" />
 
                 {/* Rating */}
                 <div className="flex gap-1 mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
                     <Star
                       key={i}
-                      className="w-4 h-4 text-[#C8A96A] fill-[#C8A96A]"
+                      className="w-4 h-4 text-xuma-accent fill-xuma-accent"
                     />
                   ))}
                 </div>

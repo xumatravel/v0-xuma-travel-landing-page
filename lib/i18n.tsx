@@ -81,7 +81,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenas.ctaTransfers": "Descubre nuestros traslados",
     "lasLenas.stats.trips": "Miles de viajes",
     "lasLenas.stats.experience": "40+ años",
-    "lasLenas.stats.satisfaction": "99% satisfacción",
+    "lasLenas.stats.satisfaction": "ES · PT · EN",
 
     // Upsell Section
     "upsell.title": "Transforma tu Transfer en una Experiencia Completa",
@@ -117,10 +117,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "brand.result": "Experiencia premium sin fricciones en Mendoza",
 
     // Trust Stats
-    "trust.passengers": "Pasajeros por temporada",
-    "trust.years": "Años de experiencia (empresa familiar)",
-    "trust.satisfaction": "Satisfacción",
-    "trust.support": "Soporte",
+    "trust.passengers": "Años como transporte de Las Leñas",
+    "trust.years": "Años en la ruta (empresa familiar)",
+    "trust.satisfaction": "Destinos: Las Leñas, Mendoza, San Rafael y Malargüe",
+    "trust.support": "Idiomas: español, portugués e inglés",
     "trust.supportValue": "24/7",
 
     // Contact
@@ -217,10 +217,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.hero.response": "Te respondemos en menos de 30 minutos",
 
     // Trust Stats
-    "lasLenasPage.trust.transfers": "Transfers realizados",
-    "lasLenasPage.trust.safe": "Llegadas seguras",
-    "lasLenasPage.trust.service": "Servicio disponible",
-    "lasLenasPage.trust.satisfaction": "Clientes satisfechos",
+    "lasLenasPage.trust.transfers": "Años en la ruta",
+    "lasLenasPage.trust.safe": "Años con Las Leñas",
+    "lasLenasPage.trust.service": "Atención en tu idioma",
+    "lasLenasPage.trust.satisfaction": "Viajes en la temporada 2026",
 
     // Quote Form
     "lasLenasPage.form.badge": "Cotizador de Traslados",
@@ -331,7 +331,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.whyUs.diff4.desc": "Conocemos cada curva del camino. Viaja tranquilo.",
     "lasLenasPage.whyUs.stats.trips": "Viajes/Temporada",
     "lasLenasPage.whyUs.stats.exp": "Años Exp.",
-    "lasLenasPage.whyUs.stats.satisfaction": "Satisfacción",
+    "lasLenasPage.whyUs.stats.satisfaction": "Años con Las Leñas",
 
     // Route Info
     "lasLenasPage.route.badge": "Información del viaje",
@@ -414,7 +414,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "skiPackages.title": "Paquetes Ski en Las Leñas",
     "skiPackages.subtitle": "Hoteles, departamentos, pases y transfers coordinados en un solo lugar.",
     "skiPackages.hotels.title": "Hoteles en Las Leñas",
-    "skiPackages.hotels.features": ["Skiweek / Miniweek / Extraweek", "Media pensión incluida", "Pases de ski opcionales", "Ubicaci��n privilegiada"],
+    "skiPackages.hotels.features": ["Skiweek / Miniweek / Extraweek", "Media pensión incluida", "Pases de ski opcionales", "Ubicación privilegiada"],
     "skiPackages.hotels.cta": "Cotizar Hotel",
     "skiPackages.apartments.title": "Departamentos",
     "skiPackages.apartments.features": ["Equipados con ropa blanca", "Ideal para grupos y familias", "Desayuno incluido", "Cocina completa"],
@@ -428,7 +428,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "paquetesPage.meta.description": "Paquetes de ski completos en Las Leñas. Hoteles, departamentos, pases y transfers coordinados. Skiweek, Miniweek y Extraweek. Cotiza ahora.",
     
     // Paquetes Hero
-    "paquetesPage.badge": "Temporada Ski 2025",
+    "paquetesPage.badge": "Temporada Ski 2027",
     "paquetesPage.hero.title": "Paquetes Ski & Hotelería en Las Leñas",
     "paquetesPage.hero.subtitle": "Coordinamos tu viaje completo: hotel, pases, transfers y experiencias de nieve.",
     "paquetesPage.hero.trust1": "Hoteles oficiales",
@@ -665,13 +665,13 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Las Leñas Section
     "lasLenas.title": "Las Leñas: Nossa Especialidade",
     "lasLenas.subtitle": "Fornecedor Oficial de Transporte",
-    "lasLenas.description": "Com mais de 30 anos de experiência, somos o parceiro de transporte mais confiável para o Vale de Las Leñas. Nossa trajetória nos torna especialistas nas condições da estrada e nas necessidades dos viajantes.",
+    "lasLenas.description": "Com mais de 40 anos de experiência, somos o parceiro de transporte mais confiável para o Vale de Las Leñas. Nossa trajetória nos torna especialistas nas condições da estrada e nas necessidades dos viajantes.",
     "lasLenas.badge": "Fornecedor Oficial",
     "lasLenas.cta": "Descubra nossos pacotes de ski",
     "lasLenas.ctaTransfers": "Descubra nossos transfers",
     "lasLenas.stats.trips": "Milhares de viagens",
-    "lasLenas.stats.experience": "30+ anos",
-    "lasLenas.stats.satisfaction": "99% satisfação",
+    "lasLenas.stats.experience": "40+ anos",
+    "lasLenas.stats.satisfaction": "ES · PT · EN",
 
     // Upsell Section
     "upsell.title": "Transforme seu Transfer em uma Experiência Completa",
@@ -707,10 +707,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "brand.result": "Experiência premium sem atritos em Mendoza",
 
     // Trust Stats
-    "trust.passengers": "Passageiros por temporada",
-    "trust.years": "Anos de experiência (empresa familiar)",
-    "trust.satisfaction": "Satisfação",
-    "trust.support": "Suporte",
+    "trust.passengers": "Anos como transporte de Las Leñas",
+    "trust.years": "Anos na estrada (empresa familiar)",
+    "trust.satisfaction": "Destinos: Las Leñas, Mendoza, San Rafael e Malargüe",
+    "trust.support": "Idiomas: espanhol, português e inglês",
     "trust.supportValue": "24/7",
 
     // Contact
@@ -758,7 +758,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // About
     "about.title": "Sobre a XUMA TRAVEL",
-    "about.description": "Somos uma empresa familiar com mais de 30 anos coordenando viagens premium em Mendoza. Nossa missão é simples: fazer com que cada viagem seja impecável, desde o primeiro contato até a volta para casa.",
+    "about.description": "Somos uma empresa familiar com mais de 40 anos coordenando viagens premium em Mendoza. Nossa missão é simples: fazer com que cada viagem seja impecável, desde o primeiro contato até a volta para casa.",
     "about.values.title": "Nossos Valores",
     "about.values.items": ["Excelência em serviço", "Atendimento personalizado", "Compromisso com a segurança", "Paixão por Mendoza"],
 
@@ -807,10 +807,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.hero.response": "Respondemos em menos de 30 minutos",
 
     // Trust Stats
-    "lasLenasPage.trust.transfers": "Transfers realizados",
-    "lasLenasPage.trust.safe": "Chegadas seguras",
-    "lasLenasPage.trust.service": "Serviço disponível",
-    "lasLenasPage.trust.satisfaction": "Clientes satisfeitos",
+    "lasLenasPage.trust.transfers": "Anos na estrada",
+    "lasLenasPage.trust.safe": "Anos com Las Leñas",
+    "lasLenasPage.trust.service": "Atendimento no seu idioma",
+    "lasLenasPage.trust.satisfaction": "Viagens na temporada 2026",
 
     // Quote Form
     "lasLenasPage.form.badge": "Cotador de Transfers",
@@ -868,7 +868,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.form.freeQuote": "Cotação gratuita",
 
     // WhatsApp Message
-    "lasLenasPage.whatsapp.greeting": "Olá, quero solicitar uma cotação de transfer para Las Le��as:",
+    "lasLenasPage.whatsapp.greeting": "Olá, quero solicitar uma cotação de transfer para Las Leñas:",
     "lasLenasPage.whatsapp.serviceType": "Tipo de serviço",
     "lasLenasPage.whatsapp.vehicle": "Veículo",
     "lasLenasPage.whatsapp.passengersCount": "Quantidade de passageiros",
@@ -921,7 +921,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.whyUs.diff4.desc": "Conhecemos cada curva do caminho. Viaje tranquilo.",
     "lasLenasPage.whyUs.stats.trips": "Viagens/Temporada",
     "lasLenasPage.whyUs.stats.exp": "Anos Exp.",
-    "lasLenasPage.whyUs.stats.satisfaction": "Satisfação",
+    "lasLenasPage.whyUs.stats.satisfaction": "Anos com Las Leñas",
 
     // Route Info
     "lasLenasPage.route.badge": "Informação da viagem",
@@ -1018,7 +1018,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "paquetesPage.meta.description": "Pacotes de ski completos em Las Leñas. Hotéis, apartamentos, passes e transfers coordenados. Skiweek, Miniweek e Extraweek. Solicite cotação.",
     
     // Paquetes Hero
-    "paquetesPage.badge": "Temporada Ski 2025",
+    "paquetesPage.badge": "Temporada Ski 2027",
     "paquetesPage.hero.title": "Pacotes Ski & Hotelaria em Las Leñas",
     "paquetesPage.hero.subtitle": "Coordenamos sua viagem completa: hotel, passes, transfers e experiências de neve.",
     "paquetesPage.hero.trust1": "Hotéis oficiais",
@@ -1255,13 +1255,13 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Las Leñas Section
     "lasLenas.title": "Las Leñas: Our Expertise",
     "lasLenas.subtitle": "Official Transportation Provider",
-    "lasLenas.description": "With over 30 years of experience, we are the most trusted transportation partner for Valle de Las Leñas. Our track record makes us experts in road conditions and traveler needs.",
+    "lasLenas.description": "With over 40 years of experience, we are the most trusted transportation partner for Valle de Las Leñas. Our track record makes us experts in road conditions and traveler needs.",
     "lasLenas.badge": "Official Provider",
     "lasLenas.cta": "Discover our ski packages",
     "lasLenas.ctaTransfers": "Discover our transfers",
     "lasLenas.stats.trips": "Thousands of trips",
-    "lasLenas.stats.experience": "30+ years",
-    "lasLenas.stats.satisfaction": "99% satisfaction",
+    "lasLenas.stats.experience": "40+ years",
+    "lasLenas.stats.satisfaction": "ES · PT · EN",
 
     // Upsell Section
     "upsell.title": "Turn Your Transfer into a Complete Mendoza Experience",
@@ -1297,10 +1297,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "brand.result": "Frictionless premium experience in Mendoza",
 
     // Trust Stats
-    "trust.passengers": "Passengers per season",
-    "trust.years": "Years of experience (family business)",
-    "trust.satisfaction": "Satisfaction",
-    "trust.support": "Support",
+    "trust.passengers": "Years as Las Leñas transport",
+    "trust.years": "Years on the road (family business)",
+    "trust.satisfaction": "Destinations: Las Leñas, Mendoza, San Rafael and Malargüe",
+    "trust.support": "Languages: Spanish, Portuguese and English",
     "trust.supportValue": "24/7",
 
     // Contact
@@ -1348,7 +1348,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // About
     "about.title": "About XUMA TRAVEL",
-    "about.description": "We are a family business with over 30 years coordinating premium trips in Mendoza. Our mission is simple: make every trip flawless, from first contact to returning home.",
+    "about.description": "We are a family business with over 40 years coordinating premium trips in Mendoza. Our mission is simple: make every trip flawless, from first contact to returning home.",
     "about.values.title": "Our Values",
     "about.values.items": ["Service excellence", "Personalized attention", "Safety commitment", "Passion for Mendoza"],
 
@@ -1397,10 +1397,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.hero.response": "We respond in less than 30 minutes",
 
     // Trust Stats
-    "lasLenasPage.trust.transfers": "Transfers completed",
-    "lasLenasPage.trust.safe": "Safe arrivals",
-    "lasLenasPage.trust.service": "Service available",
-    "lasLenasPage.trust.satisfaction": "Satisfied customers",
+    "lasLenasPage.trust.transfers": "Years on the road",
+    "lasLenasPage.trust.safe": "Years with Las Leñas",
+    "lasLenasPage.trust.service": "Service in your language",
+    "lasLenasPage.trust.satisfaction": "Trips in the 2026 season",
 
     // Quote Form
     "lasLenasPage.form.badge": "Transfer Quote",
@@ -1511,7 +1511,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.whyUs.diff4.desc": "We know every curve of the road. Travel with peace of mind.",
     "lasLenasPage.whyUs.stats.trips": "Trips/Season",
     "lasLenasPage.whyUs.stats.exp": "Years Exp.",
-    "lasLenasPage.whyUs.stats.satisfaction": "Satisfaction",
+    "lasLenasPage.whyUs.stats.satisfaction": "Years with Las Leñas",
 
     // Route Info
     "lasLenasPage.route.badge": "Trip Information",
@@ -1608,7 +1608,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "paquetesPage.meta.description": "Complete ski packages in Las Leñas. Hotels, apartments, passes and transfers coordinated. Skiweek, Miniweek and Extraweek. Get a quote now.",
     
     // Paquetes Hero
-    "paquetesPage.badge": "Ski Season 2025",
+    "paquetesPage.badge": "Ski Season 2027",
     "paquetesPage.hero.title": "Ski Packages & Hotels in Las Leñas",
     "paquetesPage.hero.subtitle": "We coordinate your complete trip: hotel, passes, transfers and snow experiences.",
     "paquetesPage.hero.trust1": "Official hotels",

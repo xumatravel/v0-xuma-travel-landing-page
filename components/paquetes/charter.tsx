@@ -25,14 +25,14 @@ export function PaquetesCharter() {
               <div className="flex flex-col md:flex-row md:items-center gap-8">
                 {/* Icon */}
                 <div className="flex-shrink-0">
-                  <div className="w-16 h-16 rounded-2xl bg-[#6B7D5C]/20 flex items-center justify-center">
-                    <Bus className="w-8 h-8 text-[#6B7D5C]" />
+                  <div className="w-16 h-16 rounded-2xl bg-xuma-primary/20 flex items-center justify-center">
+                    <Bus className="w-8 h-8 text-xuma-primary" />
                   </div>
                 </div>
                 
                 {/* Content */}
                 <div className="flex-grow">
-                  <Badge className="bg-[#6B7D5C]/20 text-[#6B7D5C] hover:bg-[#6B7D5C]/30 border-[#6B7D5C]/40 mb-4">
+                  <Badge className="bg-xuma-primary/20 text-xuma-primary hover:bg-xuma-primary/30 border-xuma-primary/40 mb-4">
                     {t("paquetesPage.charter.badge")}
                   </Badge>
                   
@@ -47,7 +47,7 @@ export function PaquetesCharter() {
                   <ul className="grid grid-cols-2 gap-3 mb-6">
                     {features.map((feature, idx) => (
                       <li key={idx} className="flex items-center gap-2 text-[#0B0B0B]/80">
-                        <CheckCircle className="w-4 h-4 text-[#6B7D5C] flex-shrink-0" />
+                        <CheckCircle className="w-4 h-4 text-xuma-primary flex-shrink-0" />
                         <span className="text-sm">{feature}</span>
                       </li>
                     ))}

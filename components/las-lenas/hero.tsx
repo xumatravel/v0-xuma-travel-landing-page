@@ -23,7 +23,7 @@ export function LasLenasHero() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <Image
-          src="/ski-resort.jpg"
+          src="/mountain-road.jpg"
           alt="Las Leñas Ski Resort - Montañas nevadas"
           fill
           className="object-cover animate-slow-zoom"
@@ -36,7 +36,7 @@ export function LasLenasHero() {
       <div className="relative z-10 container mx-auto px-6 pt-24 pb-16">
         <div className="max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <Badge className="bg-[#C8A96A] text-[#0B0B0B] hover:bg-[#C8A96A] text-sm px-4 py-2 font-bold mb-8 inline-flex items-center justify-center gap-2.5">
+          <Badge className="bg-xuma-accent text-[#0B0B0B] hover:bg-xuma-accent text-sm px-4 py-2 font-bold mb-8 inline-flex items-center justify-center gap-2.5">
             <Image
               src="/las-lenas-logo.png"
               alt="Las Leñas"
@@ -61,15 +61,15 @@ export function LasLenasHero() {
           {/* Trust Indicators - Micro confianza */}
           <div className="flex flex-wrap justify-center gap-4 md:gap-6 mb-10">
             <div className="flex items-center gap-2 text-white/90 bg-white/10 px-4 py-2 rounded-full">
-              <Shield className="w-5 h-5 text-[#6B7D5C]" />
+              <Shield className="w-5 h-5 text-xuma-primary" />
               <span className="text-sm">{t("lasLenasPage.hero.trust1")}</span>
             </div>
             <div className="flex items-center gap-2 text-white/90 bg-white/10 px-4 py-2 rounded-full">
-              <Clock className="w-5 h-5 text-[#6B7D5C]" />
+              <Clock className="w-5 h-5 text-xuma-primary" />
               <span className="text-sm">{t("lasLenasPage.hero.trust2")}</span>
             </div>
             <div className="flex items-center gap-2 text-white/90 bg-white/10 px-4 py-2 rounded-full">
-              <Award className="w-5 h-5 text-[#6B7D5C]" />
+              <Award className="w-5 h-5 text-xuma-primary" />
               <span className="text-sm">{t("lasLenasPage.hero.trust3")}</span>
             </div>
           </div>
@@ -79,7 +79,7 @@ export function LasLenasHero() {
             <Button
               onClick={scrollToForm}
               size="lg"
-              className="bg-[#6B7D5C] hover:bg-[#5a6b4d] hover:scale-105 hover:shadow-lg text-white px-10 py-7 text-lg font-semibold transition-all duration-300 rounded-lg group"
+              className="bg-xuma-primary hover:bg-xuma-primary-dark hover:scale-105 hover:shadow-lg text-white px-10 py-7 text-lg font-semibold transition-all duration-300 rounded-lg group"
             >
               {t("lasLenasPage.hero.cta1")}
               <ArrowDown className="w-5 h-5 ml-2 group-hover:translate-y-1 transition-transform" />
@@ -87,7 +87,7 @@ export function LasLenasHero() {
             <Button
               onClick={handleWhatsApp}
               size="lg"
-              className="bg-gray-500 text-white hover:bg-white hover:text-gray-800 px-10 py-7 text-lg transition-colors rounded-lg"
+              className="bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-gray-800 border border-white/20 px-10 py-7 text-lg transition-colors rounded-lg"
             >
               <MessageCircle className="w-5 h-5 mr-2" />
               {t("lasLenasPage.hero.cta2")}

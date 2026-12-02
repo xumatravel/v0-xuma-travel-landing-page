@@ -17,9 +17,9 @@ export function Testimonials() {
     <section className="py-20 md:py-28 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-[#6B7D5C]/10 border border-[#6B7D5C]/20 rounded-full px-4 py-2 mb-6">
-            <Users className="w-4 h-4 text-[#6B7D5C]" />
-            <span className="text-[#6B7D5C] text-sm font-bold">
+          <div className="inline-flex items-center gap-2 bg-xuma-primary/10 border border-xuma-primary/20 rounded-full px-4 py-2 mb-6">
+            <Users className="w-4 h-4 text-xuma-primary" />
+            <span className="text-xuma-primary text-sm font-bold">
               {t("testimonials.subtitle")}
             </span>
           </div>
@@ -34,14 +34,14 @@ export function Testimonials() {
               key={index}
               className="relative bg-[#F8F6F3] rounded-2xl p-8 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
             >
-              <Quote className="absolute top-6 right-6 w-10 h-10 text-[#6B7D5C]/20" />
+              <Quote className="absolute top-6 right-6 w-10 h-10 text-xuma-primary/20" />
               
               {/* Stars */}
               <div className="flex gap-1 mb-4">
                 {[...Array(5)].map((_, i) => (
                   <Star
                     key={i}
-                    className="w-4 h-4 fill-[#C8A96A] text-[#C8A96A]"
+                    className="w-4 h-4 fill-xuma-accent text-xuma-accent"
                   />
                 ))}
               </div>

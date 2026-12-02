@@ -46,7 +46,7 @@ export function PaquetesHeader() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <span className="font-serif text-xl md:text-2xl font-bold text-white tracking-tight">
-              XUMA<span className="text-[#C8A96A]">.</span>TRAVEL
+              XUMA<span className="text-xuma-accent">.</span>TRAVEL
             </span>
           </Link>
 
@@ -69,7 +69,7 @@ export function PaquetesHeader() {
             <Button
               onClick={handleWhatsApp}
               size="sm"
-              className="bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white font-medium"
+              className="bg-xuma-primary hover:bg-xuma-primary-dark text-white font-medium"
             >
               <MessageCircle className="w-4 h-4 mr-2" />
               {t("paquetesPage.hero.cta1")}
@@ -90,7 +90,7 @@ export function PaquetesHeader() {
                 <div className="flex flex-col h-full">
                   <div className="flex items-center justify-between mb-8">
                     <span className="font-serif text-xl font-bold text-white">
-                      XUMA<span className="text-[#C8A96A]">.</span>TRAVEL
+                      XUMA<span className="text-xuma-accent">.</span>TRAVEL
                     </span>
                     <Button
                       variant="ghost"
@@ -122,7 +122,7 @@ export function PaquetesHeader() {
                         setIsOpen(false)
                       }}
                       size="lg"
-                      className="w-full bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white font-medium"
+                      className="w-full bg-xuma-primary hover:bg-xuma-primary-dark text-white font-medium"
                     >
                       <MessageCircle className="w-5 h-5 mr-2" />
                       {t("paquetesPage.hero.cta1")}

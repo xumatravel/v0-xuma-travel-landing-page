@@ -44,9 +44,9 @@ export function Hero() {
       <div className="relative z-10 container mx-auto px-6 pt-32 pb-12">
         <div className="max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 bg-[#C8A96A]/20 border border-[#C8A96A]/40 rounded-full px-4 py-2 mb-6">
-            <Award className="w-4 h-4 text-[#C8A96A]" />
-            <span className="text-[#C8A96A] text-sm font-medium">
+          <div className="inline-flex items-center gap-2 bg-xuma-accent/20 border border-xuma-accent/40 rounded-full px-4 py-2 mb-6">
+            <Award className="w-4 h-4 text-xuma-accent" />
+            <span className="text-xuma-accent text-sm font-medium">
               {t("hero.trust2")}
             </span>
           </div>
@@ -54,7 +54,7 @@ export function Hero() {
           {/* Headline - Shorter and more impactful */}
           <h1 className="font-serif text-[2.5rem] md:text-[3.25rem] lg:text-[4rem] font-bold text-white leading-tight mb-4">
             <span className="block">{t("hero.title.line1")}</span>
-            <span className="block text-[#C8A96A]">{t("hero.title.line2")}</span>
+            <span className="block text-xuma-accent">{t("hero.title.line2")}</span>
           </h1>
 
           {/* Subheadline */}
@@ -63,11 +63,11 @@ export function Hero() {
           </p>
 
           {/* Premium Horizontal Pill Bar */}
-          <div className="w-full max-w-4xl mx-auto mb-8">
+          <div className="hidden sm:block w-full max-w-4xl mx-auto mb-8">
             <div className="flex flex-wrap lg:flex-nowrap items-center justify-center gap-2 lg:gap-0 bg-white/5 backdrop-blur-sm border border-white/10 rounded-full px-4 md:px-8 py-3">
               {/* Item 1 */}
               <div className="flex items-center gap-2 px-3 md:px-5 py-1">
-                <Snowflake className="w-4 h-4 text-[#C8A96A] flex-shrink-0" />
+                <Snowflake className="w-4 h-4 text-xuma-accent flex-shrink-0" />
                 <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Especialistas en Ski</span>
               </div>
               
@@ -76,7 +76,7 @@ export function Hero() {
               
               {/* Item 2 */}
               <div className="flex items-center gap-2 px-3 md:px-5 py-1">
-                <Car className="w-4 h-4 text-[#C8A96A] flex-shrink-0" />
+                <Car className="w-4 h-4 text-xuma-accent flex-shrink-0" />
                 <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Transfers Premium</span>
               </div>
               
@@ -85,7 +85,7 @@ export function Hero() {
               
               {/* Item 3 */}
               <div className="flex items-center gap-2 px-3 md:px-5 py-1">
-                <Award className="w-4 h-4 text-[#C8A96A] flex-shrink-0" />
+                <Award className="w-4 h-4 text-xuma-accent flex-shrink-0" />
                 <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Experiencias en Mendoza</span>
               </div>
               
@@ -94,58 +94,51 @@ export function Hero() {
               
               {/* Item 4 */}
               <div className="flex items-center gap-2 px-3 md:px-5 py-1">
-                <Shield className="w-4 h-4 text-[#C8A96A] flex-shrink-0" />
-                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Operador Oficial Las Lenas</span>
+                <Shield className="w-4 h-4 text-xuma-accent flex-shrink-0" />
+                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Operador Oficial Las Leñas</span>
               </div>
             </div>
           </div>
 
-          {/* CTAs - 3 buttons visible immediately */}
-          <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-4">
-            <Link href="/traslados-las-lenas">
+          {/* CTAs: una acción principal y los destinos con el mismo estilo */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+            <Link href="/traslados-las-lenas" className="w-full sm:w-auto">
               <Button
                 size="lg"
-                className="w-full sm:w-auto bg-[#6B7D5C] hover:bg-[#5a6b4d] hover:scale-105 hover:shadow-lg text-white font-semibold px-6 py-5 text-base transition-all duration-300 group rounded-lg"
+                className="w-full sm:w-auto bg-xuma-primary hover:bg-xuma-primary-dark hover:shadow-lg text-white font-semibold px-8 py-6 text-base transition-all duration-300 group rounded-lg"
               >
                 {t("hero.cta.transfer")}
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
               </Button>
             </Link>
-            <Link href="/paquetes-las-lenas">
-              <Button
-                size="lg"
-                className="w-full sm:w-auto bg-[#C8A96A] hover:bg-[#b89a5f] hover:scale-105 hover:shadow-lg text-[#0B0B0B] font-semibold px-6 py-5 text-base transition-all duration-300 group rounded-lg"
-              >
-                <Snowflake className="w-4 h-4 mr-2" />
-                {t("hero.cta.skiPackage")}
-              </Button>
-            </Link>
-            <Link href="/mendoza">
-              <Button
-                size="lg"
-                className="w-full sm:w-auto bg-[#5A1E2A] hover:bg-[#4a1822] hover:scale-105 hover:shadow-lg text-white font-semibold px-6 py-5 text-base transition-all duration-300 group rounded-lg"
-              >
-                <Wine className="w-4 h-4 mr-2" />
-                {t("hero.cta.mendoza")}
-              </Button>
-            </Link>
-            <Link href="/san-rafael-malargue">
-              <Button
-                size="lg"
-                className="w-full sm:w-auto bg-[#8A5A3C] hover:bg-[#764b31] hover:scale-105 hover:shadow-lg text-white font-semibold px-6 py-5 text-base transition-all duration-300 group rounded-lg"
-              >
-                <Mountain className="w-4 h-4 mr-2" />
-                {t("hero.cta.sur")}
-              </Button>
-            </Link>
             <Button
               onClick={handleWhatsApp}
               size="lg"
-              className="w-full sm:w-auto bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-gray-800 border border-white/20 px-6 py-5 text-base transition-colors rounded-lg"
+              className="w-full sm:w-auto bg-transparent text-white hover:bg-white/10 border border-white/40 px-8 py-6 text-base transition-colors rounded-lg"
             >
               <MessageCircle className="w-4 h-4 mr-2" />
               {t("hero.cta.secondary")}
             </Button>
+          </div>
+          <div className="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3 max-w-2xl mx-auto">
+            <Link href="/paquetes-las-lenas">
+              <Button size="lg" className="w-full sm:w-full bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-[#0B0B0B] border border-white/25 font-medium px-5 py-5 text-sm md:text-base transition-colors rounded-lg">
+                <Snowflake className="w-4 h-4 mr-2 text-xuma-accent" />
+                {t("hero.cta.skiPackage")}
+              </Button>
+            </Link>
+            <Link href="/mendoza">
+              <Button size="lg" className="w-full sm:w-full bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-[#0B0B0B] border border-white/25 font-medium px-5 py-5 text-sm md:text-base transition-colors rounded-lg">
+                <Wine className="w-4 h-4 mr-2 text-xuma-accent" />
+                {t("hero.cta.mendoza")}
+              </Button>
+            </Link>
+            <Link href="/san-rafael-malargue">
+              <Button size="lg" className="w-full sm:w-full bg-white/10 backdrop-blur-sm text-white hover:bg-white hover:text-[#0B0B0B] border border-white/25 font-medium px-5 py-5 text-sm md:text-base transition-colors rounded-lg">
+                <Mountain className="w-4 h-4 mr-2 text-xuma-accent" />
+                {t("hero.cta.sur")}
+              </Button>
+            </Link>
           </div>
         </div>
       </div>

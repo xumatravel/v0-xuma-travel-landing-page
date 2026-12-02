@@ -46,7 +46,7 @@ export function LasLenasRouteInfo() {
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-12">
-          <p className="text-[#C8A96A] font-medium tracking-wider uppercase text-sm mb-3">
+          <p className="text-xuma-accent font-medium tracking-wider uppercase text-sm mb-3">
             {t("lasLenasPage.route.badge")}
           </p>
           <h2 className="font-serif text-3xl md:text-4xl font-bold text-white mb-4">
@@ -62,8 +62,8 @@ export function LasLenasRouteInfo() {
               className="bg-white/5 border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-colors"
             >
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-[#6B7D5C]/20 rounded-lg flex items-center justify-center">
-                  <item.icon className="w-5 h-5 text-[#6B7D5C]" />
+                <div className="w-10 h-10 bg-xuma-primary/20 rounded-lg flex items-center justify-center">
+                  <item.icon className="w-5 h-5 text-xuma-primary" />
                 </div>
                 <h3 className="text-white font-semibold">{item.title}</h3>
               </div>

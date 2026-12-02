@@ -194,15 +194,15 @@ export function Contact() {
       <div className="container mx-auto px-6">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-[#C8A96A] font-medium tracking-wider uppercase text-sm mb-3">
+            <p className="text-xuma-accent font-medium tracking-wider uppercase text-sm mb-3">
               {t("nav.contact")}
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 text-balance">
               {t("contact.title")}
             </h2>
-            <div className="inline-flex items-center gap-2 bg-[#6B7D5C]/20 border border-[#6B7D5C]/40 rounded-full px-4 py-2">
-              <Zap className="w-4 h-4 text-[#6B7D5C]" />
-              <span className="text-[#6B7D5C] text-sm font-medium">
+            <div className="inline-flex items-center gap-2 bg-xuma-primary/20 border border-xuma-primary/40 rounded-full px-4 py-2">
+              <Zap className="w-4 h-4 text-xuma-primary" />
+              <span className="text-xuma-primary text-sm font-medium">
                 {t("contact.subtitle")}
               </span>
             </div>
@@ -210,7 +210,7 @@ export function Contact() {
 
           <div className="grid md:grid-cols-5 gap-8">
             {/* WhatsApp CTA - Highlighted */}
-            <div className="md:col-span-2 bg-gradient-to-br from-[#6B7D5C] to-[#5a6b4d] rounded-2xl p-8 flex flex-col justify-center items-center text-center relative overflow-hidden">
+            <div className="md:col-span-2 bg-gradient-to-br from-xuma-primary to-xuma-primary-dark rounded-2xl p-8 flex flex-col justify-center items-center text-center relative overflow-hidden">
               {/* Decorative elements */}
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2" />
               <div className="absolute bottom-0 left-0 w-24 h-24 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2" />
@@ -229,7 +229,7 @@ export function Contact() {
                 <Button
                   onClick={handleWhatsApp}
                   size="lg"
-                  className="bg-white text-[#6B7D5C] hover:bg-white/90 font-bold px-8 w-full text-lg"
+                  className="bg-white text-xuma-primary hover:bg-white/90 font-bold px-8 w-full text-lg"
                 >
                   <MessageCircle className="w-5 h-5 mr-2" />
                   {t("contact.whatsapp.cta")}
@@ -384,9 +384,9 @@ export function Contact() {
 
                   {/* Status Messages */}
                   {submitStatus === "success" && (
-                    <div className="bg-[#6B7D5C]/20 border border-[#6B7D5C]/40 rounded-lg p-4 text-center flex items-center justify-center gap-2">
-                      <CheckCircle2 className="w-5 h-5 text-[#6B7D5C]" />
-                      <p className="text-[#6B7D5C] text-sm font-medium">
+                    <div className="bg-xuma-primary/20 border border-xuma-primary/40 rounded-lg p-4 text-center flex items-center justify-center gap-2">
+                      <CheckCircle2 className="w-5 h-5 text-xuma-primary" />
+                      <p className="text-xuma-primary text-sm font-medium">
                         Consulta enviada a WhatsApp. Te responderemos pronto.
                       </p>
                     </div>
@@ -405,7 +405,7 @@ export function Contact() {
                     type="submit"
                     size="lg"
                     disabled={isSubmitting}
-                    className="w-full bg-[#C8A96A] hover:bg-[#b89a5c] text-[#0B0B0B] font-bold py-6 disabled:opacity-50 transition-all"
+                    className="w-full bg-xuma-accent hover:bg-xuma-accent-dark text-[#0B0B0B] font-bold py-6 disabled:opacity-50 transition-all"
                   >
                     {isSubmitting ? (
                       <span className="flex items-center gap-2">

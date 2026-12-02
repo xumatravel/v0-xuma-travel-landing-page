@@ -17,7 +17,7 @@ export function PaquetesCTA() {
   }
 
   return (
-    <section className="py-20 md:py-28 bg-gradient-to-b from-[#6B7D5C] to-[#5a6b4d]">
+    <section className="py-20 md:py-28 bg-gradient-to-b from-xuma-primary to-xuma-primary-dark">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 text-balance">

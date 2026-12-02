@@ -25,7 +25,7 @@ export function LasLenas() {
       {/* Full-width background image */}
       <div className="absolute inset-0">
         <Image
-          src="/ski-resort.jpg"
+          src="/high-mountain.jpg"
           alt="Las Leñas Ski Resort"
           fill
           className="object-cover"
@@ -37,12 +37,12 @@ export function LasLenas() {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Content */}
           <div>
-            <Badge className="bg-[#C8A96A] text-[#0B0B0B] hover:bg-[#C8A96A] text-sm px-4 py-2 font-bold mb-6">
+            <Badge className="bg-xuma-accent text-[#0B0B0B] hover:bg-xuma-accent text-sm px-4 py-2 font-bold mb-6">
               <Award className="w-4 h-4 mr-2" />
               {t("lasLenas.badge")}
             </Badge>
             
-            <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">
+            <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">
               {t("lasLenas.subtitle")}
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B0B0B] mb-6 text-balance">
@@ -57,7 +57,7 @@ export function LasLenas() {
               <div className="flex gap-8">
                 {stats.map((stat, index) => (
                   <div key={index} className="text-center">
-                    <stat.icon className="w-5 h-5 text-[#C8A96A] mx-auto mb-2" />
+                    <stat.icon className="w-5 h-5 text-xuma-accent mx-auto mb-2" />
                     <p className="text-white font-bold text-sm md:text-base">{stat.value}</p>
                   </div>
                 ))}
@@ -68,7 +68,7 @@ export function LasLenas() {
               <Link href="/paquetes-las-lenas">
                 <Button
                   size="lg"
-                  className="bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white group"
+                  className="bg-xuma-primary hover:bg-xuma-primary-dark text-white group"
                 >
                   {t("lasLenas.cta")}
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />

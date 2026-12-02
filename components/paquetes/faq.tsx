@@ -25,7 +25,7 @@ export function PaquetesFAQ() {
         <div className="max-w-3xl mx-auto">
           {/* Header */}
           <div className="text-center mb-12">
-            <Badge className="bg-[#C8A96A]/20 text-[#C8A96A] hover:bg-[#C8A96A]/30 border-[#C8A96A]/40 mb-4">
+            <Badge className="bg-xuma-accent/20 text-xuma-accent hover:bg-xuma-accent/30 border-xuma-accent/40 mb-4">
               {t("paquetesPage.faq.badge")}
             </Badge>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
@@ -44,7 +44,7 @@ export function PaquetesFAQ() {
                 value={`item-${index}`}
                 className="bg-white/5 border border-white/10 rounded-xl px-6 overflow-hidden"
               >
-                <AccordionTrigger className="text-left text-white hover:text-[#C8A96A] hover:no-underline py-5 font-semibold">
+                <AccordionTrigger className="text-left text-white hover:text-xuma-accent hover:no-underline py-5 font-semibold">
                   {item.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-white/70 pb-5 leading-relaxed">

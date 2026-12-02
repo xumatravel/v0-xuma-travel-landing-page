@@ -40,7 +40,7 @@ export function LasLenasWhyUs() {
       <div className="container mx-auto px-6">
         {/* About Us Header */}
         <div className="text-center mb-16">
-          <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">
+          <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">
             {t("lasLenasPage.whyUs.badge")}
           </p>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B0B0B] mb-6 text-balance">
@@ -74,15 +74,15 @@ export function LasLenasWhyUs() {
               <div className="absolute bottom-6 left-6 right-6 bg-[#0B0B0B]/90 backdrop-blur-sm rounded-xl p-6">
                 <div className="grid grid-cols-3 gap-4 text-center">
                   <div>
-                    <p className="text-2xl font-bold text-[#C8A96A]">+350</p>
+                    <p className="text-2xl font-bold text-xuma-accent">400+</p>
                     <p className="text-white/60 text-xs">{t("lasLenasPage.whyUs.stats.trips")}</p>
                   </div>
                   <div>
-                    <p className="text-2xl font-bold text-[#C8A96A]">10+</p>
+                    <p className="text-2xl font-bold text-xuma-accent">40+</p>
                     <p className="text-white/60 text-xs">{t("lasLenasPage.whyUs.stats.exp")}</p>
                   </div>
                   <div>
-                    <p className="text-2xl font-bold text-[#C8A96A]">98%</p>
+                    <p className="text-2xl font-bold text-xuma-accent">20+</p>
                     <p className="text-white/60 text-xs">{t("lasLenasPage.whyUs.stats.satisfaction")}</p>
                   </div>
                 </div>
@@ -92,7 +92,7 @@ export function LasLenasWhyUs() {
 
           {/* Content - Differentials */}
           <div>
-            <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">
+            <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">
               {t("lasLenasPage.whyUs.differentials")}
             </p>
             <h3 className="font-serif text-2xl md:text-3xl font-bold text-[#0B0B0B] mb-8 text-balance">
@@ -102,8 +102,8 @@ export function LasLenasWhyUs() {
             <div className="grid gap-6 mb-8">
               {differentials.map((item, index) => (
                 <div key={index} className="flex gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                  <div className="shrink-0 w-12 h-12 rounded-xl bg-[#6B7D5C]/10 flex items-center justify-center">
-                    <item.icon className="w-6 h-6 text-[#6B7D5C]" />
+                  <div className="shrink-0 w-12 h-12 rounded-xl bg-xuma-primary/10 flex items-center justify-center">
+                    <item.icon className="w-6 h-6 text-xuma-primary" />
                   </div>
                   <div>
                     <h4 className="font-semibold text-[#0B0B0B] mb-1">{item.title}</h4>
@@ -119,7 +119,7 @@ export function LasLenasWhyUs() {
             <Button
               onClick={scrollToForm}
               size="lg"
-              className="w-full sm:w-auto bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white px-8 py-6 text-lg font-semibold"
+              className="w-full sm:w-auto bg-xuma-primary hover:bg-xuma-primary-dark text-white px-8 py-6 text-lg font-semibold"
             >
               {t("lasLenasPage.hero.cta1")}
               <ArrowDown className="w-5 h-5 ml-2" />

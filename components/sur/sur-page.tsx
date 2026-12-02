@@ -39,7 +39,7 @@ const T = {
       sub: "Somos de San Rafael. Te llevamos a los lugares que conocemos de toda la vida, del Cañón del Atuel a los volcanes de Malargüe.",
       cta1: "Pedí tu traslado",
       cta2: "Escribinos por WhatsApp",
-      trust: ["Base en San Rafael, más de 30 años", "Choferes que conocen cada camino", "Autos, pick-ups, combis y minibuses"],
+      trust: ["Base en San Rafael, más de 40 años", "Choferes que conocen cada camino", "Autos, pick-ups, combis y minibuses"],
     },
     services: { kicker: "¿Qué querés conocer?", title: "Todo el sur, con chofer", sub: "Traslados privados y excursiones en San Rafael, Malargüe y Las Leñas.", cta: "Consultar" },
     items: [
@@ -50,7 +50,7 @@ const T = {
       { kicker: "San Rafael · Malargüe · Las Leñas", title: "Cabalgatas", text: "Cabalgatas por la montaña y el campo, en San Rafael, Malargüe y Las Leñas. Te llevamos hasta el punto de salida y te traemos de vuelta.", points: ["Medio día o día completo", "Para todos los niveles", "Coordinamos con prestadores locales"] },
       { kicker: "Aeropuertos y Las Leñas", title: "Traslados", text: "Aeropuertos de San Rafael y Malargüe, terminales y hoteles. Y por supuesto, Las Leñas: somos el traslado de siempre a la nieve.", points: ["Seguimiento del vuelo y cartel", "Lugar para valijas y equipos de ski", "San Rafael · Malargüe · Las Leñas · Mendoza"] },
     ],
-    gallery: { kicker: "Somos de acá", title: "El sur de Mendoza, de la mano de los que lo conocen.", p1: "XUMA nació en San Rafael. Hace más de 30 años que recorremos estos caminos: el Cañón del Atuel, los diques, las bodegas, la ruta 40 hasta Malargüe y la subida a Las Leñas.", p2: "Contanos qué querés conocer y te armamos el recorrido. Vos disfrutá el paisaje: nosotros manejamos." },
+    gallery: { kicker: "Somos de acá", title: "El sur de Mendoza, de la mano de los que lo conocen.", p1: "XUMA nació en San Rafael. Hace más de 40 años que recorremos estos caminos: el Cañón del Atuel, los diques, las bodegas, la ruta 40 hasta Malargüe y la subida a Las Leñas.", p2: "Contanos qué querés conocer y te armamos el recorrido. Vos disfrutá el paisaje: nosotros manejamos." },
     form: {
       kicker: "Cotizá en 1 minuto", title: "Pedí tu traslado o excursión", sub: "Completá los datos y te respondemos por WhatsApp con la propuesta.",
       service: "¿Qué necesitás?", date: "Fecha *", time: "Horario", from: "Desde *", fromPh: "Hotel, aeropuerto, ciudad", to: "Hacia", toPh: "Cañón del Atuel, bodega, Malargüe…",
@@ -80,7 +80,7 @@ const T = {
       sub: "Somos de San Rafael. Levamos você aos lugares que conhecemos a vida toda, do Cânion do Atuel aos vulcões de Malargüe.",
       cta1: "Peça seu transfer",
       cta2: "Fale pelo WhatsApp",
-      trust: ["Base em San Rafael, mais de 30 anos", "Motoristas que conhecem cada estrada", "Carros, picapes, vans e micro-ônibus"],
+      trust: ["Base em San Rafael, mais de 40 anos", "Motoristas que conhecem cada estrada", "Carros, picapes, vans e micro-ônibus"],
     },
     services: { kicker: "O que você quer conhecer?", title: "Todo o sul, com motorista", sub: "Transfers privados e passeios em San Rafael, Malargüe e Las Leñas.", cta: "Consultar" },
     items: [
@@ -91,7 +91,7 @@ const T = {
       { kicker: "San Rafael · Malargüe · Las Leñas", title: "Cavalgadas", text: "Cavalgadas pela montanha e pelo campo, em San Rafael, Malargüe e Las Leñas. Levamos você até o ponto de saída e trazemos de volta.", points: ["Meio dia ou dia inteiro", "Para todos os níveis", "Coordenamos com prestadores locais"] },
       { kicker: "Aeroportos e Las Leñas", title: "Transfers", text: "Aeroportos de San Rafael e Malargüe, rodoviárias e hotéis. E, claro, Las Leñas: somos o transfer de sempre para a neve.", points: ["Acompanhamento do voo e placa", "Espaço para malas e equipamentos de ski", "San Rafael · Malargüe · Las Leñas · Mendoza"] },
     ],
-    gallery: { kicker: "Somos daqui", title: "O sul de Mendoza, com quem conhece.", p1: "A XUMA nasceu em San Rafael. Há mais de 30 anos percorremos estas estradas: o Cânion do Atuel, as represas, as vinícolas, a rota 40 até Malargüe e a subida a Las Leñas.", p2: "Conte o que quer conhecer e montamos o roteiro. Aproveite a paisagem: nós dirigimos." },
+    gallery: { kicker: "Somos daqui", title: "O sul de Mendoza, com quem conhece.", p1: "A XUMA nasceu em San Rafael. Há mais de 40 anos percorremos estas estradas: o Cânion do Atuel, as represas, as vinícolas, a rota 40 até Malargüe e a subida a Las Leñas.", p2: "Conte o que quer conhecer e montamos o roteiro. Aproveite a paisagem: nós dirigimos." },
     form: {
       kicker: "Cote em 1 minuto", title: "Peça seu transfer ou passeio", sub: "Preencha os dados e respondemos pelo WhatsApp com a proposta.",
       service: "Do que você precisa?", date: "Data *", time: "Horário", from: "De *", fromPh: "Hotel, aeroporto, cidade", to: "Para", toPh: "Cânion do Atuel, vinícola, Malargüe…",
@@ -121,7 +121,7 @@ const T = {
       sub: "We're from San Rafael. We take you to the places we've known all our lives, from the Atuel Canyon to the volcanoes of Malargüe.",
       cta1: "Book your transfer",
       cta2: "Message us on WhatsApp",
-      trust: ["Based in San Rafael, 30+ years", "Drivers who know every road", "Cars, pick-ups, vans and minibuses"],
+      trust: ["Based in San Rafael, 40+ years", "Drivers who know every road", "Cars, pick-ups, vans and minibuses"],
     },
     services: { kicker: "What do you want to see?", title: "The whole south, with a driver", sub: "Private transfers and excursions in San Rafael, Malargüe and Las Leñas.", cta: "Ask now" },
     items: [
@@ -132,7 +132,7 @@ const T = {
       { kicker: "San Rafael · Malargüe · Las Leñas", title: "Horseback riding", text: "Rides through mountains and countryside in San Rafael, Malargüe and Las Leñas. We take you to the starting point and bring you back.", points: ["Half or full day", "All levels", "We coordinate with local guides"] },
       { kicker: "Airports & Las Leñas", title: "Transfers", text: "San Rafael and Malargüe airports, bus terminals and hotels. And of course, Las Leñas: we've always been the ride to the snow.", points: ["Flight tracking and name sign", "Room for luggage and ski gear", "San Rafael · Malargüe · Las Leñas · Mendoza"] },
     ],
-    gallery: { kicker: "We're local", title: "Southern Mendoza, with the people who know it.", p1: "XUMA was born in San Rafael. For more than 30 years we've driven these roads: the Atuel Canyon, the dams, the wineries, Route 40 down to Malargüe and the climb up to Las Leñas.", p2: "Tell us what you want to see and we'll plan the route. You enjoy the views: we drive." },
+    gallery: { kicker: "We're local", title: "Southern Mendoza, with the people who know it.", p1: "XUMA was born in San Rafael. For more than 40 years we've driven these roads: the Atuel Canyon, the dams, the wineries, Route 40 down to Malargüe and the climb up to Las Leñas.", p2: "Tell us what you want to see and we'll plan the route. You enjoy the views: we drive." },
     form: {
       kicker: "Quote in 1 minute", title: "Book your transfer or excursion", sub: "Fill in the details and we'll reply on WhatsApp with a proposal.",
       service: "What do you need?", date: "Date *", time: "Time", from: "From *", fromPh: "Hotel, airport, city", to: "To", toPh: "Atuel Canyon, winery, Malargüe…",
@@ -179,7 +179,7 @@ function Header() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between gap-4">
         <Link href="/" className="font-serif text-xl md:text-2xl font-bold text-white tracking-tight">
-          XUMA<span className="text-[#C8A96A]">.</span>TRAVEL
+          XUMA<span className="text-xuma-accent">.</span>TRAVEL
         </Link>
         <nav className="hidden lg:flex items-center gap-8">
           {[
@@ -197,7 +197,7 @@ function Header() {
           <Button
             onClick={() => WHATSAPP_CONFIG.open(tr.wa)}
             size="sm"
-            className="hidden sm:inline-flex bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white font-medium"
+            className="hidden sm:inline-flex bg-xuma-primary hover:bg-xuma-primary-dark text-white font-medium"
           >
             <MessageCircle className="w-4 h-4 mr-2" />
             WhatsApp
@@ -213,10 +213,10 @@ function Hero() {
   const trustIcons = [Shield, Clock, Car]
   return (
     <section className="relative min-h-screen flex items-end overflow-hidden">
-      <Image src="/mendoza/pico-atardecer.jpg" alt="Atardecer en la cordillera, sur de Mendoza" fill priority sizes="100vw" quality={85} className="object-cover" />
+      <Image src="/mendoza/hero-volcan.jpg" alt="Volcán en Malargüe, sur de Mendoza" fill priority sizes="100vw" quality={85} className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-b from-[#0B0B0B]/60 via-[#0B0B0B]/10 to-[#0B0B0B]/90" />
       <div className="relative z-10 container mx-auto px-6 pb-24 pt-32">
-        <p className="text-[#C8A96A] font-semibold tracking-[0.3em] uppercase text-sm mb-4">{tr.hero.kicker}</p>
+        <p className="text-xuma-accent font-semibold tracking-[0.3em] uppercase text-sm mb-4">{tr.hero.kicker}</p>
         <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-[0.95] mb-6 max-w-4xl">
           {tr.hero.title1}
           <br />
@@ -227,7 +227,7 @@ function Hero() {
           <Button
             onClick={() => document.getElementById("cotizar")?.scrollIntoView({ behavior: "smooth" })}
             size="lg"
-            className="bg-[#6B7D5C] hover:bg-[#5a6b4d] text-white px-10 py-7 text-lg font-semibold rounded-lg group"
+            className="bg-xuma-primary hover:bg-xuma-primary-dark text-white px-10 py-7 text-lg font-semibold rounded-lg group"
           >
             {tr.hero.cta1}
             <ArrowDown className="w-5 h-5 ml-2 group-hover:translate-y-1 transition-transform" />
@@ -246,7 +246,7 @@ function Hero() {
             const I = trustIcons[i]
             return (
               <div key={label} className="flex items-center gap-2 text-white/90 bg-white/10 px-4 py-2 rounded-full">
-                <I className="w-5 h-5 text-[#C8A96A]" />
+                <I className="w-5 h-5 text-xuma-accent" />
                 <span className="text-sm">{label}</span>
               </div>
             )
@@ -263,7 +263,7 @@ function Services({ onPick }: { onPick: (i: number) => void }) {
     <section id="servicios" className="py-20 md:py-28 bg-[#F8F6F3]">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <p className="text-[#6B7D5C] font-medium tracking-wider uppercase text-sm mb-3">{tr.services.kicker}</p>
+          <p className="text-xuma-primary font-medium tracking-wider uppercase text-sm mb-3">{tr.services.kicker}</p>
           <h2 className="font-serif text-3xl md:text-5xl font-bold text-[#0B0B0B] mb-4">{tr.services.title}</h2>
           <p className="text-[#0B0B0B]/70 text-lg max-w-2xl mx-auto">{tr.services.sub}</p>
         </div>
@@ -276,7 +276,7 @@ function Services({ onPick }: { onPick: (i: number) => void }) {
                   <Image src={IMAGES[i]} alt={s.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover group-hover:scale-105 transition-transform duration-500" />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B]/70 to-transparent" />
                   <div className="absolute bottom-4 left-5 flex items-center gap-2 text-white">
-                    <Icon className="w-5 h-5 text-[#C8A96A]" />
+                    <Icon className="w-5 h-5 text-xuma-accent" />
                     <span className="text-xs tracking-[0.2em] uppercase font-semibold">{s.kicker}</span>
                   </div>
                 </div>
@@ -286,7 +286,7 @@ function Services({ onPick }: { onPick: (i: number) => void }) {
                   <ul className="space-y-2 mb-6">
                     {s.points.map((p) => (
                       <li key={p} className="flex items-start gap-2 text-sm text-[#0B0B0B]/80">
-                        <Check className="w-4 h-4 text-[#6B7D5C] mt-0.5 shrink-0" />
+                        <Check className="w-4 h-4 text-xuma-primary mt-0.5 shrink-0" />
                         {p}
                       </li>
                     ))}
@@ -294,7 +294,7 @@ function Services({ onPick }: { onPick: (i: number) => void }) {
                   <Button
                     onClick={() => onPick(i)}
                     variant="outline"
-                    className="mt-auto border-[#6B7D5C] text-[#6B7D5C] hover:bg-[#6B7D5C] hover:text-white"
+                    className="mt-auto border-xuma-primary text-xuma-primary hover:bg-xuma-primary hover:text-white"
                   >
                     {tr.services.cta}
                   </Button>
@@ -316,7 +316,7 @@ function Gallery() {
       <div className="container mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-[#C8A96A] tracking-[0.3em] uppercase text-sm mb-4">{tr.gallery.kicker}</p>
+            <p className="text-xuma-accent tracking-[0.3em] uppercase text-sm mb-4">{tr.gallery.kicker}</p>
             <h2 className="font-serif text-4xl md:text-5xl font-bold text-white mb-6">{tr.gallery.title}</h2>
             <p className="text-white/70 text-lg leading-relaxed mb-4">{tr.gallery.p1}</p>
             <p className="text-white/70 text-lg leading-relaxed">{tr.gallery.p2}</p>
@@ -373,7 +373,7 @@ function FAQ() {
             <details key={x.q} className="group border border-[#0B0B0B]/10 rounded-xl p-5 open:shadow-md">
               <summary className="cursor-pointer font-semibold text-[#0B0B0B] list-none flex justify-between items-center">
                 {x.q}
-                <span className="text-[#6B7D5C] group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+                <span className="text-xuma-primary group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
               </summary>
               <p className="text-[#0B0B0B]/70 mt-3 leading-relaxed">{x.a}</p>
             </details>
@@ -383,11 +383,11 @@ function FAQ() {
           <p className="text-[#0B0B0B]/70 mb-4 flex items-center justify-center gap-2">
             <MapPin className="w-4 h-4" /> San Rafael · Malargüe · Las Leñas
           </p>
-          <Link href="/traslados-las-lenas" className="text-[#6B7D5C] font-medium hover:underline">
+          <Link href="/traslados-las-lenas" className="text-xuma-primary font-medium hover:underline">
             {tr.lasLenas}
           </Link>
           <br />
-          <Link href="/mendoza" className="inline-block mt-3 text-[#5A1E2A] font-medium hover:underline">
+          <Link href="/mendoza" className="inline-block mt-3 text-xuma-deep font-medium hover:underline">
             {tr.cross}
           </Link>
         </div>

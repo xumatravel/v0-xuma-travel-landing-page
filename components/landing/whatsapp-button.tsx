@@ -1,11 +1,45 @@
 "use client"
 
 import { MessageCircle } from "lucide-react"
+import { usePathname } from "next/navigation"
 import { WHATSAPP_CONFIG } from "@/lib/config"
+import { useI18n } from "@/lib/i18n"
+
+// Mensaje inicial según la página desde la que escribe el cliente
+const MENSAJES: Record<string, Record<string, string>> = {
+  "/traslados-las-lenas": {
+    es: "Hola! Quiero cotizar un traslado a Las Leñas.",
+    pt: "Olá! Quero cotar um transfer para Las Leñas.",
+    en: "Hi! I'd like a quote for a transfer to Las Leñas.",
+  },
+  "/paquetes-las-lenas": {
+    es: "Hola! Quiero consultar por un paquete de ski en Las Leñas.",
+    pt: "Olá! Quero consultar um pacote de ski em Las Leñas.",
+    en: "Hi! I'd like to ask about a ski package in Las Leñas.",
+  },
+  "/mendoza": {
+    es: "Hola! Quiero consultar por un traslado en Mendoza.",
+    pt: "Olá! Quero consultar um transfer em Mendoza.",
+    en: "Hi! I'd like to ask about a ride in Mendoza.",
+  },
+  "/san-rafael-malargue": {
+    es: "Hola! Quiero consultar por excursiones o traslados en San Rafael y Malargüe.",
+    pt: "Olá! Quero consultar passeios ou transfers em San Rafael e Malargüe.",
+    en: "Hi! I'd like to ask about tours or rides in San Rafael and Malargüe.",
+  },
+  "/": {
+    es: "Hola! Quiero consultar por un viaje con XUMA.",
+    pt: "Olá! Quero consultar uma viagem com a XUMA.",
+    en: "Hi! I'd like to ask about a trip with XUMA.",
+  },
+}
 
 export function WhatsAppButton() {
+  const pathname = usePathname() || "/"
+  const { locale } = useI18n()
   const handleClick = () => {
-    WHATSAPP_CONFIG.open()
+    const m = MENSAJES[pathname] ?? MENSAJES["/"]
+    WHATSAPP_CONFIG.open(m[locale] ?? m.es)
   }
 
   return (

@@ -22,7 +22,7 @@ export const WHATSAPP_CONFIG = {
   number: "5492604023087",
   
   // Mensaje por defecto cuando no hay formulario
-  defaultMessage: "Hola! Estoy interesado en planificar mi viaje a Mendoza",
+  defaultMessage: "Hola! Quiero consultar por un viaje con XUMA.",
   
   // Mensaje para agencias
   agencyMessage: "Hola! Soy una agencia de viajes interesada en ser partner de XUMA TRAVEL",

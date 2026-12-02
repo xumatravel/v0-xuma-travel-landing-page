@@ -34,7 +34,7 @@ export function FAQ() {
                 value={`item-${index}`}
                 className="bg-white rounded-xl px-6 border-none shadow-sm"
               >
-                <AccordionTrigger className="text-left font-serif font-semibold text-[#0B0B0B] hover:text-[#6B7D5C] hover:no-underline py-5">
+                <AccordionTrigger className="text-left font-serif font-semibold text-[#0B0B0B] hover:text-xuma-primary hover:no-underline py-5">
                   {faq.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-[#0B0B0B]/70 pb-5 leading-relaxed">
