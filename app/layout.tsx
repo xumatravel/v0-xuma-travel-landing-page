@@ -26,7 +26,14 @@ export const metadata: Metadata = {
   title: 'XUMA TRAVEL | Premium Travel & Transfers to Las Leñas - Mendoza, Argentina',
   description: 'Premium receptive operator in Mendoza. We integrate transportation, logistics, and travel experiences for agencies and international travelers. Ski packages, wine tours, and premium transfers.',
   keywords: 'Las Leñas transfers, Mendoza travel, ski packages, wine tours, receptive operator Argentina, travel agency partner, premium transfers',
+  applicationName: 'XUMA TRAVEL',
+  authors: [{ name: 'XUMA TRAVEL', url: 'https://www.xuma.com.ar' }],
+  creator: 'XUMA TRAVEL',
+  publisher: 'XUMA TRAVEL',
+  appleWebApp: { title: 'XUMA TRAVEL' },
   openGraph: {
+    siteName: 'XUMA TRAVEL',
+    url: 'https://www.xuma.com.ar',
     title: 'XUMA TRAVEL | Premium Travel & Transfers to Las Leñas',
     description: 'Your premium receptive operator in Mendoza. Ski packages, wine tours, and transfers.',
     type: 'website',
@@ -66,6 +73,31 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${montserrat.variable} ${openSans.variable}`}>
       <head>
+        {/* Nombre del sitio para Google ("XUMA TRAVEL" y no "Vercel") */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([
+              {
+                '@context': 'https://schema.org',
+                '@type': 'WebSite',
+                name: 'XUMA TRAVEL',
+                alternateName: ['XUMA', 'Xuma Travel'],
+                url: 'https://www.xuma.com.ar/',
+              },
+              {
+                '@context': 'https://schema.org',
+                '@type': 'TravelAgency',
+                name: 'XUMA TRAVEL',
+                url: 'https://www.xuma.com.ar/',
+                logo: 'https://www.xuma.com.ar/icon-512.png',
+                image: 'https://www.xuma.com.ar/images/hero-mountains.jpg',
+                address: { '@type': 'PostalAddress', addressRegion: 'Mendoza', addressCountry: 'AR' },
+                areaServed: ['Mendoza', 'San Rafael', 'Malargüe', 'Las Leñas'],
+              },
+            ]),
+          }}
+        />
         {/* Google Tag (gtag.js) - Google Ads & Analytics */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}`}
