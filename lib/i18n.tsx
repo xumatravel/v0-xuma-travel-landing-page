@@ -37,7 +37,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "hero.subheadline": "Transporte oficial a Las Leñas. Integramos logística y experiencias para agencias y viajeros internacionales.",
     "hero.trust1": "40+ años de experiencia (empresa familiar, 2da generación)",
     "hero.trust2": "Proveedor oficial de transporte al Valle de Las Leñas",
-    "hero.cta.primary": "Recibí tu propuesta en minutos",
+    "hero.cta.primary": "Recibí tu propuesta en el día",
     "hero.cta.secondary": "Hablar por WhatsApp",
 
     // What We Really Do
@@ -125,7 +125,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // Contact
     "contact.title": "Planifica tu Experiencia en Mendoza",
-    "contact.subtitle": "Recibí tu propuesta en minutos por WhatsApp",
+    "contact.subtitle": "Recibí tu propuesta en el día por WhatsApp",
     "contact.form.name": "Nombre completo",
     "contact.form.email": "Email",
     "contact.form.phone": "Teléfono (WhatsApp)",
@@ -142,7 +142,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "contact.form.messagePlaceholder": "Contanos sobre tus planes de viaje...",
     "contact.form.submit": "Enviar consulta",
     "contact.whatsapp.title": "Respuesta Inmediata",
-    "contact.whatsapp.description": "Recibí tu propuesta en minutos por WhatsApp",
+    "contact.whatsapp.description": "Recibí tu propuesta en el día por WhatsApp",
     "contact.whatsapp.cta": "Chatear ahora",
 
     // Testimonials
@@ -214,7 +214,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.hero.trust3": "Vehículos habilitados",
     "lasLenasPage.hero.cta1": "Cotizar mi Traslado",
     "lasLenasPage.hero.cta2": "Consultar Disponibilidad",
-    "lasLenasPage.hero.response": "Te respondemos en menos de 30 minutos",
+    "lasLenasPage.hero.response": "Te respondemos por WhatsApp en el día",
 
     // Trust Stats
     "lasLenasPage.trust.transfers": "Años en la ruta",
@@ -225,7 +225,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Quote Form
     "lasLenasPage.form.badge": "Cotizador de Traslados",
     "lasLenasPage.form.title": "Cotiza tu Traslado en Minutos",
-    "lasLenasPage.form.subtitle": "Completa el formulario y te enviaremos la cotización por WhatsApp al instante.",
+    "lasLenasPage.form.subtitle": "Completá el formulario y te mandamos la cotización por WhatsApp en el día.",
     "lasLenasPage.form.step1": "Tipo de Servicio",
     "lasLenasPage.form.private": "Privado",
     "lasLenasPage.form.privateDesc": "Todos los días, horario a elección, puerta a puerta",
@@ -236,10 +236,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.form.passengers": "Cantidad de pasajeros",
     "lasLenasPage.form.passenger": "pasajero",
     "lasLenasPage.form.passengersPlural": "pasajeros",
-    "lasLenasPage.form.vehicle.auto": "Auto (4 pax con poco equipaje)",
-    "lasLenasPage.form.vehicle.pickup": "Camioneta (4 pax c/eq deportivo)",
-    "lasLenasPage.form.vehicle.minibus9": "Minibus 9 pax",
-    "lasLenasPage.form.vehicle.minibus14": "Minibus 14 pax",
+    "lasLenasPage.form.vehicle.auto": "Auto (hasta 3 pasajeros, sin ski)",
+    "lasLenasPage.form.vehicle.pickup": "Camioneta (hasta 4 pasajeros con ski)",
+    "lasLenasPage.form.vehicle.minibus9": "Minibús (5 a 11 pasajeros)",
+    "lasLenasPage.form.vehicle.minibus14": "Minibús (12 a 15 pasajeros)",
     "lasLenasPage.form.vehicle.group": "Grupo grande (consultar)",
     "lasLenasPage.form.step3": "Origen y Destino",
     "lasLenasPage.form.origin": "Origen",
@@ -271,7 +271,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.form.observationsPlaceholder": "Información adicional sobre tu viaje, requerimientos especiales, etc.",
     "lasLenasPage.form.submit": "Enviar Cotización por WhatsApp",
     "lasLenasPage.form.submitting": "Abriendo WhatsApp...",
-    "lasLenasPage.form.responseTime": "Te respondemos en menos de 30 minutos",
+    "lasLenasPage.form.responseTime": "Te respondemos por WhatsApp en el día",
     "lasLenasPage.form.quickCoordination": "Coordinación rápida por WhatsApp",
     "lasLenasPage.form.noCommitment": "Sin compromiso",
     "lasLenasPage.form.immediateResponse": "Respuesta inmediata",
@@ -360,10 +360,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // CTA Section
     "lasLenasPage.cta.title": "¿Listo para Reservar tu Traslado?",
-    "lasLenasPage.cta.subtitle": "Completa el formulario y recibe tu cotización por WhatsApp en minutos.",
+    "lasLenasPage.cta.subtitle": "Completa el formulario y recibí tu cotización por WhatsApp en el día.",
     "lasLenasPage.cta.quote": "Cotizar mi Traslado",
     "lasLenasPage.cta.check": "Consultar Disponibilidad",
-    "lasLenasPage.cta.response": "Respuesta en menos de 30 min",
+    "lasLenasPage.cta.response": "Respuesta en el día",
     "lasLenasPage.cta.noCommitment": "Sin compromiso",
 
     // FAQ
@@ -374,7 +374,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Contact
     "lasLenasPage.contact.badge": "Contacto Directo",
     "lasLenasPage.contact.title": "¿Listo para Viajar a Las Leñas?",
-    "lasLenasPage.contact.subtitle": "Contactanos por WhatsApp y reserva tu transfer en minutos. Respondemos rápido y te confirmamos disponibilidad al instante.",
+    "lasLenasPage.contact.subtitle": "Contactanos por WhatsApp y reservá tu traslado. Respondemos rápido y te confirmamos la disponibilidad.",
     "lasLenasPage.contact.quote": "Cotizar mi Traslado",
     "lasLenasPage.contact.check": "Consultar Disponibilidad",
     "lasLenasPage.contact.phone": "WhatsApp",
@@ -436,7 +436,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "paquetesPage.hero.trust3": "Transfers incluidos",
     "paquetesPage.hero.cta1": "Cotizar Paquete",
     "paquetesPage.hero.cta2": "Consultar por WhatsApp",
-    "paquetesPage.hero.response": "Te respondemos en minutos",
+    "paquetesPage.hero.response": "Te respondemos en el día",
 
     // Package Types
     "paquetesPage.types.badge": "Tipos de Paquetes",
@@ -627,7 +627,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "hero.subheadline": "Transporte oficial para Las Leñas. Integramos logística e experiências para agências e viajantes internacionais.",
     "hero.trust1": "40+ anos de experiência (empresa familiar, 2ª geração)",
     "hero.trust2": "Fornecedor oficial de transporte para o Vale de Las Leñas",
-    "hero.cta.primary": "Receba sua proposta em minutos",
+    "hero.cta.primary": "Receba sua proposta no mesmo dia",
     "hero.cta.secondary": "Falar no WhatsApp",
 
     // What We Really Do
@@ -715,7 +715,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // Contact
     "contact.title": "Planeje sua Experiência em Mendoza",
-    "contact.subtitle": "Receba sua proposta em minutos pelo WhatsApp",
+    "contact.subtitle": "Receba sua proposta no mesmo dia pelo WhatsApp",
     "contact.form.name": "Nome completo",
     "contact.form.email": "Email",
     "contact.form.phone": "Telefone (WhatsApp)",
@@ -732,7 +732,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "contact.form.messagePlaceholder": "Conte-nos sobre seus planos de viagem...",
     "contact.form.submit": "Enviar consulta",
     "contact.whatsapp.title": "Resposta Imediata",
-    "contact.whatsapp.description": "Receba sua proposta em minutos pelo WhatsApp",
+    "contact.whatsapp.description": "Receba sua proposta no mesmo dia pelo WhatsApp",
     "contact.whatsapp.cta": "Conversar agora",
 
     // Testimonials
@@ -804,7 +804,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.hero.trust3": "Veículos habilitados",
     "lasLenasPage.hero.cta1": "Cotar meu Transfer",
     "lasLenasPage.hero.cta2": "Verificar Disponibilidade",
-    "lasLenasPage.hero.response": "Respondemos em menos de 30 minutos",
+    "lasLenasPage.hero.response": "Respondemos pelo WhatsApp no mesmo dia",
 
     // Trust Stats
     "lasLenasPage.trust.transfers": "Anos na estrada",
@@ -815,7 +815,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Quote Form
     "lasLenasPage.form.badge": "Cotador de Transfers",
     "lasLenasPage.form.title": "Cote seu Transfer em Minutos",
-    "lasLenasPage.form.subtitle": "Preencha o formulário e enviaremos a cotação por WhatsApp instantaneamente.",
+    "lasLenasPage.form.subtitle": "Preencha o formulário e enviamos a cotação pelo WhatsApp no mesmo dia.",
     "lasLenasPage.form.step1": "Tipo de Serviço",
     "lasLenasPage.form.private": "Privado",
     "lasLenasPage.form.privateDesc": "Todos os dias, horário à escolha, porta a porta",
@@ -826,10 +826,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.form.passengers": "Quantidade de passageiros",
     "lasLenasPage.form.passenger": "passageiro",
     "lasLenasPage.form.passengersPlural": "passageiros",
-    "lasLenasPage.form.vehicle.auto": "Carro (4 pax com pouca bagagem)",
-    "lasLenasPage.form.vehicle.pickup": "Pickup (4 pax c/eq esportivo)",
-    "lasLenasPage.form.vehicle.minibus9": "Minibus 9 pax",
-    "lasLenasPage.form.vehicle.minibus14": "Minibus 14 pax",
+    "lasLenasPage.form.vehicle.auto": "Carro (até 3 passageiros, sem ski)",
+    "lasLenasPage.form.vehicle.pickup": "Caminhonete (até 4 passageiros com ski)",
+    "lasLenasPage.form.vehicle.minibus9": "Micro-ônibus (5 a 11 passageiros)",
+    "lasLenasPage.form.vehicle.minibus14": "Micro-ônibus (12 a 15 passageiros)",
     "lasLenasPage.form.vehicle.group": "Grupo grande (consultar)",
     "lasLenasPage.form.step3": "Origem e Destino",
     "lasLenasPage.form.origin": "Origem",
@@ -861,7 +861,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.form.observationsPlaceholder": "Informações adicionais sobre sua viagem, requisitos especiais, etc.",
     "lasLenasPage.form.submit": "Enviar Cotação por WhatsApp",
     "lasLenasPage.form.submitting": "Abrindo WhatsApp...",
-    "lasLenasPage.form.responseTime": "Respondemos em menos de 30 minutos",
+    "lasLenasPage.form.responseTime": "Respondemos pelo WhatsApp no mesmo dia",
     "lasLenasPage.form.quickCoordination": "Coordenação rápida por WhatsApp",
     "lasLenasPage.form.noCommitment": "Sem compromisso",
     "lasLenasPage.form.immediateResponse": "Resposta imediata",
@@ -950,10 +950,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // CTA Section
     "lasLenasPage.cta.title": "Pronto para Reservar seu Transfer?",
-    "lasLenasPage.cta.subtitle": "Preencha o formulário e receba sua cotação por WhatsApp em minutos.",
+    "lasLenasPage.cta.subtitle": "Preencha o formulário e receba sua cotação pelo WhatsApp no mesmo dia.",
     "lasLenasPage.cta.quote": "Cotar meu Transfer",
     "lasLenasPage.cta.check": "Verificar Disponibilidade",
-    "lasLenasPage.cta.response": "Resposta em menos de 30 min",
+    "lasLenasPage.cta.response": "Resposta no mesmo dia",
     "lasLenasPage.cta.noCommitment": "Sem compromisso",
 
     // FAQ
@@ -964,7 +964,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Contact
     "lasLenasPage.contact.badge": "Contato Direto",
     "lasLenasPage.contact.title": "Pronto para Viajar para Las Leñas?",
-    "lasLenasPage.contact.subtitle": "Entre em contato conosco pelo WhatsApp e reserve seu transfer em minutos. Respondemos rápido e confirmamos disponibilidade na hora.",
+    "lasLenasPage.contact.subtitle": "Entre em contato conosco pelo WhatsApp e reserve seu transfer. Respondemos rápido e confirmamos a disponibilidade.",
     "lasLenasPage.contact.quote": "Cotar meu Transfer",
     "lasLenasPage.contact.check": "Verificar Disponibilidade",
     "lasLenasPage.contact.phone": "WhatsApp",
@@ -1026,7 +1026,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "paquetesPage.hero.trust3": "Transfers incluídos",
     "paquetesPage.hero.cta1": "Cotação Pacote",
     "paquetesPage.hero.cta2": "Consultar no WhatsApp",
-    "paquetesPage.hero.response": "Respondemos em minutos",
+    "paquetesPage.hero.response": "Respondemos no mesmo dia",
 
     // Package Types
     "paquetesPage.types.badge": "Tipos de Pacotes",
@@ -1217,7 +1217,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "hero.subheadline": "Official transportation to Las Leñas. We integrate logistics and experiences for agencies and international travelers.",
     "hero.trust1": "40+ years of experience (family business, 2nd generation)",
     "hero.trust2": "Official transportation provider to Valle de Las Leñas",
-    "hero.cta.primary": "Get your proposal in minutes",
+    "hero.cta.primary": "Get your proposal the same day",
     "hero.cta.secondary": "Chat on WhatsApp",
 
     // What We Really Do
@@ -1305,7 +1305,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // Contact
     "contact.title": "Plan Your Mendoza Experience",
-    "contact.subtitle": "Get your proposal in minutes via WhatsApp",
+    "contact.subtitle": "Get your proposal the same day via WhatsApp",
     "contact.form.name": "Full name",
     "contact.form.email": "Email",
     "contact.form.phone": "Phone (WhatsApp)",
@@ -1322,7 +1322,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "contact.form.messagePlaceholder": "Tell us about your travel plans...",
     "contact.form.submit": "Send inquiry",
     "contact.whatsapp.title": "Immediate Response",
-    "contact.whatsapp.description": "Get your proposal in minutes via WhatsApp",
+    "contact.whatsapp.description": "Get your proposal the same day via WhatsApp",
     "contact.whatsapp.cta": "Chat now",
 
     // Testimonials
@@ -1394,7 +1394,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.hero.trust3": "Licensed vehicles",
     "lasLenasPage.hero.cta1": "Quote my Transfer",
     "lasLenasPage.hero.cta2": "Check Availability",
-    "lasLenasPage.hero.response": "We respond in less than 30 minutes",
+    "lasLenasPage.hero.response": "We reply on WhatsApp the same day",
 
     // Trust Stats
     "lasLenasPage.trust.transfers": "Years on the road",
@@ -1405,7 +1405,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Quote Form
     "lasLenasPage.form.badge": "Transfer Quote",
     "lasLenasPage.form.title": "Quote Your Transfer in Minutes",
-    "lasLenasPage.form.subtitle": "Fill out the form and we'll send you the quote via WhatsApp instantly.",
+    "lasLenasPage.form.subtitle": "Fill out the form and we'll send you the quote on WhatsApp the same day.",
     "lasLenasPage.form.step1": "Service Type",
     "lasLenasPage.form.private": "Private",
     "lasLenasPage.form.privateDesc": "Every day, schedule of your choice, door to door",
@@ -1416,10 +1416,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.form.passengers": "Number of passengers",
     "lasLenasPage.form.passenger": "passenger",
     "lasLenasPage.form.passengersPlural": "passengers",
-    "lasLenasPage.form.vehicle.auto": "Car (4 pax with little luggage)",
-    "lasLenasPage.form.vehicle.pickup": "Pickup (4 pax w/sports equipment)",
-    "lasLenasPage.form.vehicle.minibus9": "Minibus 9 pax",
-    "lasLenasPage.form.vehicle.minibus14": "Minibus 14 pax",
+    "lasLenasPage.form.vehicle.auto": "Car (up to 3 passengers, no ski gear)",
+    "lasLenasPage.form.vehicle.pickup": "Pickup (up to 4 passengers with ski gear)",
+    "lasLenasPage.form.vehicle.minibus9": "Minibus (5 to 11 passengers)",
+    "lasLenasPage.form.vehicle.minibus14": "Minibus (12 to 15 passengers)",
     "lasLenasPage.form.vehicle.group": "Large group (inquire)",
     "lasLenasPage.form.step3": "Origin and Destination",
     "lasLenasPage.form.origin": "Origin",
@@ -1451,7 +1451,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.form.observationsPlaceholder": "Additional information about your trip, special requirements, etc.",
     "lasLenasPage.form.submit": "Send Quote via WhatsApp",
     "lasLenasPage.form.submitting": "Opening WhatsApp...",
-    "lasLenasPage.form.responseTime": "We respond in less than 30 minutes",
+    "lasLenasPage.form.responseTime": "We reply on WhatsApp the same day",
     "lasLenasPage.form.quickCoordination": "Quick coordination via WhatsApp",
     "lasLenasPage.form.noCommitment": "No commitment",
     "lasLenasPage.form.immediateResponse": "Immediate response",
@@ -1540,10 +1540,10 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // CTA Section
     "lasLenasPage.cta.title": "Ready to Book Your Transfer?",
-    "lasLenasPage.cta.subtitle": "Fill out the form and receive your quote via WhatsApp in minutes.",
+    "lasLenasPage.cta.subtitle": "Fill out the form and receive your quote via WhatsApp the same day.",
     "lasLenasPage.cta.quote": "Quote my Transfer",
     "lasLenasPage.cta.check": "Check Availability",
-    "lasLenasPage.cta.response": "Response in less than 30 min",
+    "lasLenasPage.cta.response": "Reply the same day",
     "lasLenasPage.cta.noCommitment": "No commitment",
 
     // FAQ
@@ -1554,7 +1554,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Contact
     "lasLenasPage.contact.badge": "Direct Contact",
     "lasLenasPage.contact.title": "Ready to Travel to Las Leñas?",
-    "lasLenasPage.contact.subtitle": "Contact us via WhatsApp and book your transfer in minutes. We respond quickly and confirm availability instantly.",
+    "lasLenasPage.contact.subtitle": "Contact us via WhatsApp and book your transfer the same day. We reply quickly and confirm availability.",
     "lasLenasPage.contact.quote": "Quote my Transfer",
     "lasLenasPage.contact.check": "Check Availability",
     "lasLenasPage.contact.phone": "WhatsApp",
@@ -1616,7 +1616,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "paquetesPage.hero.trust3": "Transfers included",
     "paquetesPage.hero.cta1": "Get Package Quote",
     "paquetesPage.hero.cta2": "Ask on WhatsApp",
-    "paquetesPage.hero.response": "We respond in minutes",
+    "paquetesPage.hero.response": "We respond the same day",
 
     // Package Types
     "paquetesPage.types.badge": "Package Types",
