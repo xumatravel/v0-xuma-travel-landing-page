@@ -4,7 +4,7 @@ import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Check, MessageCircle, Star, Users, Car, Calendar, MapPin, ArrowRight } from "lucide-react"
+import { Check, MessageCircle, Star, Users, Car, Calendar, MapPin, ArrowRight, Bus } from "lucide-react"
 import { WHATSAPP_CONFIG } from "@/lib/config"
 import { useI18n } from "@/lib/i18n"
 
@@ -50,23 +50,23 @@ export function LasLenasServices() {
   const L = {
     es: { auto: "Auto", pickup: "Pick-up 4x4", van: "Toyota Hiace · 13 asientos", s15: "Sprinter · 15 asientos", s19: "Sprinter · 19 asientos", m24: "Minibús · 24 asientos", bus: "Bus · 36 asientos o más",
       lug: ["2 valijas grandes + 2 chicas, sin equipos de ski", "Equipos de ski y valijas", "Valijas y equipos · también Mercedes-Benz Vito", "Pasajeros con equipaje y equipos", "Grupos con equipaje completo", "Grupos desde Mendoza y San Rafael", "Contingentes y eventos"],
-      credit: "Fotos de referencia: Wikimedia Commons (LuvsMG481, Thitichai R, Travelarz, Artur32031; CC BY-SA), Pexels (Eduardo Valdes) y Unsplash (Joseph Mama). Algunas fotos editadas." },
+      credit: "Fotos de referencia: Wikimedia Commons (LuvsMG481, Artur32031; CC BY-SA)." },
     pt: { auto: "Carro", pickup: "Picape 4x4", van: "Toyota Hiace · 13 lugares", s15: "Sprinter · 15 lugares", s19: "Sprinter · 19 lugares", m24: "Micro-ônibus · 24 lugares", bus: "Ônibus · 36 lugares ou mais",
       lug: ["2 malas grandes + 2 pequenas, sem equipamento de esqui", "Equipamento de esqui e malas", "Malas e equipamentos · também Mercedes-Benz Vito", "Passageiros com bagagem e equipamentos", "Grupos com bagagem completa", "Grupos desde Mendoza e San Rafael", "Grupos e eventos"],
-      credit: "Fotos de referência: Wikimedia Commons (LuvsMG481, Thitichai R, Travelarz, Artur32031; CC BY-SA), Pexels (Eduardo Valdes) e Unsplash (Joseph Mama). Algumas fotos editadas." },
+      credit: "Fotos de referência: Wikimedia Commons (LuvsMG481, Artur32031; CC BY-SA)." },
     en: { auto: "Car", pickup: "4x4 pick-up", van: "Toyota Hiace · 13 seats", s15: "Sprinter · 15 seats", s19: "Sprinter · 19 seats", m24: "Minibus · 24 seats", bus: "Coach · 36+ seats",
       lug: ["2 large + 2 small bags, no ski gear", "Ski gear and luggage", "Luggage and gear · Mercedes-Benz Vito too", "Passengers with luggage and gear", "Groups with full luggage", "Groups from Mendoza and San Rafael", "Large groups and events"],
-      credit: "Reference photos: Wikimedia Commons (LuvsMG481, Thitichai R, Travelarz, Artur32031; CC BY-SA), Pexels (Eduardo Valdes) and Unsplash (Joseph Mama). Some photos edited." },
+      credit: "Reference photos: Wikimedia Commons (LuvsMG481, Artur32031; CC BY-SA)." },
   }[lang]
   const cap = (k: string) => t(k).replace(/^[^(]*\(|\)$/g, "")
 
   const vehicleTypes = [
     { name: L.auto, capacity: cap("lasLenasPage.form.vehicle.auto"), luggage: L.lug[0], image: "/vehiculos/corolla.jpg" },
     { name: L.pickup, capacity: cap("lasLenasPage.form.vehicle.pickup"), luggage: L.lug[1], image: "/xuma/amarok-ruta-las-lenas.jpg" },
-    { name: L.van, capacity: cap("lasLenasPage.form.vehicle.van"), luggage: L.lug[2], image: "/vehiculos/hiace.jpg" },
-    { name: L.s15, capacity: cap("lasLenasPage.form.vehicle.minibus9"), luggage: L.lug[3], image: "/vehiculos/sprinter-15.jpg" },
-    { name: L.s19, capacity: cap("lasLenasPage.form.vehicle.minibus14"), luggage: L.lug[4], image: "/vehiculos/sprinter-19.jpg" },
-    { name: L.m24, capacity: cap("lasLenasPage.form.vehicle.minibus24"), luggage: L.lug[5], image: "/vehiculos/minibus-24.jpg" },
+    { name: L.van, capacity: cap("lasLenasPage.form.vehicle.van"), luggage: L.lug[2], image: "" },
+    { name: L.s15, capacity: cap("lasLenasPage.form.vehicle.minibus9"), luggage: L.lug[3], image: "" },
+    { name: L.s19, capacity: cap("lasLenasPage.form.vehicle.minibus14"), luggage: L.lug[4], image: "" },
+    { name: L.m24, capacity: cap("lasLenasPage.form.vehicle.minibus24"), luggage: L.lug[5], image: "" },
     { name: L.bus, capacity: cap("lasLenasPage.form.vehicle.group"), luggage: L.lug[6], image: "/vehiculos/bus.jpg" },
   ]
 
@@ -194,7 +194,13 @@ export function LasLenasServices() {
                 className="bg-white rounded-xl overflow-hidden border border-[#0B0B0B]/10 hover:border-xuma-primary/50 hover:shadow-md transition-all"
               >
                 <div className="relative aspect-[16/10] bg-[#0B0B0B]/5">
-                  <Image src={vehicle.image} alt={vehicle.name} fill sizes="(max-width: 640px) 100vw, (max-width: 1280px) 33vw, 20vw" className="object-cover" />
+                  {vehicle.image ? (
+                    <Image src={vehicle.image} alt={vehicle.name} fill sizes="(max-width: 640px) 100vw, (max-width: 1280px) 33vw, 20vw" className="object-cover" />
+                  ) : (
+                    <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-xuma-deep to-xuma-primary">
+                      <Bus className="w-12 h-12 text-white/80" strokeWidth={1.25} />
+                    </div>
+                  )}
                 </div>
                 <div className="p-4">
                   <h4 className="font-semibold text-[#0B0B0B] mb-1">{vehicle.name}</h4>
