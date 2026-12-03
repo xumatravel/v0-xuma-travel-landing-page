@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
@@ -8,7 +9,7 @@ import { WHATSAPP_CONFIG } from "@/lib/config"
 import { useI18n } from "@/lib/i18n"
 
 export function LasLenasServices() {
-  const { t, tArray } = useI18n()
+  const { t, tArray, locale } = useI18n()
 
   const handleWhatsApp = (service: string) => {
     WHATSAPP_CONFIG.open(`${t("lasLenasPage.header.whatsappMsg")} - ${service}`)
@@ -45,37 +46,19 @@ export function LasLenasServices() {
     },
   ]
 
+  const lang = (locale === "pt" || locale === "en" ? locale : "es") as "es" | "pt" | "en"
+  const L = {
+    es: { lug: ["2 valijas grandes + 2 chicas, sin equipos de ski", "Equipos de ski y valijas", "Pasajeros con equipaje y equipos", "Grupos con equipaje completo", "Contingentes y eventos"], s15: "Sprinter · 15 asientos", s19: "Sprinter · 19 asientos", g: "Grupo grande", gc: "Más de 15 pax · bus de 36 asientos", credit: "Fotos de vehículos de referencia: Wikimedia Commons (LuvsMG481, Damian B Oh, Lukas 3z, Artur32031), CC BY-SA 4.0." },
+    pt: { lug: ["2 malas grandes + 2 pequenas, sem equipamento de esqui", "Equipamento de esqui e malas", "Passageiros com bagagem e equipamentos", "Grupos com bagagem completa", "Grupos e eventos"], s15: "Sprinter · 15 lugares", s19: "Sprinter · 19 lugares", g: "Grupo grande", gc: "Mais de 15 pax · ônibus de 36 lugares", credit: "Fotos de veículos de referência: Wikimedia Commons (LuvsMG481, Damian B Oh, Lukas 3z, Artur32031), CC BY-SA 4.0." },
+    en: { lug: ["2 large + 2 small bags, no ski gear", "Ski gear and luggage", "Passengers with luggage and gear", "Groups with full luggage", "Large groups and events"], s15: "Sprinter · 15 seats", s19: "Sprinter · 19 seats", g: "Large group", gc: "15+ pax · 36-seat coach", credit: "Reference vehicle photos: Wikimedia Commons (LuvsMG481, Damian B Oh, Lukas 3z, Artur32031), CC BY-SA 4.0." },
+  }[lang]
+
   const vehicleTypes = [
-    {
-      name: t("lasLenasPage.form.vehicle.auto").split(" (")[0],
-      capacity: "4 pax",
-      luggage: t("lasLenasPage.form.vehicle.auto").includes("poco") ? "Poco equipaje" : "Little luggage",
-      icon: "🚗",
-    },
-    {
-      name: t("lasLenasPage.form.vehicle.pickup").split(" (")[0],
-      capacity: "4 pax",
-      luggage: "Ski equipment",
-      icon: "🛻",
-    },
-    {
-      name: "Van / Minibus 9",
-      capacity: "9 pax",
-      luggage: "Medium",
-      icon: "🚐",
-    },
-    {
-      name: "Minibus 14",
-      capacity: "14 pax",
-      luggage: "Large",
-      icon: "🚌",
-    },
-    {
-      name: t("lasLenasPage.form.vehicle.group").split(" (")[0],
-      capacity: "15+ pax",
-      luggage: "Custom",
-      icon: "🚍",
-    },
+    { name: "Toyota Corolla", capacity: t("lasLenasPage.form.vehicle.auto").replace(/^[^(]*\(|\)$/g, ""), luggage: L.lug[0], image: "/vehiculos/corolla.jpg" },
+    { name: "VW Amarok 4x4", capacity: t("lasLenasPage.form.vehicle.pickup").replace(/^[^(]*\(|\)$/g, ""), luggage: L.lug[1], image: "/xuma/amarok-ruta-las-lenas.jpg" },
+    { name: L.s15, capacity: t("lasLenasPage.form.vehicle.minibus9").replace(/^[^(]*\(|\)$/g, ""), luggage: L.lug[2], image: "/vehiculos/sprinter-15.jpg" },
+    { name: L.s19, capacity: t("lasLenasPage.form.vehicle.minibus14").replace(/^[^(]*\(|\)$/g, ""), luggage: L.lug[3], image: "/vehiculos/sprinter-19.jpg" },
+    { name: L.g, capacity: L.gc, luggage: L.lug[4], image: "/vehiculos/bus.jpg" },
   ]
 
   return (
@@ -199,17 +182,20 @@ export function LasLenasServices() {
             {vehicleTypes.map((vehicle, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-5 border border-[#0B0B0B]/10 hover:border-xuma-primary/50 hover:shadow-md transition-all"
+                className="bg-white rounded-xl overflow-hidden border border-[#0B0B0B]/10 hover:border-xuma-primary/50 hover:shadow-md transition-all"
               >
-                <div className="text-3xl mb-3">{vehicle.icon}</div>
-                <h4 className="font-semibold text-[#0B0B0B] mb-1">{vehicle.name}</h4>
-                <div className="space-y-1 mb-3">
-                  <p className="text-xs text-xuma-primary font-medium">{vehicle.capacity}</p>
+                <div className="relative aspect-[16/10] bg-[#0B0B0B]/5">
+                  <Image src={vehicle.image} alt={vehicle.name} fill sizes="(max-width: 640px) 100vw, (max-width: 1280px) 33vw, 20vw" className="object-cover" />
+                </div>
+                <div className="p-4">
+                  <h4 className="font-semibold text-[#0B0B0B] mb-1">{vehicle.name}</h4>
+                  <p className="text-xs text-xuma-primary font-medium mb-1">{vehicle.capacity}</p>
                   <p className="text-xs text-[#0B0B0B]/60">{vehicle.luggage}</p>
                 </div>
               </div>
             ))}
           </div>
+          <p className="text-[10px] text-[#0B0B0B]/40 text-center mt-3">{L.credit}</p>
         </div>
 
         {/* CTA Note */}
