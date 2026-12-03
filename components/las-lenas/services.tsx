@@ -49,13 +49,13 @@ export function LasLenasServices() {
   const lang = (locale === "pt" || locale === "en" ? locale : "es") as "es" | "pt" | "en"
   const L = {
     es: { auto: "Auto", pickup: "Pick-up 4x4", van: "Toyota Hiace · 13 asientos", s15: "Sprinter · 15 asientos", s19: "Sprinter · 19 asientos", m24: "Minibús · 24 asientos", bus: "Bus · 36 asientos o más",
-      lug: ["2 valijas grandes + 2 chicas, sin equipos de ski", "Equipos de ski y valijas", "Hasta 8 pasajeros con equipaje (también Mercedes-Benz Vito)", "Pasajeros con equipaje y equipos", "Grupos con equipaje completo", "Grupos desde Mendoza y San Rafael", "Contingentes y eventos"],
+      lug: ["2 valijas grandes + 2 chicas, sin equipos de ski", "Equipos de ski y valijas", "Valijas y equipos · también Mercedes-Benz Vito", "Pasajeros con equipaje y equipos", "Grupos con equipaje completo", "Grupos desde Mendoza y San Rafael", "Contingentes y eventos"],
       credit: "Fotos de referencia: Wikimedia Commons (LuvsMG481, Thitichai R, Anthony Levrot, Travelarz, Artur32031; CC BY-SA) y Pexels (Eduardo Valdes)." },
     pt: { auto: "Carro", pickup: "Picape 4x4", van: "Toyota Hiace · 13 lugares", s15: "Sprinter · 15 lugares", s19: "Sprinter · 19 lugares", m24: "Micro-ônibus · 24 lugares", bus: "Ônibus · 36 lugares ou mais",
-      lug: ["2 malas grandes + 2 pequenas, sem equipamento de esqui", "Equipamento de esqui e malas", "Até 8 passageiros com bagagem (também Mercedes-Benz Vito)", "Passageiros com bagagem e equipamentos", "Grupos com bagagem completa", "Grupos desde Mendoza e San Rafael", "Grupos e eventos"],
+      lug: ["2 malas grandes + 2 pequenas, sem equipamento de esqui", "Equipamento de esqui e malas", "Malas e equipamentos · também Mercedes-Benz Vito", "Passageiros com bagagem e equipamentos", "Grupos com bagagem completa", "Grupos desde Mendoza e San Rafael", "Grupos e eventos"],
       credit: "Fotos de referência: Wikimedia Commons (LuvsMG481, Thitichai R, Anthony Levrot, Travelarz, Artur32031; CC BY-SA) e Pexels (Eduardo Valdes)." },
     en: { auto: "Car", pickup: "4x4 pick-up", van: "Toyota Hiace · 13 seats", s15: "Sprinter · 15 seats", s19: "Sprinter · 19 seats", m24: "Minibus · 24 seats", bus: "Coach · 36+ seats",
-      lug: ["2 large + 2 small bags, no ski gear", "Ski gear and luggage", "Up to 8 passengers with luggage (Mercedes-Benz Vito too)", "Passengers with luggage and gear", "Groups with full luggage", "Groups from Mendoza and San Rafael", "Large groups and events"],
+      lug: ["2 large + 2 small bags, no ski gear", "Ski gear and luggage", "Luggage and gear · Mercedes-Benz Vito too", "Passengers with luggage and gear", "Groups with full luggage", "Groups from Mendoza and San Rafael", "Large groups and events"],
       credit: "Reference photos: Wikimedia Commons (LuvsMG481, Thitichai R, Anthony Levrot, Travelarz, Artur32031; CC BY-SA) and Pexels (Eduardo Valdes)." },
   }[lang]
   const cap = (k: string) => t(k).replace(/^[^(]*\(|\)$/g, "")
