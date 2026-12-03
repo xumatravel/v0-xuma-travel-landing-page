@@ -19,7 +19,7 @@ import { useI18n, type Locale } from "@/lib/i18n"
 import { ComoNosConociste } from "@/components/como-nos-conociste"
 
 type ServiceType = "privado" | "compartido"
-type VehicleType = "auto" | "pickup" | "minibus9" | "minibus14" | "grupo"
+type VehicleType = "auto" | "pickup" | "van" | "minibus9" | "minibus14" | "minibus24" | "grupo"
 type Origin = "mendoza" | "san-rafael" | "las-lenas" | "otro"
 type Destination = "las-lenas" | "otro"
 type Accommodation = "PICSIS" | "VIRGO" | "ARIES" | "ESCORPIO" | "ACUARIO" | "OTRO" | "N/D" | ""
@@ -88,8 +88,10 @@ export function LasLenasQuoteForm() {
   const vehicleLabels: Record<VehicleType, string> = {
     auto: t("lasLenasPage.form.vehicle.auto"),
     pickup: t("lasLenasPage.form.vehicle.pickup"),
+    van: t("lasLenasPage.form.vehicle.van"),
     minibus9: t("lasLenasPage.form.vehicle.minibus9"),
     minibus14: t("lasLenasPage.form.vehicle.minibus14"),
+    minibus24: t("lasLenasPage.form.vehicle.minibus24"),
     grupo: t("lasLenasPage.form.vehicle.group")
   }
 
@@ -296,8 +298,10 @@ WhatsApp: ${formData.whatsapp}`
                         <SelectContent>
                           <SelectItem value="auto">{t("lasLenasPage.form.vehicle.auto")}</SelectItem>
                           <SelectItem value="pickup">{t("lasLenasPage.form.vehicle.pickup")}</SelectItem>
+                          <SelectItem value="van">{t("lasLenasPage.form.vehicle.van")}</SelectItem>
                           <SelectItem value="minibus9">{t("lasLenasPage.form.vehicle.minibus9")}</SelectItem>
                           <SelectItem value="minibus14">{t("lasLenasPage.form.vehicle.minibus14")}</SelectItem>
+                          <SelectItem value="minibus24">{t("lasLenasPage.form.vehicle.minibus24")}</SelectItem>
                           <SelectItem value="grupo">{t("lasLenasPage.form.vehicle.group")}</SelectItem>
                         </SelectContent>
                       </Select>

@@ -14,7 +14,7 @@ const COPY = {
       { t: "Traslados a Las Leñas", s: "Transporte oficial", d: "Privados desde Mendoza, San Rafael, Malargüe y aeropuertos. Puerta a puerta, con equipo de ski.", f: ["Puerta a puerta", "Vuelo y equipaje coordinados", "Compartido San Rafael sáb. y lun."], c: "Cotizar traslado" },
       { t: "Paquetes de ski", s: "Temporada 2027", d: "Hotel, pases y traslados en un solo lugar. Skiweek, miniweek y departamentos.", f: ["Hoteles de Las Leñas", "Departamentos equipados", "Pases y traslados"], c: "Ver paquetes" },
       { t: "Mendoza", s: "Todo el año", d: "Bodegas en Valle de Uco, eventos, aeropuerto, ejecutivos y alta montaña. Vos disfrutá, nosotros manejamos.", f: ["Bodegas y Valle de Uco", "Eventos y fiestas", "Aeropuerto y ejecutivos"], c: "Ver Mendoza" },
-      { t: "San Rafael y Malargüe", s: "Somos de acá", d: "Cañón del Atuel, Valle Grande, bodegas, volcanes y Caverna de las Brujas, con choferes locales.", f: ["Cañón del Atuel", "Bodegas y Borges", "Volcanes de Malargüe"], c: "Ver el Sur" },
+      { t: "San Rafael y Malargüe", s: "Somos de acá", d: "Cañón del Atuel, Valle Grande, bodegas, volcanes y Caverna de las Brujas, con choferes locales.", f: ["Cañón del Atuel", "Bodegas y Laberinto de Borges", "Volcanes de Malargüe"], c: "Ver el Sur" },
     ],
   },
   pt: {
@@ -24,7 +24,7 @@ const COPY = {
       { t: "Transfers para Las Leñas", s: "Transporte oficial", d: "Privados desde Mendoza, San Rafael, Malargüe e aeroportos. Porta a porta, com equipamento de ski.", f: ["Porta a porta", "Voo e bagagem coordenados", "Compartilhado San Rafael sáb. e seg."], c: "Cotar transfer" },
       { t: "Pacotes de ski", s: "Temporada 2027", d: "Hotel, passes e transfers num só lugar. Skiweek, miniweek e apartamentos.", f: ["Hotéis de Las Leñas", "Apartamentos equipados", "Passes e transfers"], c: "Ver pacotes" },
       { t: "Mendoza", s: "O ano todo", d: "Vinícolas no Valle de Uco, eventos, aeroporto, executivos e alta montanha. Você aproveita, nós dirigimos.", f: ["Vinícolas e Valle de Uco", "Eventos e festas", "Aeroporto e executivos"], c: "Ver Mendoza" },
-      { t: "San Rafael e Malargüe", s: "Somos daqui", d: "Cânion do Atuel, Valle Grande, vinícolas, vulcões e Caverna de las Brujas, com motoristas locais.", f: ["Cânion do Atuel", "Vinícolas e Borges", "Vulcões de Malargüe"], c: "Ver o Sul" },
+      { t: "San Rafael e Malargüe", s: "Somos daqui", d: "Cânion do Atuel, Valle Grande, vinícolas, vulcões e Caverna de las Brujas, com motoristas locais.", f: ["Cânion do Atuel", "Vinícolas e Labirinto de Borges", "Vulcões de Malargüe"], c: "Ver o Sul" },
     ],
   },
   en: {
@@ -34,7 +34,7 @@ const COPY = {
       { t: "Transfers to Las Leñas", s: "Official transport", d: "Private rides from Mendoza, San Rafael, Malargüe and airports. Door to door, ski gear included.", f: ["Door to door", "Flight and luggage coordinated", "Shared from San Rafael Sat & Mon"], c: "Get a quote" },
       { t: "Ski packages", s: "2027 season", d: "Hotel, passes and transfers in one place. Skiweek, miniweek and apartments.", f: ["Las Leñas hotels", "Equipped apartments", "Passes and transfers"], c: "See packages" },
       { t: "Mendoza", s: "All year round", d: "Uco Valley wineries, events, airport, executives and high mountains. You enjoy, we drive.", f: ["Wineries and Uco Valley", "Events and parties", "Airport and executives"], c: "See Mendoza" },
-      { t: "San Rafael & Malargüe", s: "We're local", d: "Atuel Canyon, Valle Grande, wineries, volcanoes and Caverna de las Brujas, with local drivers.", f: ["Atuel Canyon", "Wineries and Borges", "Malargüe volcanoes"], c: "See the South" },
+      { t: "San Rafael & Malargüe", s: "We're local", d: "Atuel Canyon, Valle Grande, wineries, volcanoes and Caverna de las Brujas, with local drivers.", f: ["Atuel Canyon", "Wineries and Borges Labyrinth", "Malargüe volcanoes"], c: "See the South" },
     ],
   },
 } as const
