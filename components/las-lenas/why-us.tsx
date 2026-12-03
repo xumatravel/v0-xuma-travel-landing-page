@@ -63,8 +63,8 @@ export function LasLenasWhyUs() {
           <div className="relative">
             <div className="relative h-[500px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="/ski-resort.jpg"
-                alt="Las Leñas"
+                src="/xuma/chofer-xuma.jpg"
+                alt="Chofer de XUMA camino a Las Leñas"
                 fill
                 className="object-cover"
               />

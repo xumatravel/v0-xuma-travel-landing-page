@@ -19,8 +19,8 @@ export function Agencies() {
       {/* Background image with overlay */}
       <div className="absolute inset-0">
         <Image
-          src="/travel-planning.jpg"
-          alt="Travel Planning"
+          src="/xuma/amarok-cordillera.jpg"
+          alt="Camioneta de XUMA frente a la cordillera"
           fill
           className="object-cover"
         />

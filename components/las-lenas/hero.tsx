@@ -23,8 +23,8 @@ export function LasLenasHero() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <Image
-          src="/mountain-road.jpg"
-          alt="Las Leñas Ski Resort - Montañas nevadas"
+          src="/xuma/amarok-ruta-las-lenas.jpg"
+          alt="Camioneta de XUMA en la ruta nevada a Las Leñas"
           fill
           className="object-cover animate-slow-zoom"
           priority

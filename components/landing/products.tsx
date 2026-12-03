@@ -40,7 +40,7 @@ const COPY = {
 } as const
 
 const CARDS = [
-  { icon: Car, image: "/mountain-road.jpg", href: "/traslados-las-lenas" },
+  { icon: Car, image: "/xuma/amarok-nieve-ruta.jpg", href: "/traslados-las-lenas" },
   { icon: Snowflake, image: "/ski-resort.jpg", href: "/paquetes-las-lenas" },
   { icon: Wine, image: "/mendoza/bodega-grupo.jpg", href: "/mendoza" },
   { icon: Mountain, image: "/sur/canon-atuel.jpg", href: "/san-rafael-malargue" },

@@ -15,7 +15,7 @@ export function Upsell() {
       title: t("upsell.step1.title"),
       description: t("upsell.step1.description"),
       color: "#A9CBE6",
-      image: "/mountain-road.jpg",
+      image: "/xuma/ruta-alba.jpg",
       href: "/traslados-las-lenas",
     },
     {

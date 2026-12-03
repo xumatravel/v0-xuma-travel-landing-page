@@ -25,8 +25,8 @@ export function LasLenas() {
       {/* Full-width background image */}
       <div className="absolute inset-0">
         <Image
-          src="/high-mountain.jpg"
-          alt="Las Leñas Ski Resort"
+          src="/xuma/cerro-luz-las-lenas.jpg"
+          alt="Cerros nevados de Las Leñas al atardecer"
           fill
           className="object-cover"
         />
