@@ -43,9 +43,9 @@ const T = {
     },
     services: { kicker: "¿Qué querés conocer?", title: "Todo el sur, con chofer", sub: "Traslados privados y excursiones en San Rafael, Malargüe y Las Leñas.", cta: "Consultar" },
     items: [
-      { kicker: "San Rafael", title: "Cañón del Atuel y Valle Grande", text: "El clásico del sur: el camino del cañón entre formaciones de colores, el dique Valle Grande y los miradores. Vamos a tu ritmo, parando donde quieras sacar fotos.", points: ["Día completo o medio día", "Paradas en miradores y diques", "Combinable con rafting y actividades"] },
-      { kicker: "San Rafael", title: "Bodegas y Laberinto de Borges", text: "Bodegas familiares y clásicas de San Rafael, más el Laberinto de Borges en Finca Los Álamos. Vos degustás, nosotros manejamos.", points: ["Una o varias bodegas", "Laberinto de Borges", "City tour por San Rafael"] },
-      { kicker: "San Rafael", title: "Los Reyunos, El Nihuil y El Cable", text: "Lagos y diques para pasar el día: Los Reyunos, El Nihuil y el wakepark El Cable. Te llevamos y te buscamos a la hora que quieras.", points: ["Ida y vuelta coordinada", "Ideal para grupos y familias", "Verano y todo el año"] },
+      { kicker: "Excursión · San Rafael", title: "Cañón del Atuel y Valle Grande", text: "El clásico del sur: el camino del cañón entre formaciones de colores, el dique Valle Grande y los miradores, hasta El Nihuil. Vamos a tu ritmo, parando donde quieras sacar fotos.", points: ["Día completo o medio día", "Valle Grande y El Nihuil", "Combinable con rafting y actividades"] },
+      { kicker: "Excursiones · San Rafael", title: "Los Reyunos y City Tour", text: "La excursión al dique Los Reyunos, con sus aguas turquesa entre cerros, y el City Tour por San Rafael: la ciudad, sus avenidas y lo mejor del centro.", points: ["Excursión a Los Reyunos", "City Tour San Rafael", "Medio día cada una, combinables"] },
+      { kicker: "Traslados · San Rafael", title: "Traslados a bodegas, Borges y diques", text: "Te llevamos y te buscamos a la hora que quieras: bodegas de San Rafael, el Laberinto de Borges, Los Reyunos, El Nihuil y el wakepark El Cable. Vos disfrutás, nosotros manejamos.", points: ["Bodegas y Laberinto de Borges", "Los Reyunos, El Nihuil y El Cable", "Ida y vuelta coordinada"] },
       { kicker: "Malargüe", title: "Volcanes y la Caverna de las Brujas", text: "La Payunia, el volcán Malacara, la Caverna de las Brujas y la Laguna de Llancanelo con sus flamencos. Paisajes que no vas a ver en otro lugar.", points: ["Volcán Malacara (visita guiada)", "Caverna de las Brujas (con turno, sujeta a habilitación)", "Avistaje de flamencos en Llancanelo"] },
       { kicker: "San Rafael · Malargüe · Las Leñas", title: "Cabalgatas", text: "Cabalgatas por la montaña y el campo, en San Rafael, Malargüe y Las Leñas. Te llevamos hasta el punto de salida y te traemos de vuelta.", points: ["Medio día o día completo", "Para todos los niveles", "Coordinamos con prestadores locales"] },
       { kicker: "Aeropuertos y Las Leñas", title: "Traslados", text: "Aeropuertos de San Rafael y Malargüe, terminales y hoteles. Y por supuesto, Las Leñas: somos el traslado de siempre a la nieve.", points: ["Seguimiento del vuelo y cartel", "Lugar para valijas y equipos de ski", "San Rafael · Malargüe · Las Leñas · Mendoza"] },
@@ -56,7 +56,7 @@ const T = {
       service: "¿Qué necesitás?", date: "Fecha *", time: "Horario", from: "Desde *", fromPh: "Hotel, aeropuerto, ciudad", to: "Hacia", toPh: "Cañón del Atuel, bodega, Malargüe…",
       pax: "Pasajeros", name: "Nombre y apellido *", wa: "WhatsApp *", email: "Email", comments: "Comentarios", commentsPh: "Lugares que querés conocer, vuelo, cantidad de días…",
       submit: "Enviar consulta por WhatsApp", hint: "Respondemos en el día. No pagás nada hasta confirmar.", sent: "¡Listo! Si no se abrió WhatsApp, escribinos al +54 9 260 402-3087.",
-      options: ["Cañón del Atuel / Valle Grande", "Bodegas / Laberinto de Borges", "Los Reyunos / El Nihuil / El Cable", "Malargüe: volcanes y caverna", "Cabalgata", "Traslado aeropuerto / Las Leñas", "Otro"],
+      options: ["Excursión Cañón del Atuel / Valle Grande", "Excursión Los Reyunos", "City Tour San Rafael", "Traslado a bodegas / Laberinto de Borges", "Traslado a Los Reyunos / El Nihuil / El Cable", "Malargüe: volcanes y caverna", "Cabalgata", "Traslado aeropuerto / Las Leñas", "Otro"],
       msgTitle: "Consulta sur de Mendoza (San Rafael / Malargüe)", lService: "Servicio", lDate: "Fecha", lTime: "Horario", lFrom: "Desde", lTo: "Hacia", lPax: "Pasajeros", lName: "Nombre", lEmail: "Email", lComments: "Comentarios",
     },
     faqTitle: "Preguntas frecuentes",
@@ -84,9 +84,9 @@ const T = {
     },
     services: { kicker: "O que você quer conhecer?", title: "Todo o sul, com motorista", sub: "Transfers privados e passeios em San Rafael, Malargüe e Las Leñas.", cta: "Consultar" },
     items: [
-      { kicker: "San Rafael", title: "Cânion do Atuel e Valle Grande", text: "O clássico do sul: a estrada do cânion entre formações coloridas, a represa Valle Grande e os mirantes. No seu ritmo, parando onde quiser tirar fotos.", points: ["Dia inteiro ou meio dia", "Paradas em mirantes e represas", "Combinável com rafting e atividades"] },
-      { kicker: "San Rafael", title: "Vinícolas e Labirinto de Borges", text: "Vinícolas familiares e clássicas de San Rafael, mais o Labirinto de Borges na Finca Los Álamos. Você degusta, nós dirigimos.", points: ["Uma ou várias vinícolas", "Labirinto de Borges", "City tour por San Rafael"] },
-      { kicker: "San Rafael", title: "Los Reyunos, El Nihuil e El Cable", text: "Lagos e represas para passar o dia: Los Reyunos, El Nihuil e o wakepark El Cable. Levamos e buscamos você na hora que quiser.", points: ["Ida e volta coordenadas", "Ideal para grupos e famílias", "Verão e o ano todo"] },
+      { kicker: "Passeio · San Rafael", title: "Cânion do Atuel e Valle Grande", text: "O clássico do sul: a estrada do cânion entre formações coloridas, a represa Valle Grande e os mirantes, até El Nihuil. No seu ritmo, parando onde quiser tirar fotos.", points: ["Dia inteiro ou meio dia", "Valle Grande e El Nihuil", "Combinável com rafting e atividades"] },
+      { kicker: "Passeios · San Rafael", title: "Los Reyunos e City Tour", text: "O passeio à represa Los Reyunos, com águas turquesa entre montanhas, e o City Tour por San Rafael: a cidade, suas avenidas e o melhor do centro.", points: ["Passeio a Los Reyunos", "City Tour San Rafael", "Meio dia cada, combináveis"] },
+      { kicker: "Transfers · San Rafael", title: "Transfers a vinícolas, Borges e represas", text: "Levamos e buscamos você na hora que quiser: vinícolas de San Rafael, o Labirinto de Borges, Los Reyunos, El Nihuil e o wakepark El Cable. Você aproveita, nós dirigimos.", points: ["Vinícolas e Labirinto de Borges", "Los Reyunos, El Nihuil e El Cable", "Ida e volta coordenadas"] },
       { kicker: "Malargüe", title: "Vulcões e a Caverna das Bruxas", text: "La Payunia, o vulcão Malacara, a Caverna de las Brujas e a Laguna de Llancanelo com seus flamingos. Paisagens que você não vê em nenhum outro lugar.", points: ["Vulcão Malacara (visita guiada)", "Caverna de las Brujas (com reserva, sujeita a abertura)", "Observação de flamingos em Llancanelo"] },
       { kicker: "San Rafael · Malargüe · Las Leñas", title: "Cavalgadas", text: "Cavalgadas pela montanha e pelo campo, em San Rafael, Malargüe e Las Leñas. Levamos você até o ponto de saída e trazemos de volta.", points: ["Meio dia ou dia inteiro", "Para todos os níveis", "Coordenamos com prestadores locais"] },
       { kicker: "Aeroportos e Las Leñas", title: "Transfers", text: "Aeroportos de San Rafael e Malargüe, rodoviárias e hotéis. E, claro, Las Leñas: somos o transfer de sempre para a neve.", points: ["Acompanhamento do voo e placa", "Espaço para malas e equipamentos de ski", "San Rafael · Malargüe · Las Leñas · Mendoza"] },
@@ -97,7 +97,7 @@ const T = {
       service: "Do que você precisa?", date: "Data *", time: "Horário", from: "De *", fromPh: "Hotel, aeroporto, cidade", to: "Para", toPh: "Cânion do Atuel, vinícola, Malargüe…",
       pax: "Passageiros", name: "Nome e sobrenome *", wa: "WhatsApp *", email: "E-mail", comments: "Comentários", commentsPh: "Lugares que quer conhecer, voo, quantidade de dias…",
       submit: "Enviar pelo WhatsApp", hint: "Respondemos no mesmo dia. Você não paga nada até confirmar.", sent: "Pronto! Se o WhatsApp não abriu, escreva para +54 9 260 402-3087.",
-      options: ["Cânion do Atuel / Valle Grande", "Vinícolas / Labirinto de Borges", "Los Reyunos / El Nihuil / El Cable", "Malargüe: vulcões e caverna", "Cavalgada", "Transfer aeroporto / Las Leñas", "Outro"],
+      options: ["Passeio Cânion do Atuel / Valle Grande", "Passeio Los Reyunos", "City Tour San Rafael", "Transfer a vinícolas / Labirinto de Borges", "Transfer a Los Reyunos / El Nihuil / El Cable", "Malargüe: vulcões e caverna", "Cavalgada", "Transfer aeroporto / Las Leñas", "Outro"],
       msgTitle: "Consulta sul de Mendoza (San Rafael / Malargüe)", lService: "Serviço", lDate: "Data", lTime: "Horário", lFrom: "De", lTo: "Para", lPax: "Passageiros", lName: "Nome", lEmail: "E-mail", lComments: "Comentários",
     },
     faqTitle: "Perguntas frequentes",
@@ -125,9 +125,9 @@ const T = {
     },
     services: { kicker: "What do you want to see?", title: "The whole south, with a driver", sub: "Private transfers and excursions in San Rafael, Malargüe and Las Leñas.", cta: "Ask now" },
     items: [
-      { kicker: "San Rafael", title: "Atuel Canyon & Valle Grande", text: "The classic of the south: the canyon road among colorful rock formations, the Valle Grande dam and the viewpoints. At your pace, stopping wherever you want for photos.", points: ["Full or half day", "Stops at viewpoints and dams", "Can be combined with rafting"] },
-      { kicker: "San Rafael", title: "Wineries & Borges Labyrinth", text: "Family-run and classic wineries in San Rafael, plus the Borges Labyrinth at Finca Los Álamos. You taste, we drive.", points: ["One or several wineries", "Borges Labyrinth", "San Rafael city tour"] },
-      { kicker: "San Rafael", title: "Los Reyunos, El Nihuil & El Cable", text: "Lakes and dams to spend the day: Los Reyunos, El Nihuil and the El Cable wakepark. We drop you off and pick you up whenever you want.", points: ["Coordinated round trip", "Great for groups and families", "Summer and all year"] },
+      { kicker: "Excursion · San Rafael", title: "Atuel Canyon & Valle Grande", text: "The classic of the south: the canyon road among colorful rock formations, the Valle Grande dam and the viewpoints, all the way to El Nihuil. At your pace, stopping wherever you want for photos.", points: ["Full or half day", "Valle Grande and El Nihuil", "Can be combined with rafting"] },
+      { kicker: "Excursions · San Rafael", title: "Los Reyunos & City Tour", text: "The excursion to Los Reyunos dam, with turquoise water between the hills, and the San Rafael City Tour: the town, its avenues and the best of downtown.", points: ["Los Reyunos excursion", "San Rafael City Tour", "Half day each, can be combined"] },
+      { kicker: "Transfers · San Rafael", title: "Transfers to wineries, Borges & dams", text: "We drop you off and pick you up whenever you want: San Rafael wineries, the Borges Labyrinth, Los Reyunos, El Nihuil and the El Cable wakepark. You enjoy, we drive.", points: ["Wineries and Borges Labyrinth", "Los Reyunos, El Nihuil and El Cable", "Coordinated round trip"] },
       { kicker: "Malargüe", title: "Volcanoes & the Witches' Cave", text: "La Payunia, the Malacara volcano, the Caverna de las Brujas and Llancanelo Lagoon with its flamingos. Landscapes you won't see anywhere else.", points: ["Malacara volcano (guided visit)", "Caverna de las Brujas (booking required, subject to opening)", "Flamingo watching at Llancanelo"] },
       { kicker: "San Rafael · Malargüe · Las Leñas", title: "Horseback riding", text: "Rides through mountains and countryside in San Rafael, Malargüe and Las Leñas. We take you to the starting point and bring you back.", points: ["Half or full day", "All levels", "We coordinate with local guides"] },
       { kicker: "Airports & Las Leñas", title: "Transfers", text: "San Rafael and Malargüe airports, bus terminals and hotels. And of course, Las Leñas: we've always been the ride to the snow.", points: ["Flight tracking and name sign", "Room for luggage and ski gear", "San Rafael · Malargüe · Las Leñas · Mendoza"] },
@@ -138,7 +138,7 @@ const T = {
       service: "What do you need?", date: "Date *", time: "Time", from: "From *", fromPh: "Hotel, airport, city", to: "To", toPh: "Atuel Canyon, winery, Malargüe…",
       pax: "Passengers", name: "Full name *", wa: "WhatsApp *", email: "Email", comments: "Comments", commentsPh: "Places you'd like to see, flight, number of days…",
       submit: "Send via WhatsApp", hint: "We reply the same day. You pay nothing until you confirm.", sent: "Done! If WhatsApp didn't open, message us at +54 9 260 402-3087.",
-      options: ["Atuel Canyon / Valle Grande", "Wineries / Borges Labyrinth", "Los Reyunos / El Nihuil / El Cable", "Malargüe: volcanoes & cave", "Horseback riding", "Airport / Las Leñas transfer", "Other"],
+      options: ["Atuel Canyon / Valle Grande excursion", "Los Reyunos excursion", "San Rafael City Tour", "Transfer to wineries / Borges Labyrinth", "Transfer to Los Reyunos / El Nihuil / El Cable", "Malargüe: volcanoes & cave", "Horseback riding", "Airport / Las Leñas transfer", "Other"],
       msgTitle: "Southern Mendoza request (San Rafael / Malargüe)", lService: "Service", lDate: "Date", lTime: "Time", lFrom: "From", lTo: "To", lPax: "Passengers", lName: "Name", lEmail: "Email", lComments: "Comments",
     },
     faqTitle: "Frequently asked questions",
@@ -155,7 +155,7 @@ const T = {
 }
 
 const ICONS = [Mountain, Wine, Waves, Flame, Compass, Plane]
-const IMAGES = ["/sur/canon-atuel.jpg", "/sur/bodega-borges.jpg", "/sur/dique.jpg", "/mendoza/hero-volcan.jpg", "/sur/canon-colores.jpg", "/sur/excursion-amarok.jpg"]
+const IMAGES = ["/sur/canon-atuel.jpg", "/sur/dique.jpg", "/sur/bodega-borges.jpg", "/mendoza/hero-volcan.jpg", "/sur/canon-colores.jpg", "/sur/excursion-amarok.jpg"]
 
 function useT() {
   const { locale } = useI18n()
