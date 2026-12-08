@@ -17,6 +17,19 @@ import { trackWhatsApp } from "@/lib/track"
 // ============================================================================
 // CONFIGURACION DE WHATSAPP
 // ============================================================================
+// Ficha que se suma a los mensajes genéricos (sin datos) que se mandan desde los botones de WhatsApp
+const FICHAS = {
+  es: "\n\nPara cotizarte rápido, completá:\n📅 Fecha y hora:\n📍 Desde (aeropuerto, hotel o dirección):\n📍 Hasta:\n👥 Pasajeros:\n🧳 Valijas / equipos de ski:\n🔁 ¿Ida y vuelta?:\n🙋 Nombre:",
+  pt: "\n\nPara cotar rápido, preencha:\n📅 Data e horário:\n📍 De (aeroporto, hotel ou endereço):\n📍 Para:\n👥 Passageiros:\n🧳 Malas / equipamento de ski:\n🔁 Ida e volta?:\n🙋 Nome:",
+  en: "\n\nTo get a quick quote, please fill in:\n📅 Date and time:\n📍 From (airport, hotel or address):\n📍 To:\n👥 Passengers:\n🧳 Suitcases / ski gear:\n🔁 Round trip?:\n🙋 Name:",
+}
+function conFicha(texto: string): string {
+  // Los mensajes que ya traen datos (formularios) tienen varias líneas: se dejan como están
+  if (texto.includes("\n") || /agencia|agência|agency/i.test(texto)) return texto
+  const idioma = /^ol[áa][\s!,.]/i.test(texto) ? "pt" : /^(hi|hello)\b/i.test(texto) ? "en" : "es"
+  return texto.trim() + FICHAS[idioma]
+}
+
 export const WHATSAPP_CONFIG = {
   // Numero comercial de XUMA TRAVEL (con codigo de pais, sin +)
   number: "5492604023087",
@@ -27,9 +40,10 @@ export const WHATSAPP_CONFIG = {
   // Mensaje para agencias
   agencyMessage: "Hola! Soy una agencia de viajes interesada en ser partner de XUMA TRAVEL",
   
-  // Construir URL de WhatsApp
+  // Construir URL de WhatsApp. Si el mensaje es solo un saludo (botones de "Consultar por WhatsApp"),
+  // se le agrega una ficha para completar, así la consulta llega con los datos para cotizar.
   buildUrl: (message?: string) => {
-    const text = message || WHATSAPP_CONFIG.defaultMessage
+    const text = conFicha(message || WHATSAPP_CONFIG.defaultMessage)
     return `https://wa.me/${WHATSAPP_CONFIG.number}?text=${encodeURIComponent(text)}`
   },
   
