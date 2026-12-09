@@ -54,7 +54,7 @@ export const WHATSAPP_CONFIG = {
     const texto = message || WHATSAPP_CONFIG.defaultMessage
     const generico = conFicha(texto) !== texto
     if (generico && typeof document !== "undefined") {
-      const form = document.getElementById("cotizar")
+      const form = document.getElementById("cotizar") ?? document.getElementById("contact")
       if (form) {
         form.scrollIntoView({ behavior: "smooth", block: "start" })
         const primero = form.querySelector<HTMLElement>("input, select, textarea, button[role='combobox']")

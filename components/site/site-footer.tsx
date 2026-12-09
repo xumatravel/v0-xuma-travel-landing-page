@@ -39,9 +39,7 @@ export function SiteFooter() {
                 <Instagram className="w-5 h-5 text-white" />
               </a>
               <a
-                href={WHATSAPP_CONFIG.buildUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#cotizar" onClick={(e) => { e.preventDefault(); WHATSAPP_CONFIG.open() }}
                 className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-xuma-primary transition-colors"
                 aria-label="WhatsApp"
               >
@@ -68,7 +66,7 @@ export function SiteFooter() {
             <h3 className="font-serif font-semibold text-white mb-4">{tr.contact}</h3>
             <ul className="space-y-4 text-sm">
               <li>
-                <a href={WHATSAPP_CONFIG.buildUrl()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white/60 hover:text-white transition-colors">
+                <a href="#cotizar" onClick={(e) => { e.preventDefault(); WHATSAPP_CONFIG.open() }} className="flex items-center gap-3 text-white/60 hover:text-white transition-colors">
                   <MessageCircle className="w-4 h-4 text-xuma-accent" />
                   {COMPANY_CONFIG.phoneDisplay}
                 </a>

@@ -84,9 +84,7 @@ export function PaquetesFooter() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href={WHATSAPP_CONFIG.buildUrl()}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#cotizar" onClick={(e) => { e.preventDefault(); WHATSAPP_CONFIG.open() }}
                   className="flex items-center gap-2 text-white/60 hover:text-white transition-colors"
                 >
                   <Phone className="w-4 h-4" />

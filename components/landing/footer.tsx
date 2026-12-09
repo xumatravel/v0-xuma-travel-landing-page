@@ -41,9 +41,7 @@ export function Footer() {
                 <Instagram className="w-5 h-5 text-white" />
               </a>
               <a
-                href={WHATSAPP_CONFIG.buildUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#cotizar" onClick={(e) => { e.preventDefault(); WHATSAPP_CONFIG.open() }}
                 className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-xuma-primary transition-colors duration-300"
                 aria-label="WhatsApp"
               >
@@ -75,7 +73,7 @@ export function Footer() {
             <ul className="space-y-4">
               <li>
                 <a
-                  href={WHATSAPP_CONFIG.buildUrl()}
+                  href="#cotizar" onClick={(e) => { e.preventDefault(); WHATSAPP_CONFIG.open() }}
                   className="flex items-center gap-3 text-white/60 hover:text-white text-sm transition-colors duration-200"
                 >
                   <MessageCircle className="w-4 h-4 text-xuma-primary" />
