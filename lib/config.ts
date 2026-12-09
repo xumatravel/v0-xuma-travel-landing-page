@@ -47,8 +47,21 @@ export const WHATSAPP_CONFIG = {
     return `https://wa.me/${WHATSAPP_CONFIG.number}?text=${encodeURIComponent(text)}`
   },
   
-  // Abrir WhatsApp con fallback robusto
+  // Abrir WhatsApp con fallback robusto.
+  // Los botones genéricos (sin datos) no abren WhatsApp si la página tiene formulario de cotización:
+  // llevan al formulario, que termina en WhatsApp con todos los datos (pedido de Tomás, 8-9/12/2026).
   open: (message?: string) => {
+    const texto = message || WHATSAPP_CONFIG.defaultMessage
+    const generico = conFicha(texto) !== texto
+    if (generico && typeof document !== "undefined") {
+      const form = document.getElementById("cotizar")
+      if (form) {
+        form.scrollIntoView({ behavior: "smooth", block: "start" })
+        const primero = form.querySelector<HTMLElement>("input, select, textarea, button[role='combobox']")
+        window.setTimeout(() => primero?.focus({ preventScroll: true }), 600)
+        return true
+      }
+    }
     const url = WHATSAPP_CONFIG.buildUrl(message)
     trackWhatsApp()
     

@@ -51,7 +51,7 @@ export function WhatsAppButton() {
         aria-label="Consultar por WhatsApp"
       >
         <MessageCircle className="w-6 h-6" />
-        Consultar por WhatsApp
+        {pathname === "/" ? "Consultar por WhatsApp" : "Cotizar por WhatsApp"}
       </button>
 
       {/* Desktop: Floating button */}

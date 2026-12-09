@@ -6,7 +6,8 @@
 // Si no está cargada, igual se puede importar el evento generate_lead de Analytics como conversión en Google Ads.
 
 const ADS_ID = "AW-18149304102"
-// Conversión "Consulta web (formulario o WhatsApp)" creada en Google Ads el 19/11/2026
+// Conversión principal de Google Ads: SOLO formulario enviado (desde el 9/12/2026).
+// El clic en WhatsApp queda como evento de Analytics (contact_whatsapp), que en Ads va como secundaria.
 const ADS_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL || "YtDVCIKmobsdEKbOoc5D"
 
 function conversion() {
@@ -37,5 +38,4 @@ export function trackLead(formulario: string, cliente?: { email?: string; telefo
 
 export function trackWhatsApp() {
   gtag("event", "contact_whatsapp", { page_path: typeof window !== "undefined" ? window.location.pathname : "" })
-  conversion()
 }
