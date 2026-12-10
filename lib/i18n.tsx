@@ -1858,7 +1858,8 @@ export function LanguageSwitcher() {
         <button
           key={lang.code}
           onClick={() => setLocale(lang.code)}
-          className={`px-3 py-1.5 text-xs font-medium rounded-full transition-all duration-200 ${
+          aria-label={lang.code === "es" ? "Español" : lang.code === "pt" ? "Português" : "English"}
+          className={`px-2 sm:px-3 py-1.5 text-xs font-medium rounded-full transition-all duration-200 ${
             locale === lang.code
               ? "bg-white text-[#0B0B0B]"
               : "text-white/70 hover:text-white hover:bg-white/10"

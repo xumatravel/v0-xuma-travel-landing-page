@@ -67,9 +67,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2 md:gap-3">
-          <div className="hidden sm:block">
-            <LanguageSwitcher />
-          </div>
+          <LanguageSwitcher />
           <button
             onClick={goToQuote}
             className="hidden md:inline-flex items-center gap-1.5 rounded-lg bg-xuma-primary hover:bg-xuma-primary-dark text-white text-sm font-semibold px-4 py-2 transition-colors"

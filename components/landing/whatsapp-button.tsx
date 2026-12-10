@@ -34,6 +34,8 @@ const MENSAJES: Record<string, Record<string, string>> = {
   },
 }
 
+const ETIQUETA: Record<string, string> = { es: "Cotizar por WhatsApp", pt: "Cotar pelo WhatsApp", en: "Get a quote on WhatsApp" }
+
 export function WhatsAppButton() {
   const pathname = usePathname() || "/"
   const { locale } = useI18n()
@@ -48,10 +50,10 @@ export function WhatsAppButton() {
       <button
         onClick={handleClick}
         className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white py-4 px-6 flex items-center justify-center gap-2 shadow-[0_-4px_20px_rgba(0,0,0,0.2)] font-semibold text-lg"
-        aria-label="Consultar por WhatsApp"
+        aria-label={ETIQUETA[locale] ?? ETIQUETA.es}
       >
         <MessageCircle className="w-6 h-6" />
-        Cotizar por WhatsApp
+        {ETIQUETA[locale] ?? ETIQUETA.es}
       </button>
 
       {/* Desktop: Floating button */}
