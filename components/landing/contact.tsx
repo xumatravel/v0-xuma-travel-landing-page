@@ -53,7 +53,7 @@ function validateForm(formData: FormData): ValidationErrors {
   if (!formData.email.trim()) {
     errors.email = "El email es requerido"
   } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
-    errors.email = "Ingresa un email válido"
+    errors.email = "Ingresá un email válido"
   }
   
   if (!formData.arrivalDate) {
@@ -61,7 +61,7 @@ function validateForm(formData: FormData): ValidationErrors {
   }
   
   if (!formData.interest) {
-    errors.interest = "Selecciona tu interés"
+    errors.interest = "Seleccioná tu interés"
   }
   
   return errors

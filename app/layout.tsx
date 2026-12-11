@@ -23,9 +23,9 @@ const openSans = Open_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.xuma.com.ar'),
-  title: 'XUMA TRAVEL | Premium Travel & Transfers to Las Leñas - Mendoza, Argentina',
-  description: 'Premium receptive operator in Mendoza. We integrate transportation, logistics, and travel experiences for agencies and international travelers. Ski packages, wine tours, and premium transfers.',
-  keywords: 'Las Leñas transfers, Mendoza travel, ski packages, wine tours, receptive operator Argentina, travel agency partner, premium transfers',
+  title: 'XUMA TRAVEL | Traslados a Las Leñas y viajes en Mendoza',
+  description: 'Transporte oficial de Las Leñas desde hace más de 20 años y empresa familiar de San Rafael desde 1986. Traslados privados y compartidos, paquetes de ski, bodegas y aeropuerto en Mendoza.',
+  keywords: 'traslados Las Leñas, transfer Las Leñas, paquetes ski Las Leñas, traslados Mendoza, bodegas Valle de Uco, transfer aeropuerto Mendoza, San Rafael, Malargüe',
   applicationName: 'XUMA TRAVEL',
   authors: [{ name: 'XUMA TRAVEL', url: 'https://www.xuma.com.ar' }],
   creator: 'XUMA TRAVEL',
@@ -34,8 +34,8 @@ export const metadata: Metadata = {
   openGraph: {
     siteName: 'XUMA TRAVEL',
     url: 'https://www.xuma.com.ar',
-    title: 'XUMA TRAVEL | Premium Travel & Transfers to Las Leñas',
-    description: 'Your premium receptive operator in Mendoza. Ski packages, wine tours, and transfers.',
+    title: 'XUMA TRAVEL | Traslados a Las Leñas y viajes en Mendoza',
+    description: 'Transporte oficial de Las Leñas. Traslados, paquetes de ski y viajes en Mendoza.',
     type: 'website',
     locale: 'es_AR',
     alternateLocale: ['pt_BR', 'en_US'],
@@ -71,7 +71,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${montserrat.variable} ${openSans.variable}`}>
+    <html lang="es" className={`${montserrat.variable} ${openSans.variable}`}>
       <head>
         {/* Nombre del sitio para Google ("XUMA TRAVEL" y no "Vercel") */}
         <script

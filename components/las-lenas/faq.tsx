@@ -36,7 +36,7 @@ export function LasLenasFAQ() {
       {
         question: "¿Cuánto equipaje puedo llevar?",
         answer:
-          "Nuestros vehículos tienen amplio espacio para equipaje de ski (esquíes, tablas de snowboard, botas, etc.) además de valijas. Si tienes equipaje especial, avísanos al reservar.",
+          "Nuestros vehículos tienen amplio espacio para equipaje de ski (esquíes, tablas de snowboard, botas, etc.) además de valijas. Si tenés equipaje especial, avisanos al reservar.",
       },
       {
         question: "¿Cómo es el pago?",
@@ -51,7 +51,7 @@ export function LasLenasFAQ() {
       {
         question: "¿Puedo hacer paradas en el camino?",
         answer:
-          "Por supuesto. Podemos hacer paradas para fotos, baño o comida durante el trayecto. Solo coordínalo con tu conductor.",
+          "Por supuesto. Podemos hacer paradas para fotos, baño o comida durante el trayecto. Solo coordinalo con tu chofer.",
       },
     ],
     pt: [

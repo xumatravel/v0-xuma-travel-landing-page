@@ -12,7 +12,7 @@ import { WhatsAppButton } from "@/components/landing/whatsapp-button"
 
 export const metadata: Metadata = {
   title: 'Paquetes Ski & Hotelería en Las Leñas | XUMA TRAVEL',
-  description: 'Paquetes de ski completos en Las Leñas. Hoteles, departamentos, pases de ski y transfers coordinados. Skiweek, Miniweek y Extraweek. Cotiza tu paquete ahora.',
+  description: 'Paquetes de ski completos en Las Leñas. Hoteles, departamentos, pases de ski y transfers coordinados. Skiweek, Miniweek y Extraweek. Cotizá tu paquete ahora.',
   keywords: 'paquetes ski Las Leñas, hotel Las Leñas, skiweek Las Leñas, miniweek Las Leñas, ski argentina, snowboard Las Leñas, nieve argentina, pases ski Las Leñas',
   alternates: { canonical: '/paquetes-las-lenas' },
   openGraph: {

@@ -30,7 +30,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "nav.about": "Nosotros",
     "nav.contact": "Contacto",
     "nav.whatsapp": "WhatsApp",
-    "nav.planExperience": "Planifica tu experiencia",
+    "nav.planExperience": "Planificá tu experiencia",
 
     // Hero
     "hero.headline": "Viajes Premium en Mendoza — Ski, Vino y Experiencias Todo en Uno",
@@ -61,7 +61,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     
     "products.experience.title": "Experiencia Mendoza",
     "products.experience.subtitle": "2-4 DÍAS",
-    "products.experience.description": "Paquetes de vino + montaña. Descubre lo mejor de la región.",
+    "products.experience.description": "Paquetes de vino + montaña. Descubrí lo mejor de la región.",
     "products.experience.features": ["Tours de bodegas", "Alta montaña", "Gastronomía", "Guías expertos"],
     
     "products.transfers.title": "Transfers Premium",
@@ -75,16 +75,16 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Las Leñas Section
     "lasLenas.title": "Las Leñas: Nuestro Expertise",
     "lasLenas.subtitle": "Proveedor Oficial de Transporte",
-    "lasLenas.description": "Con más de 40 años de experiencia, somos el socio de transporte más confiable para el Valle de Las Leñas. Empresa familiar de segunda generación, expertos en las condiciones de la ruta y las necesidades de los viajeros.",
+    "lasLenas.description": "En 1986 hicimos el primer transporte a Las Leñas y desde hace más de 20 años somos su transporte oficial, incluidos los vuelos chárter. Empresa familiar de segunda generación: conocemos la ruta, el clima de montaña y lo que necesita cada viajero.",
     "lasLenas.badge": "Proveedor Oficial",
-    "lasLenas.cta": "Descubre nuestros paquetes de ski",
-    "lasLenas.ctaTransfers": "Descubre nuestros traslados",
+    "lasLenas.cta": "Descubrí nuestros paquetes de ski",
+    "lasLenas.ctaTransfers": "Descubrí nuestros traslados",
     "lasLenas.stats.trips": "Miles de viajes",
     "lasLenas.stats.experience": "40+ años",
     "lasLenas.stats.satisfaction": "ES · PT · EN",
 
     // Upsell Section
-    "upsell.title": "Transforma tu Transfer en una Experiencia Completa",
+    "upsell.title": "Transformá tu Transfer en una Experiencia Completa",
     "upsell.subtitle": "De un simple traslado a una coordinación de viaje completa",
     "upsell.step1.title": "Transfer Básico",
     "upsell.step1.description": "Aeropuerto → Destino",
@@ -124,7 +124,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "trust.supportValue": "24/7",
 
     // Contact
-    "contact.title": "Planifica tu Experiencia en Mendoza",
+    "contact.title": "Planificá tu Experiencia en Mendoza",
     "contact.subtitle": "Recibí tu propuesta en el día por WhatsApp",
     "contact.form.name": "Nombre completo",
     "contact.form.email": "Email",
@@ -168,7 +168,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // About
     "about.title": "Sobre XUMA TRAVEL",
-    "about.description": "Somos una empresa familiar con más de 40 años coordinando viajes premium en Mendoza. Segunda generación al servicio del turismo. Nuestra misión es simple: hacer que cada viaje sea impecable, desde el primer contacto hasta el regreso a casa.",
+    "about.description": "Somos una empresa familiar de San Rafael. En 1986 hicimos el primer transporte a Las Leñas, y desde hace más de 20 años somos el transporte oficial del Valle, incluidos los vuelos chárter. Hoy, en segunda generación, seguimos con la misma idea: que cada viaje sea impecable, desde el primer contacto hasta el regreso a casa.",
     "about.values.title": "Nuestros Valores",
     "about.values.items": ["Excelencia en servicio", "Atención personalizada", "Compromiso con la seguridad", "Pasión por Mendoza"],
 
@@ -224,7 +224,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // Quote Form
     "lasLenasPage.form.badge": "Cotizador de Traslados",
-    "lasLenasPage.form.title": "Cotiza tu Traslado en Minutos",
+    "lasLenasPage.form.title": "Cotizá tu Traslado en Minutos",
     "lasLenasPage.form.subtitle": "Completá el formulario y te mandamos la cotización por WhatsApp en el día.",
     "lasLenasPage.form.step1": "Tipo de Servicio",
     "lasLenasPage.form.private": "Privado",
@@ -250,17 +250,17 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.form.otherDestination": "Otro (especificar)",
     "lasLenasPage.form.specifyDestination": "Especifica el destino...",
     "lasLenasPage.form.accommodation": "Alojamiento en Las Leñas (opcional)",
-    "lasLenasPage.form.selectAccommodation": "Selecciona tu alojamiento...",
+    "lasLenasPage.form.selectAccommodation": "Seleccioná tu alojamiento...",
     "lasLenasPage.form.otherAccommodation": "Otro",
     "lasLenasPage.form.specifyAccommodation": "Especifica tu alojamiento...",
     "lasLenasPage.form.otherOrigin": "Otro (especificar)",
     "lasLenasPage.form.specifyOrigin": "Especifica el origen...",
     "lasLenasPage.form.step4": "Fechas de Viaje",
     "lasLenasPage.form.roundTrip": "Ida y vuelta",
-    "lasLenasPage.form.roundTripDesc": "Activa esta opción si necesitas regreso",
+    "lasLenasPage.form.roundTripDesc": "Activá esta opción si necesitás regreso",
     "lasLenasPage.form.departureDate": "Fecha de ida",
     "lasLenasPage.form.returnDate": "Fecha de regreso",
-    "lasLenasPage.form.selectDate": "Selecciona fecha",
+    "lasLenasPage.form.selectDate": "Seleccioná fecha",
     "lasLenasPage.form.step5": "Datos de Contacto",
     "lasLenasPage.form.fullName": "Nombre completo",
     "lasLenasPage.form.fullNamePlaceholder": "Tu nombre completo",
@@ -297,13 +297,13 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // Services
     "lasLenasPage.services.badge": "Opciones de Servicio",
-    "lasLenasPage.services.title": "Elige el Traslado que Necesitas",
+    "lasLenasPage.services.title": "Elegí el traslado que necesitás",
     "lasLenasPage.services.subtitle": "Ofrecemos distintos tipos de servicios y vehículos para adaptarnos a tus necesidades. Conductores expertos y la tranquilidad de viajar con profesionales.",
     "lasLenasPage.services.private.title": "Transfer Privado",
     "lasLenasPage.services.private.availability": "Todos los días",
     "lasLenasPage.services.private.schedule": "Horario a tu elección",
     "lasLenasPage.services.private.routes": "Rutas disponibles:",
-    "lasLenasPage.services.private.features": ["Vehículo exclusivo para tu grupo", "Pickup en hotel, aeropuerto o dirección", "Horarios 100% a tu elección", "Conductores expertos en montaña", "Cadenas y equipamiento incluido", "Espacio amplio para equipaje de ski", "Paradas en ruta si las necesitas"],
+    "lasLenasPage.services.private.features": ["Vehículo exclusivo para tu grupo", "Pickup en hotel, aeropuerto o dirección", "Horarios 100% a tu elección", "Conductores expertos en montaña", "Cadenas y equipamiento incluido", "Espacio amplio para equipaje de ski", "Paradas en ruta si las necesitás"],
     "lasLenasPage.services.shared.title": "Transfer Compartido",
     "lasLenasPage.services.shared.availability": "Sábados y Lunes",
     "lasLenasPage.services.shared.schedule": "Horarios fijos de salida",
@@ -314,7 +314,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.services.vehicleTypes": "Tipos de Vehículos",
     "lasLenasPage.services.vehicleTypesDesc": "Contamos con diferentes tipos de vehículos para adaptarnos a tu grupo y equipaje.",
     "lasLenasPage.services.customQuote": "Solicitar Cotización Personalizada",
-    "lasLenasPage.services.customNote": "Consulta por grupos grandes o servicios personalizados",
+    "lasLenasPage.services.customNote": "Consultá por grupos grandes o servicios personalizados",
 
     // Why Us
     "lasLenasPage.whyUs.badge": "Sobre Nosotros",
@@ -330,14 +330,14 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.whyUs.diff3.title": "Vehículos Habilitados",
     "lasLenasPage.whyUs.diff3.desc": "Flota completa con seguros, VTV y equipamiento de seguridad.",
     "lasLenasPage.whyUs.diff4.title": "Experiencia en Montaña",
-    "lasLenasPage.whyUs.diff4.desc": "Conocemos cada curva del camino. Viaja tranquilo.",
+    "lasLenasPage.whyUs.diff4.desc": "Conocemos cada curva del camino. Viajá tranquilo.",
     "lasLenasPage.whyUs.stats.trips": "Viajes/Temporada",
     "lasLenasPage.whyUs.stats.exp": "Años Exp.",
     "lasLenasPage.whyUs.stats.satisfaction": "Años con Las Leñas",
 
     // Route Info
     "lasLenasPage.route.badge": "Información del viaje",
-    "lasLenasPage.route.title": "Todo lo que necesitas saber",
+    "lasLenasPage.route.title": "Todo lo que necesitás saber",
     "lasLenasPage.route.duration": "Duración del viaje",
     "lasLenasPage.route.fromSanRafael": "Desde San Rafael",
     "lasLenasPage.route.fromMendoza": "Desde Mendoza",
@@ -362,7 +362,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // CTA Section
     "lasLenasPage.cta.title": "¿Listo para Reservar tu Traslado?",
-    "lasLenasPage.cta.subtitle": "Completa el formulario y recibí tu cotización por WhatsApp en el día.",
+    "lasLenasPage.cta.subtitle": "Completá el formulario y recibí tu cotización por WhatsApp en el día.",
     "lasLenasPage.cta.quote": "Cotizar mi Traslado",
     "lasLenasPage.cta.check": "Consultar Disponibilidad",
     "lasLenasPage.cta.response": "Respuesta en el día",
@@ -370,7 +370,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // FAQ
     "lasLenasPage.faq.badge": "Preguntas Frecuentes",
-    "lasLenasPage.faq.title": "¿Tienes Dudas?",
+    "lasLenasPage.faq.title": "¿Tenés dudas?",
     "lasLenasPage.faq.subtitle": "Aquí respondemos las preguntas más comunes sobre nuestro servicio de transfers a Las Leñas.",
 
     // Contact
@@ -383,7 +383,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.contact.email": "Email",
     "lasLenasPage.contact.hours": "Horario",
     "lasLenasPage.contact.hoursValue": "Lunes a Domingo, 8-22hs",
-    "lasLenasPage.contact.trustNote": "Sin compromisos. Consulta sin costo y reserva solo cuando estés seguro.",
+    "lasLenasPage.contact.trustNote": "Sin compromisos. Consultá sin costo y reservá solo cuando estés seguro.",
 
     // Footer
     "lasLenasPage.footer.description": "Transfers privados y seguros a Las Leñas. Vehículos equipados para montaña y conductores expertos.",
@@ -442,7 +442,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // Package Types
     "paquetesPage.types.badge": "Tipos de Paquetes",
-    "paquetesPage.types.title": "Elige tu Experiencia de Ski",
+    "paquetesPage.types.title": "Elegí tu experiencia de Ski",
     "paquetesPage.types.subtitle": "Diferentes opciones para que disfrutes Las Leñas a tu manera.",
     "paquetesPage.types.skiweek.title": "Skiweek",
     "paquetesPage.types.skiweek.duration": "7 noches",
@@ -497,15 +497,15 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // Quote Form
     "paquetesPage.form.badge": "Cotizador de Paquetes",
-    "paquetesPage.form.title": "Cotiza tu Paquete Ski",
-    "paquetesPage.form.subtitle": "Completa el formulario y te enviamos la cotización por WhatsApp.",
+    "paquetesPage.form.title": "Cotizá tu Paquete Ski",
+    "paquetesPage.form.subtitle": "Completá el formulario y te enviamos la cotización por WhatsApp.",
     "paquetesPage.form.step1": "Tipo de Viaje",
-    "paquetesPage.form.tripType": "Selecciona tipo",
+    "paquetesPage.form.tripType": "Seleccioná tipo",
     "paquetesPage.form.step2": "Alojamiento",
     "paquetesPage.form.lodgingType": "Tipo de alojamiento",
     "paquetesPage.form.hotel": "Hotel",
     "paquetesPage.form.apartment": "Departamento",
-    "paquetesPage.form.selectHotel": "Selecciona hotel",
+    "paquetesPage.form.selectHotel": "Seleccioná hotel",
     "paquetesPage.form.step3": "Fechas",
     "paquetesPage.form.checkIn": "Check-in",
     "paquetesPage.form.checkOut": "Check-out",
@@ -542,7 +542,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "paquetesPage.form.skiEquipment": "Alquiler de equipos de ski",
     "paquetesPage.form.step7": "Observaciones",
     "paquetesPage.form.observationsLabel": "Observaciones o comentarios adicionales",
-    "paquetesPage.form.observationsPlaceholder": "Escribe aquí cualquier detalle adicional sobre tu viaje...",
+    "paquetesPage.form.observationsPlaceholder": "Escribí acá cualquier detalle adicional sobre tu viaje...",
 
     // WhatsApp Message
     "paquetesPage.whatsapp.greeting": "NUEVA CONSULTA PAQUETE SKI",
@@ -563,7 +563,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // FAQ
     "paquetesPage.faq.badge": "Preguntas Frecuentes",
-    "paquetesPage.faq.title": "¿Tienes Dudas?",
+    "paquetesPage.faq.title": "¿Tenés dudas?",
     "paquetesPage.faq.subtitle": "Aquí respondemos las preguntas más comunes sobre nuestros paquetes de ski.",
     "paquetesPage.faq.items": [
       {
@@ -590,7 +590,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // CTA Section
     "paquetesPage.cta.title": "¿Listo para tu Aventura en Las Leñas?",
-    "paquetesPage.cta.subtitle": "Cotiza tu paquete completo y vive la mejor experiencia de ski.",
+    "paquetesPage.cta.subtitle": "Cotizá tu paquete completo y viví la mejor experiencia de ski.",
     "paquetesPage.cta.quote": "Cotizar Paquete",
     "paquetesPage.cta.whatsapp": "Consultar por WhatsApp",
 
@@ -667,7 +667,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Las Leñas Section
     "lasLenas.title": "Las Leñas: Nossa Especialidade",
     "lasLenas.subtitle": "Fornecedor Oficial de Transporte",
-    "lasLenas.description": "Com mais de 40 anos de experiência, somos o parceiro de transporte mais confiável para o Vale de Las Leñas. Nossa trajetória nos torna especialistas nas condições da estrada e nas necessidades dos viajantes.",
+    "lasLenas.description": "Em 1986 fizemos o primeiro transporte para Las Leñas e há mais de 20 anos somos o transporte oficial do Vale, incluindo os voos charter. Empresa familiar de segunda geração: conhecemos a estrada, o clima de montanha e o que cada viajante precisa.",
     "lasLenas.badge": "Fornecedor Oficial",
     "lasLenas.cta": "Descubra nossos pacotes de ski",
     "lasLenas.ctaTransfers": "Descubra nossos transfers",
@@ -760,7 +760,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // About
     "about.title": "Sobre a XUMA TRAVEL",
-    "about.description": "Somos uma empresa familiar com mais de 40 anos coordenando viagens premium em Mendoza. Nossa missão é simples: fazer com que cada viagem seja impecável, desde o primeiro contato até a volta para casa.",
+    "about.description": "Somos uma empresa familiar de San Rafael. Em 1986 fizemos o primeiro transporte para Las Leñas e há mais de 20 anos somos o transporte oficial do Vale, incluindo os voos charter. Hoje, na segunda geração, seguimos com a mesma ideia: que cada viagem seja impecável, do primeiro contato até a volta para casa.",
     "about.values.title": "Nossos Valores",
     "about.values.items": ["Excelência em serviço", "Atendimento personalizado", "Compromisso com a segurança", "Paixão por Mendoza"],
 
@@ -1259,7 +1259,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     // Las Leñas Section
     "lasLenas.title": "Las Leñas: Our Expertise",
     "lasLenas.subtitle": "Official Transportation Provider",
-    "lasLenas.description": "With over 40 years of experience, we are the most trusted transportation partner for Valle de Las Leñas. Our track record makes us experts in road conditions and traveler needs.",
+    "lasLenas.description": "We ran the first transfer to Las Leñas in 1986, and for more than 20 years we have been the resort's official transport, charter flights included. A second-generation family business: we know the road, the mountain weather and what every traveler needs.",
     "lasLenas.badge": "Official Provider",
     "lasLenas.cta": "Discover our ski packages",
     "lasLenas.ctaTransfers": "Discover our transfers",
@@ -1352,7 +1352,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
 
     // About
     "about.title": "About XUMA TRAVEL",
-    "about.description": "We are a family business with over 40 years coordinating premium trips in Mendoza. Our mission is simple: make every trip flawless, from first contact to returning home.",
+    "about.description": "We are a family business from San Rafael. We ran the first transfer to Las Leñas in 1986, and for more than 20 years we have been the official transport of the resort, charter flights included. Today, in our second generation, the idea is the same: every trip flawless, from first contact to returning home.",
     "about.values.title": "Our Values",
     "about.values.items": ["Service excellence", "Personalized attention", "Safety commitment", "Passion for Mendoza"],
 
