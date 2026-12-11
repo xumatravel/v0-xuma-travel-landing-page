@@ -8,7 +8,13 @@ import { useI18n } from "@/lib/i18n"
 import { WHATSAPP_CONFIG } from "@/lib/config"
 
 export function Hero() {
-  const { t } = useI18n()
+  const { t, locale } = useI18n()
+  const PILLS: Record<string, string[]> = {
+    es: ["Especialistas en Ski", "Transfers Premium", "Experiencias en Mendoza", "Operador Oficial Las Leñas"],
+    pt: ["Especialistas em Ski", "Transfers Premium", "Experiências em Mendoza", "Operador Oficial Las Leñas"],
+    en: ["Ski Specialists", "Premium Transfers", "Mendoza Experiences", "Official Las Leñas Operator"],
+  }
+  const pills = PILLS[locale] ?? PILLS.es
 
   const handleWhatsApp = () => {
     WHATSAPP_CONFIG.open()
@@ -68,7 +74,7 @@ export function Hero() {
               {/* Item 1 */}
               <div className="flex items-center gap-2 px-3 md:px-5 py-1">
                 <Snowflake className="w-4 h-4 text-xuma-accent flex-shrink-0" />
-                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Especialistas en Ski</span>
+                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">{pills[0]}</span>
               </div>
               
               {/* Separator */}
@@ -77,7 +83,7 @@ export function Hero() {
               {/* Item 2 */}
               <div className="flex items-center gap-2 px-3 md:px-5 py-1">
                 <Car className="w-4 h-4 text-xuma-accent flex-shrink-0" />
-                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Transfers Premium</span>
+                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">{pills[1]}</span>
               </div>
               
               {/* Separator */}
@@ -86,7 +92,7 @@ export function Hero() {
               {/* Item 3 */}
               <div className="flex items-center gap-2 px-3 md:px-5 py-1">
                 <Award className="w-4 h-4 text-xuma-accent flex-shrink-0" />
-                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Experiencias en Mendoza</span>
+                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">{pills[2]}</span>
               </div>
               
               {/* Separator */}
@@ -95,7 +101,7 @@ export function Hero() {
               {/* Item 4 */}
               <div className="flex items-center gap-2 px-3 md:px-5 py-1">
                 <Shield className="w-4 h-4 text-xuma-accent flex-shrink-0" />
-                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">Operador Oficial Las Leñas</span>
+                <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">{pills[3]}</span>
               </div>
             </div>
           </div>

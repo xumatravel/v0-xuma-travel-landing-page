@@ -1,6 +1,6 @@
 "use client"
 
-import { createContext, useContext, useState, useCallback, type ReactNode } from "react"
+import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from "react"
 
 export type Locale = "es" | "pt" | "en"
 
@@ -1800,7 +1800,30 @@ function getNestedValue(obj: Record<string, TranslationValue>, key: string): Tra
 }
 
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>("es")
+  const [locale, setLocaleState] = useState<Locale>("es")
+
+  // Recordar el idioma entre páginas y visitas; en la primera visita, usar el del navegador.
+  useEffect(() => {
+    let inicial: Locale | null = null
+    try {
+      const guardado = window.localStorage.getItem("xuma_idioma")
+      if (guardado === "es" || guardado === "pt" || guardado === "en") inicial = guardado
+    } catch {}
+    if (!inicial) {
+      const nav = (navigator.language || "es").slice(0, 2).toLowerCase()
+      inicial = nav === "pt" ? "pt" : nav === "en" ? "en" : "es"
+    }
+    if (inicial !== "es") setLocaleState(inicial)
+  }, [])
+
+  useEffect(() => {
+    document.documentElement.lang = locale
+  }, [locale])
+
+  const setLocale = useCallback((l: Locale) => {
+    setLocaleState(l)
+    try { window.localStorage.setItem("xuma_idioma", l) } catch {}
+  }, [])
 
   const t = useCallback(
     (key: string): string => {

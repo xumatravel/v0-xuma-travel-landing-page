@@ -65,7 +65,7 @@ export function WhatsAppButton() {
         <MessageCircle className="w-7 h-7 text-white" />
 
         <span className="absolute right-full mr-3 px-3 py-2 bg-[#0B0B0B] text-white text-sm font-medium rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-          Chatea con nosotros
+          {locale === "en" ? "Chat with us" : locale === "pt" ? "Fale conosco" : "Escribinos"}
         </span>
 
         <span className="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-25" />

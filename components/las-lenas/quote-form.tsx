@@ -659,7 +659,7 @@ WhatsApp: ${formData.whatsapp}`
                   <Button
                     type="submit"
                     disabled={!isFormValid || isSubmitting}
-                    className="w-full h-14 bg-xuma-primary hover:bg-xuma-primary-dark text-white text-lg font-semibold transition-all hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-full h-14 bg-xuma-primary hover:bg-xuma-primary-dark text-white text-base md:text-lg font-semibold whitespace-normal leading-tight transition-all hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {isSubmitting ? (
                       <>{t("lasLenasPage.form.submitting")}</>

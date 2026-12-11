@@ -247,7 +247,7 @@ export function Contact() {
                         <FieldLabel className="text-white/80">{t("contact.form.name")} *</FieldLabel>
                         <Input
                           type="text"
-                          placeholder="John Doe"
+                          placeholder={locale === "en" ? "Your full name" : locale === "pt" ? "Seu nome completo" : "Tu nombre completo"}
                           value={formData.name}
                           onChange={(e) => updateField("name", e.target.value)}
                           className={`bg-white/10 border-white/20 text-white placeholder:text-white/40 ${errors.name ? "border-red-400" : ""}`}
@@ -261,7 +261,7 @@ export function Contact() {
                         <FieldLabel className="text-white/80">{t("contact.form.country")} *</FieldLabel>
                         <Input
                           type="text"
-                          placeholder="Brazil"
+                          placeholder={locale === "en" ? "e.g. United States" : locale === "pt" ? "Ex: Brasil" : "Ej: Argentina"}
                           value={formData.country}
                           onChange={(e) => updateField("country", e.target.value)}
                           className={`bg-white/10 border-white/20 text-white placeholder:text-white/40 ${errors.country ? "border-red-400" : ""}`}
@@ -278,7 +278,7 @@ export function Contact() {
                         <FieldLabel className="text-white/80">{t("contact.form.email")} *</FieldLabel>
                         <Input
                           type="email"
-                          placeholder="john@example.com"
+                          placeholder={locale === "en" ? "you@email.com" : locale === "pt" ? "voce@email.com" : "tu@email.com"}
                           value={formData.email}
                           onChange={(e) => updateField("email", e.target.value)}
                           className={`bg-white/10 border-white/20 text-white placeholder:text-white/40 ${errors.email ? "border-red-400" : ""}`}
