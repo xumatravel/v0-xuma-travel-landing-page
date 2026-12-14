@@ -227,7 +227,7 @@ function HeroVerano() {
             <span className="text-xuma-accent text-sm font-medium">{t("hero.trust2")}</span>
           </div>
 
-          <h1 className="font-serif text-[2.25rem] md:text-[3.25rem] lg:text-[4rem] font-bold text-white leading-tight mb-4 text-balance">
+          <h1 className="font-serif text-[2rem] md:text-[3.25rem] lg:text-[3.75rem] font-bold text-white leading-tight mb-4 text-balance">
             <span className="block">{v.l1}</span>
             <span className="block text-xuma-accent">{v.l2}</span>
           </h1>

@@ -31,7 +31,7 @@ export function Trust() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
           {stats.map((stat) => (
             <div key={stat.value} className="text-center p-6 rounded-lg hover:bg-white/50 transition-colors duration-300">
-              <span className={`font-serif font-bold text-[#0B0B0B] ${stat.chico ? "text-2xl md:text-3xl lg:text-4xl leading-[2.5rem] md:leading-[3.75rem]" : "text-4xl md:text-5xl lg:text-6xl"}`}>
+              <span className={`font-serif font-bold text-[#0B0B0B] ${stat.chico ? "text-xl sm:text-2xl md:text-3xl lg:text-4xl whitespace-nowrap leading-[2.5rem] md:leading-[3.75rem]" : "text-4xl md:text-5xl lg:text-6xl"}`}>
                 {stat.value}
               </span>
               <p className="mt-3 text-[#0B0B0B]/70 font-medium">{stat.label}</p>
