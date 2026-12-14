@@ -50,6 +50,7 @@
   --xuma-accent: #A9CBE6;       /* detalles sobre fondo oscuro: celeste de la marca, un tono más profundo */
   --xuma-accent-dark: #8DB5D6;
   --xuma-deep: #13263A;         /* fondos de sección oscuros con color */
+  --xuma-sol: #E9B57C;          /* verano: arena del atardecer, solo como detalle (portada de verano) */
 }
 
 .dark {
@@ -100,6 +101,7 @@
   --color-xuma-accent: var(--xuma-accent);
   --color-xuma-accent-dark: var(--xuma-accent-dark);
   --color-xuma-deep: var(--xuma-deep);
+  --color-xuma-sol: var(--xuma-sol);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);

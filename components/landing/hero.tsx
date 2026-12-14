@@ -216,20 +216,20 @@ function HeroVerano() {
           <Image src="/mendoza/hero-volcan.jpg" alt={v.alt} fill className="object-cover hidden md:block" priority loading="eager" sizes="100vw" />
           <Image src="/sur/canon-colores.jpg" alt={v.alt} fill className="object-cover md:hidden" priority loading="eager" sizes="100vw" />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0B0B0B]/80 via-[#0B0B0B]/35 to-[#0B0B0B]/75" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#120C08]/80 via-[#1A120B]/30 to-[#0B0B0B]/75" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B0B0B]/50 via-transparent to-[#0B0B0B]/50" />
       </div>
 
       <div className="relative z-10 container mx-auto px-6 pt-32 pb-12">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 bg-xuma-accent/20 border border-xuma-accent/40 rounded-full px-4 py-2 mb-6">
-            <Award className="w-4 h-4 text-xuma-accent" />
-            <span className="text-xuma-accent text-sm font-medium">{t("hero.trust2")}</span>
+          <div className="inline-flex items-center gap-2 bg-xuma-sol/15 border border-xuma-sol/40 rounded-full px-4 py-2 mb-6">
+            <Award className="w-4 h-4 text-xuma-sol" />
+            <span className="text-xuma-sol text-sm font-medium">{t("hero.trust2")}</span>
           </div>
 
           <h1 className="font-serif text-[2rem] md:text-[3.25rem] lg:text-[3.75rem] font-bold text-white leading-tight mb-4 text-balance">
             <span className="block">{v.l1}</span>
-            <span className="block text-xuma-accent">{v.l2}</span>
+            <span className="block text-xuma-sol">{v.l2}</span>
           </h1>
 
           <p className="text-base md:text-lg lg:text-xl text-white/85 max-w-3xl mx-auto mb-8 leading-relaxed">{v.sub}</p>
@@ -242,7 +242,7 @@ function HeroVerano() {
                   <div key={p} className="flex items-center">
                     {i > 0 && <div className="hidden lg:block w-px h-4 bg-white/20" />}
                     <div className="flex items-center gap-2 px-3 md:px-5 py-1">
-                      <Icono className="w-4 h-4 text-xuma-accent flex-shrink-0" />
+                      <Icono className="w-4 h-4 text-xuma-sol flex-shrink-0" />
                       <span className="text-white/90 text-xs md:text-sm font-medium whitespace-nowrap">{p}</span>
                     </div>
                   </div>
@@ -261,7 +261,7 @@ function HeroVerano() {
             <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
               <Link href="/mendoza" className="w-full sm:w-auto">
                 <Button size="lg" className={vidrio}>
-                  <Wine className="w-4 h-4 mr-2 text-xuma-accent" />
+                  <Wine className="w-4 h-4 mr-2 text-xuma-sol" />
                   {v.mendoza}
                 </Button>
               </Link>
