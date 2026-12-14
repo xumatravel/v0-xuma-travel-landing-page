@@ -53,7 +53,7 @@ const TX = {
     comments: "Comentarios",
     submit: "Enviar consulta por WhatsApp",
     hint: "Respondemos en el día. No pagás nada hasta confirmar.",
-    sent: "¡Listo! Si no se abrió WhatsApp, escribinos al +54 9 260 402-3087.",
+    sent: "⚠️ Falta un paso: tocá ENVIAR en WhatsApp para que te llegue la cotización.", resend: "Abrir WhatsApp de nuevo",
     pick: "Elegí al menos un servicio",
     l: { services: "Servicios", dates: "Fechas", to: "al", time: "Horario", from: "Alojamiento / salida", dest: "Destino", pax: "Pasajeros", adults: "adultos", kids: "menores", ages: "edades", luggage: "Equipaje", lodging: "Alojamiento", lang: "Idioma", flight: "Vuelo/bus", event: "Evento", trip: "Recorrido", company: "Empresa", invoice: "Factura", freq: "Frecuencia", name: "Nombre", email: "Email", comments: "Comentarios" },
   },
@@ -91,7 +91,7 @@ const TX = {
     comments: "Comentários",
     submit: "Enviar pelo WhatsApp",
     hint: "Respondemos no mesmo dia. Você não paga nada até confirmar.",
-    sent: "Pronto! Se o WhatsApp não abriu, escreva para +54 9 260 402-3087.",
+    sent: "⚠️ Falta um passo: toque em ENVIAR no WhatsApp para receber a cotação.", resend: "Abrir o WhatsApp de novo",
     pick: "Escolha pelo menos um serviço",
     l: { services: "Serviços", dates: "Datas", to: "a", time: "Horário", from: "Hospedagem / saída", dest: "Destino", pax: "Passageiros", adults: "adultos", kids: "menores", ages: "idades", luggage: "Bagagem", lodging: "Hospedagem", lang: "Idioma", flight: "Voo/ônibus", event: "Evento", trip: "Trajeto", company: "Empresa", invoice: "Fatura", freq: "Frequência", name: "Nome", email: "E-mail", comments: "Comentários" },
   },
@@ -129,7 +129,7 @@ const TX = {
     comments: "Comments",
     submit: "Send via WhatsApp",
     hint: "We reply the same day. You pay nothing until you confirm.",
-    sent: "Done! If WhatsApp didn't open, write to +54 9 260 402-3087.",
+    sent: "⚠️ One more step: tap SEND in WhatsApp to get your quote.", resend: "Open WhatsApp again",
     pick: "Choose at least one service",
     l: { services: "Services", dates: "Dates", to: "to", time: "Time", from: "Staying at / leaving from", dest: "Destination", pax: "Passengers", adults: "adults", kids: "children", ages: "ages", luggage: "Luggage", lodging: "Accommodation", lang: "Language", flight: "Flight/bus", event: "Event", trip: "Trip", company: "Company", invoice: "Invoice", freq: "Frequency", name: "Name", email: "Email", comments: "Comments" },
   },
@@ -434,7 +434,14 @@ export function Cotizador({
                 <MessageCircle className="w-5 h-5 mr-2" />
                 {t.submit}
               </Button>
-              <p className="text-center text-sm text-[#0B0B0B]/60 mt-3">{sent ? t.sent : t.hint}</p>
+              {sent ? (
+                <div className="text-center mt-3">
+                  <p className="text-base font-semibold text-[#0B0B0B]">{t.sent}</p>
+                  <a href={WHATSAPP_CONFIG.buildUrl(build(l))} target="_blank" rel="noopener noreferrer" className="inline-block mt-3 rounded-full px-6 py-3 text-white font-semibold" style={{ background: "#25D366" }}>{t.resend}</a>
+                </div>
+              ) : (
+                <p className="text-center text-sm text-[#0B0B0B]/60 mt-3">{t.hint}</p>
+              )}
             </div>
           </form>
         </div>
