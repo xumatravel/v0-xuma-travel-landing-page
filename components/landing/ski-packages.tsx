@@ -6,9 +6,16 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { ArrowRight, Hotel, Building2, Snowflake, Users, Coffee, CheckCircle } from "lucide-react"
 import { useI18n } from "@/lib/i18n"
+import type { Temporada } from "@/lib/temporada"
 
-export function SkiPackages() {
-  const { t, tArray } = useI18n()
+const ANTICIPADO: Record<string, string> = {
+  es: "Reservá anticipado · Temporada 2027",
+  pt: "Reserve antecipado · Temporada 2027",
+  en: "Book early · 2027 season",
+}
+
+export function SkiPackages({ temporada = "invierno" }: { temporada?: Temporada }) {
+  const { t, tArray, locale } = useI18n()
 
   const packages = [
     {
@@ -33,7 +40,7 @@ export function SkiPackages() {
           <div className="inline-flex items-center gap-2 bg-xuma-accent/20 border border-xuma-accent/40 rounded-full px-4 py-2 mb-6">
             <Snowflake className="w-4 h-4 text-xuma-accent" />
             <span className="text-xuma-accent text-sm font-medium">
-              {t("skiPackages.badge")}
+              {temporada === "verano" ? (ANTICIPADO[locale] ?? ANTICIPADO.es) : t("skiPackages.badge")}
             </span>
           </div>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 text-balance">

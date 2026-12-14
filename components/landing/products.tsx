@@ -4,6 +4,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { useI18n } from "@/lib/i18n"
 import { Snowflake, Wine, Car, Mountain, CheckCircle, ArrowRight } from "lucide-react"
+import type { Temporada } from "@/lib/temporada"
 
 // Una tarjeta por página de la web, todas con el mismo diseño.
 const COPY = {
@@ -46,7 +47,10 @@ const CARDS = [
   { icon: Mountain, image: "/sur/canon-atuel.jpg", href: "/san-rafael-malargue" },
 ]
 
-export function Products() {
+// En verano el sur va primero; en invierno, la nieve.
+const ORDEN: Record<Temporada, number[]> = { invierno: [0, 1, 2, 3], verano: [3, 2, 0, 1] }
+
+export function Products({ temporada = "invierno" }: { temporada?: Temporada }) {
   const { locale } = useI18n()
   const tr = COPY[(locale as keyof typeof COPY) in COPY ? (locale as keyof typeof COPY) : "es"]
 
@@ -59,7 +63,8 @@ export function Products() {
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {CARDS.map((card, i) => {
+          {ORDEN[temporada].map((i) => {
+            const card = CARDS[i]
             const c = tr.cards[i]
             const Icon = card.icon
             return (
