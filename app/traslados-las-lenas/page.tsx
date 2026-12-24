@@ -11,13 +11,13 @@ import { LasLenasFAQ } from "@/components/las-lenas/faq"
 import { WhatsAppButton } from "@/components/landing/whatsapp-button"
 
 export const metadata: Metadata = {
-  title: 'Traslados a Las Leñas | XUMA TRAVEL - Transfers desde Mendoza y San Rafael',
-  description: 'Traslados privados y compartidos a Las Leñas desde Mendoza y San Rafael. Vehículos equipados para montaña, conductores expertos y servicio puerta a puerta. Reservá tu transfer ahora.',
+  title: 'Traslados a Las Leñas | XUMA TRAVEL - Desde Mendoza, San Rafael y Malargüe',
+  description: 'Traslados privados y compartidos a Las Leñas desde Mendoza, San Rafael y Malargüe. Vehículos equipados para montaña, conductores expertos y servicio puerta a puerta. Reservá tu transfer ahora.',
   keywords: 'traslados Las Leñas, transfers Las Leñas, transporte Las Leñas, shuttle Las Leñas Mendoza, traslado ski Las Leñas, transfers privados montaña, San Rafael Las Leñas',
   alternates: { canonical: '/traslados-las-lenas' },
   openGraph: {
     title: 'Traslados a Las Leñas | XUMA TRAVEL',
-    description: 'Viajá seguro y cómodo al mejor centro de ski de Sudamérica. Traslados privados y compartidos desde Mendoza y San Rafael.',
+    description: 'Viajá seguro y cómodo al mejor centro de ski de Sudamérica. Traslados privados y compartidos desde Mendoza, San Rafael y Malargüe.',
     type: 'website',
     locale: 'es_AR',
     alternateLocale: ['pt_BR', 'en_US'],

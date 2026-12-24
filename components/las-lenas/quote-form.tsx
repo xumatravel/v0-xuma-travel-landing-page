@@ -20,9 +20,9 @@ import { ComoNosConociste } from "@/components/como-nos-conociste"
 
 type ServiceType = "privado" | "compartido"
 type VehicleType = "auto" | "pickup" | "van" | "minibus9" | "minibus14" | "minibus24" | "grupo"
-type Origin = "mendoza" | "san-rafael" | "las-lenas" | "otro"
+type Origin = "mendoza" | "san-rafael" | "malargue" | "las-lenas" | "otro"
 type Destination = "las-lenas" | "otro"
-type Accommodation = "PICSIS" | "VIRGO" | "ARIES" | "ESCORPIO" | "ACUARIO" | "OTRO" | "N/D" | ""
+type Accommodation = "PISCIS" | "VIRGO" | "ARIES" | "ESCORPIO" | "ACUARIO" | "OTRO" | "N/D" | ""
 
 interface FormData {
   serviceType: ServiceType
@@ -98,6 +98,7 @@ export function LasLenasQuoteForm() {
   const originLabels: Record<Origin, string> = {
     mendoza: "Mendoza",
     "san-rafael": "San Rafael",
+    malargue: "Malargüe",
     "las-lenas": "Las Leñas",
     "otro": t("lasLenasPage.form.otherOrigin")
   }
@@ -358,6 +359,7 @@ WhatsApp: ${formData.whatsapp}`
                         <SelectContent>
                           <SelectItem value="mendoza">Mendoza</SelectItem>
                           <SelectItem value="san-rafael">San Rafael</SelectItem>
+                          <SelectItem value="malargue">Malargüe</SelectItem>
                           <SelectItem value="las-lenas">Las Leñas</SelectItem>
                           <SelectItem value="otro">{t("lasLenasPage.form.otherOrigin")}</SelectItem>
                         </SelectContent>
@@ -429,7 +431,7 @@ WhatsApp: ${formData.whatsapp}`
                               <SelectValue placeholder={t("lasLenasPage.form.selectAccommodation")} />
                             </SelectTrigger>
                             <SelectContent>
-                              <SelectItem value="PICSIS">PICSIS</SelectItem>
+                              <SelectItem value="PISCIS">PISCIS</SelectItem>
                               <SelectItem value="VIRGO">VIRGO</SelectItem>
                               <SelectItem value="ARIES">ARIES</SelectItem>
                               <SelectItem value="ESCORPIO">ESCORPIO</SelectItem>

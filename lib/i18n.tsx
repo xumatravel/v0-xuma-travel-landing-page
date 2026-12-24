@@ -92,7 +92,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "upsell.step2.description": "Bodegas + Tours",
     "upsell.step3.title": "Paquete Completo",
     "upsell.step3.description": "Viaje sin fricciones",
-    "upsell.cta": "Mejora tu experiencia",
+    "upsell.cta": "Mejorá tu experiencia",
     "upsell.viewMore": "Ver más",
 
     // B2B Section
@@ -106,7 +106,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
       "Tarifas competitivas para mayoristas",
       "Soporte 24/7 en español, portugués e inglés"
     ],
-    "b2b.cta": "Conviértete en socio",
+    "b2b.cta": "Sumate como socio",
 
     // Brand Positioning
     "brand.title": "Más que Transporte",
@@ -208,7 +208,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.badge": "Transporte Oficial de Las Leñas",
     "lasLenasPage.hero.title1": "Traslados Privados",
     "lasLenasPage.hero.title2": "a Las Leñas",
-    "lasLenasPage.hero.subtitle": "Viajes seguros, directos y con horarios a tu medida desde Mendoza y San Rafael",
+    "lasLenasPage.hero.subtitle": "Viajes seguros, directos y con horarios a tu medida desde Mendoza, San Rafael y Malargüe",
     "lasLenasPage.hero.trust1": "Servicio puerta a puerta",
     "lasLenasPage.hero.trust2": "Camino de montaña con choferes profesionales",
     "lasLenasPage.hero.trust3": "Vehículos habilitados",
@@ -324,7 +324,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.whyUs.differentials": "Nuestros Diferenciales",
     "lasLenasPage.whyUs.differentialsTitle": "Por Qué Somos la Mejor Opción",
     "lasLenasPage.whyUs.diff1.title": "Transporte Oficial a Las Leñas",
-    "lasLenasPage.whyUs.diff1.desc": "Operador autorizado con todos los permisos y habilitaciones al día.",
+    "lasLenasPage.whyUs.diff1.desc": "Más de 20 años llevando pasajeros al valle, también en los charters.",
     "lasLenasPage.whyUs.diff2.title": "Choferes Profesionales",
     "lasLenasPage.whyUs.diff2.desc": "Conductores expertos con más de 10 años en rutas de montaña.",
     "lasLenasPage.whyUs.diff3.title": "Vehículos Habilitados",
@@ -580,7 +580,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
       },
       {
         "question": "¿Pueden coordinar el traslado?",
-        "answer": "Sí, coordinamos traslados privados desde Mendoza y San Rafael, y también charter bus desde Buenos Aires durante las semanas oficiales."
+        "answer": "Sí, coordinamos traslados privados desde Mendoza, San Rafael y Malargüe, y también charter bus desde Buenos Aires durante las semanas oficiales."
       },
       {
         "question": "¿Cuál hotel me recomiendan?",
@@ -800,7 +800,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.badge": "Transporte Oficial de Las Leñas",
     "lasLenasPage.hero.title1": "Transfers Privados",
     "lasLenasPage.hero.title2": "para Las Leñas",
-    "lasLenasPage.hero.subtitle": "Viagens seguras, diretas e com horários à sua escolha de Mendoza e San Rafael",
+    "lasLenasPage.hero.subtitle": "Viagens seguras, diretas e com horários à sua escolha de Mendoza, San Rafael e Malargüe",
     "lasLenasPage.hero.trust1": "Serviço porta a porta",
     "lasLenasPage.hero.trust2": "Estrada de montanha com motoristas profissionais",
     "lasLenasPage.hero.trust3": "Veículos habilitados",
@@ -916,7 +916,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.whyUs.differentials": "Nossos Diferenciais",
     "lasLenasPage.whyUs.differentialsTitle": "Por Que Somos a Melhor Opção",
     "lasLenasPage.whyUs.diff1.title": "Transporte Oficial para Las Leñas",
-    "lasLenasPage.whyUs.diff1.desc": "Operador autorizado com todas as licenças e habilitações em dia.",
+    "lasLenasPage.whyUs.diff1.desc": "Mais de 20 anos levando passageiros ao vale, também nos charters.",
     "lasLenasPage.whyUs.diff2.title": "Motoristas Profissionais",
     "lasLenasPage.whyUs.diff2.desc": "Motoristas experientes com mais de 10 anos em rotas de montanha.",
     "lasLenasPage.whyUs.diff3.title": "Veículos Habilitados",
@@ -1172,7 +1172,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
       },
       {
         "question": "Podem coordenar o transfer?",
-        "answer": "Sim, coordenamos transfers privados desde Mendoza e San Rafael, e também charter bus desde Buenos Aires durante as semanas oficiais."
+        "answer": "Sim, coordenamos transfers privados desde Mendoza, San Rafael e Malargüe, e também charter bus desde Buenos Aires durante as semanas oficiais."
       },
       {
         "question": "Qual hotel vocês recomendam?",
@@ -1392,7 +1392,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.badge": "Official Las Leñas Transport",
     "lasLenasPage.hero.title1": "Private Transfers",
     "lasLenasPage.hero.title2": "to Las Leñas",
-    "lasLenasPage.hero.subtitle": "Safe, direct trips with schedules tailored to you from Mendoza and San Rafael",
+    "lasLenasPage.hero.subtitle": "Safe, direct trips with schedules tailored to you from Mendoza, San Rafael and Malargüe",
     "lasLenasPage.hero.trust1": "Door-to-door service",
     "lasLenasPage.hero.trust2": "Mountain road with professional drivers",
     "lasLenasPage.hero.trust3": "Licensed vehicles",
@@ -1508,7 +1508,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
     "lasLenasPage.whyUs.differentials": "Our Differentials",
     "lasLenasPage.whyUs.differentialsTitle": "Why We Are the Best Choice",
     "lasLenasPage.whyUs.diff1.title": "Official Transport to Las Leñas",
-    "lasLenasPage.whyUs.diff1.desc": "Authorized operator with all permits and licenses up to date.",
+    "lasLenasPage.whyUs.diff1.desc": "More than 20 years driving guests to the valley, charter flights included.",
     "lasLenasPage.whyUs.diff2.title": "Professional Drivers",
     "lasLenasPage.whyUs.diff2.desc": "Experienced drivers with over 10 years on mountain routes.",
     "lasLenasPage.whyUs.diff3.title": "Licensed Vehicles",
@@ -1764,7 +1764,7 @@ const translations: Record<Locale, Record<string, TranslationValue>> = {
       },
       {
         "question": "Can you coordinate the transfer?",
-        "answer": "Yes, we coordinate private transfers from Mendoza and San Rafael, and also charter bus from Buenos Aires during official weeks."
+        "answer": "Yes, we coordinate private transfers from Mendoza, San Rafael and Malargüe, and also charter bus from Buenos Aires during official weeks."
       },
       {
         "question": "Which hotel do you recommend?",

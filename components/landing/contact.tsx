@@ -422,7 +422,7 @@ export function Contact() {
                   
                   {/* Trust indicator */}
                   <p className="text-center text-white/40 text-xs">
-                    Tu consulta se enviara directamente a WhatsApp para respuesta inmediata
+                    Tu consulta se enviará directamente a WhatsApp para respuesta inmediata
                   </p>
                 </form>
             </div>

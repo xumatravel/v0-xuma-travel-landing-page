@@ -27,6 +27,7 @@ export function LasLenasServices() {
       routes: [
         { from: "Mendoza", to: "Las Leñas", duration: "~5 horas" },
         { from: "San Rafael", to: "Las Leñas", duration: "~3 horas" },
+        { from: "Malargüe", to: "Las Leñas", duration: "" },
         { from: "Aeropuerto MDZ", to: "Las Leñas", duration: "~5 horas" },
       ],
       availability: t("lasLenasPage.services.private.availability"),
