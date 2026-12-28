@@ -12,6 +12,18 @@ const nextConfig = {
     qualities: [70, 75, 85],
     minimumCacheTTL: 2678400,
   },
+  // Encabezados de seguridad básicos (revisión del 28/12/2026)
+  async headers() {
+    return [{
+      source: '/(.*)',
+      headers: [
+        { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+        { key: 'X-Content-Type-Options', value: 'nosniff' },
+        { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+        { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+      ],
+    }]
+  },
   // La dirección vieja de Vercel manda a la web real, así Google solo indexa www.xuma.com.ar
   async redirects() {
     return ['v0-xuma-travel-landing-page.vercel.app', 'v0-xuma-travel-landing-page-7w.vercel.app'].map((host) => ({

@@ -39,7 +39,9 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_AR',
     alternateLocale: ['pt_BR', 'en_US'],
+    images: [{ url: '/og-xuma.jpg', width: 1200, height: 630, alt: 'Camioneta de XUMA Travel frente a la cordillera de Mendoza' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/og-xuma.jpg'] },
   icons: {
     icon: [
       {

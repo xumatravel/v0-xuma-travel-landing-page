@@ -5,7 +5,11 @@ import { guardarConsultaEnXumaOS } from '@/lib/xuma-os'
 export async function POST(request: Request) {
   try {
     const body = await request.json()
-    const { name, email, phone, country, arrivalDate, departureDate, passengers, interest, message, comoNosConocio, formulario } = body
+    // Todo lo que escribe el visitante se escapa antes de armar el HTML del mail de respaldo
+    const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c] as string)
+    const name = esc(body.name), email = String(body.email ?? '').slice(0, 200), phone = esc(body.phone), country = esc(body.country)
+    const arrivalDate = esc(body.arrivalDate), departureDate = esc(body.departureDate), passengers = esc(body.passengers)
+    const interest = String(body.interest ?? ''), message = esc(body.message).replace(/\n/g, '<br>'), comoNosConocio = esc(body.comoNosConocio), formulario = esc(body.formulario)
 
     // 1. Registrar la consulta en XUMA OS (no bloquea el mail si falla)
     const guardada = await guardarConsultaEnXumaOS({ ...body, formulario: body.formulario || 'contacto' })
@@ -43,7 +47,7 @@ export async function POST(request: Request) {
         </tr>
         <tr style="background-color: #f8f6f3;">
           <td style="padding: 12px; border: 1px solid #ddd; font-weight: bold;">Email</td>
-          <td style="padding: 12px; border: 1px solid #ddd;">${email || "-"}</td>
+          <td style="padding: 12px; border: 1px solid #ddd;">${esc(email) || "-"}</td>
         </tr>
         <tr>
           <td style="padding: 12px; border: 1px solid #ddd; font-weight: bold;">Teléfono</td>
@@ -71,7 +75,7 @@ export async function POST(request: Request) {
         </tr>
         <tr>
           <td style="padding: 12px; border: 1px solid #ddd; font-weight: bold;">Interés</td>
-          <td style="padding: 12px; border: 1px solid #ddd;">${interestMap[interest] || interest || "-"}</td>
+          <td style="padding: 12px; border: 1px solid #ddd;">${interestMap[interest] || esc(interest) || "-"}</td>
         </tr>
         ${message ? `
         <tr style="background-color: #f8f6f3;">
@@ -90,7 +94,7 @@ export async function POST(request: Request) {
       to: ['info@xuma.com.ar'],
       subject: `Nueva Consulta Web: ${name || "Sin nombre"} - ${interestMap[interest] || "Consulta general"}`,
       html: emailContent,
-      replyTo: email || undefined,
+      replyTo: /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email) ? email : undefined,
     })
 
     if (error) {
