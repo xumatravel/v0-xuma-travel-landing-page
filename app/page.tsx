@@ -37,7 +37,7 @@ export function generateMetadata(): Metadata {
     title: m.title,
     description: m.description,
     alternates: { canonical: "/" },
-    openGraph: { title: m.title, description: m.description, url: "https://www.xuma.com.ar", siteName: "XUMA TRAVEL", locale: "es_AR", type: "website" },
+    openGraph: { title: m.title, description: m.description, url: "https://www.xuma.com.ar", siteName: "XUMA TRAVEL", locale: "es_AR", type: "website", images: [{ url: "/og-xuma.jpg", width: 1200, height: 630 }] },
   }
 }
 

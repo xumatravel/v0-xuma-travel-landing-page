@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_AR',
     alternateLocale: ['pt_BR', 'en_US'],
+    images: ['/xuma/amarok-ruta-las-lenas.jpg'],
   },
 }
 
