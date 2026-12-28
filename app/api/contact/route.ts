@@ -11,6 +11,13 @@ export async function POST(request: Request) {
     const arrivalDate = esc(body.arrivalDate), departureDate = esc(body.departureDate), passengers = esc(body.passengers)
     const interest = String(body.interest ?? ''), message = esc(body.message).replace(/\n/g, '<br>'), comoNosConocio = esc(body.comoNosConocio), formulario = esc(body.formulario)
 
+    // 0. Freno antirobot: campo trampa lleno o enviado en menos de 3 segundos → se descarta sin avisar al robot
+    const ms = Number(body.ms)
+    if (String(body.sitio_web ?? '').trim() !== '' || (Number.isFinite(ms) && ms < 3000)) {
+      console.warn('Consulta descartada por antirobot', { trampa: Boolean(body.sitio_web), ms })
+      return NextResponse.json({ success: true })
+    }
+
     // 1. Registrar la consulta en XUMA OS (no bloquea el mail si falla)
     const guardada = await guardarConsultaEnXumaOS({ ...body, formulario: body.formulario || 'contacto' })
 

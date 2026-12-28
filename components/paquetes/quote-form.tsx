@@ -16,6 +16,7 @@ import { WHATSAPP_CONFIG } from "@/lib/config"
 import { trackLead } from "@/lib/track"
 import { useI18n, type Locale } from "@/lib/i18n"
 import { ComoNosConociste } from "@/components/como-nos-conociste"
+import { TrampaRobot, datosAntirobot } from "@/components/trampa-robot"
 
 type TripType = "skiweek" | "miniweek" | "extraweek"
 type LodgingType = "hotel" | "apartment"
@@ -175,6 +176,7 @@ WhatsApp: ${formData.whatsapp}`
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
+        ...datosAntirobot(),
         formulario: "paquetes",
         comoNosConocio: conocio,
         language: locale,
@@ -220,6 +222,7 @@ WhatsApp: ${formData.whatsapp}`
           <Card className="border-0 shadow-xl bg-white overflow-hidden">
             <CardContent className="p-0">
               <form onSubmit={handleSubmit}>
+            <TrampaRobot />
                 {/* Section 1: Trip Type */}
                 <div className="p-6 md:p-8 border-b border-[#0B0B0B]/10">
                   <div className="flex items-center gap-3 mb-6">

@@ -10,6 +10,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Field, FieldGroup, FieldLabel } from "@/components/ui/field"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { MessageCircle, Send, Clock, Zap, CheckCircle2 } from "lucide-react"
+import { TrampaRobot, datosAntirobot } from "@/components/trampa-robot"
 import { 
   WHATSAPP_CONFIG, 
   INTEGRATIONS_CONFIG, 
@@ -138,7 +139,7 @@ export function Contact() {
       
       // 2. BACKUP: registrar en XUMA OS y enviar email en segundo plano (no bloquea)
       {
-        const leadData = { ...prepareLeadData(formData), formulario: "contacto", language: locale, comoNosConocio: conocio }
+        const leadData = { ...prepareLeadData(formData), formulario: "contacto", language: locale, comoNosConocio: conocio, ...datosAntirobot() }
         trackLead("contacto")
         fetch("/api/contact", {
           method: "POST",
@@ -240,6 +241,7 @@ export function Contact() {
             {/* Smart Contact Form */}
             <div className="md:col-span-3 bg-white/5 backdrop-blur-sm rounded-2xl p-8">
               <form onSubmit={handleSubmit} className="space-y-5">
+                <TrampaRobot />
                   {/* Row 1: Name + Country */}
                   <div className="grid md:grid-cols-2 gap-5">
                     <FieldGroup>

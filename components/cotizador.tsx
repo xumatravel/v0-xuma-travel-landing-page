@@ -13,6 +13,7 @@ import { WHATSAPP_CONFIG } from "@/lib/config"
 import { trackLead } from "@/lib/track"
 import { useI18n } from "@/lib/i18n"
 import { ComoNosConociste } from "@/components/como-nos-conociste"
+import { TrampaRobot, datosAntirobot } from "@/components/trampa-robot"
 
 type L = "es" | "pt" | "en"
 export type Kind = "aeropuerto" | "evento" | "ejecutivo" | "grupo" | "otro" | undefined
@@ -254,6 +255,7 @@ export function Cotizador({
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
+        ...datosAntirobot(),
         formulario,
         language: locale,
         comoNosConocio: conocio,
@@ -285,6 +287,7 @@ export function Cotizador({
             <p className="text-[#0B0B0B]/70 text-lg">{sub}</p>
           </div>
           <form onSubmit={submit} style={ring} className="bg-white rounded-2xl shadow-xl p-6 md:p-10 grid md:grid-cols-2 gap-6">
+            <TrampaRobot />
             <div className="md:col-span-2">
               <p className={label}>{t.services}</p>
               <div className="flex flex-wrap gap-2">
