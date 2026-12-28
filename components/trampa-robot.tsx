@@ -5,6 +5,8 @@
 // 2) Tiempo desde que se abrió la página: nadie completa un formulario en menos de 3 segundos.
 // El servidor descarta en silencio lo que cae en cualquiera de las dos.
 
+import { origenGuardado } from "@/components/origen-trafico"
+
 const inicio = typeof performance !== "undefined" ? performance.now() : 0
 
 export function TrampaRobot() {
@@ -19,8 +21,8 @@ export function TrampaRobot() {
 }
 
 /** Datos que viajan con cada consulta para que el servidor detecte robots. */
-export function datosAntirobot(): { sitio_web: string; ms: number } {
+export function datosAntirobot(): { sitio_web: string; ms: number; origen: string } {
   const campo = typeof document !== "undefined" ? (document.querySelector('input[name="sitio_web"]') as HTMLInputElement | null) : null
   const ms = typeof performance !== "undefined" ? Math.round(performance.now() - inicio) : 99999
-  return { sitio_web: campo?.value ?? "", ms }
+  return { sitio_web: campo?.value ?? "", ms, origen: origenGuardado() }
 }

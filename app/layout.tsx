@@ -4,6 +4,7 @@ import Script from 'next/script'
 import { Analytics } from '@vercel/analytics/next'
 import { Providers } from '@/components/providers'
 import './globals.css'
+import { OrigenTrafico } from '@/components/origen-trafico'
 
 // Google Ads & Google Tag Configuration
 const GOOGLE_ADS_ID = 'AW-18149304102'
@@ -140,6 +141,7 @@ export default function RootLayout({
         <Providers>
           {children}
         </Providers>
+        <OrigenTrafico />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
